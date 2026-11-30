@@ -1,17 +1,5 @@
 [
   {
-    "id": "868639",
-    "name": "Online: Mind a Break!",
-    "start": "2026-11-23T10:00:00.000Z",
-    "end": "2026-11-23T10:15:00.000Z",
-    "location": "UniSport Kluuvi",
-    "instructor": "Eija Karonen",
-    "free": 0,
-    "capacity": null,
-    "source": "Take a Break",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2026-11-23"
-  },
-  {
     "id": "868674",
     "name": "Online: Shake a Break!",
     "start": "2026-11-24T10:05:00.000Z",
@@ -442,5 +430,65 @@
     "capacity": null,
     "source": "Take a Break",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2026-12-14"
+  },
+  {
+    "id": "868677",
+    "name": "Online: Shake a Break!",
+    "start": "2026-12-15T10:05:00.000Z",
+    "end": "2026-12-15T10:20:00.000Z",
+    "location": "UniSport Kluuvi",
+    "instructor": "Marianne Airisniemi",
+    "free": 0,
+    "capacity": null,
+    "source": "Take a Break",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2026-12-15"
+  },
+  {
+    "id": "868433",
+    "name": "Take a Break! (Viikki)",
+    "start": "2026-12-15T11:00:00.000Z",
+    "end": "2026-12-15T11:15:00.000Z",
+    "location": "Yliopistokampukset",
+    "instructor": "Helena Pasanen",
+    "free": 0,
+    "capacity": null,
+    "source": "Take a Break",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2026-12-15"
+  },
+  {
+    "id": "872347",
+    "name": "Take a Break! (Otaniemi)",
+    "start": "2026-12-15T11:30:00.000Z",
+    "end": "2026-12-15T11:45:00.000Z",
+    "location": "Yliopistokampukset",
+    "instructor": "Nora Lillandt",
+    "free": 0,
+    "capacity": null,
+    "source": "Take a Break",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2026-12-15"
+  },
+  {
+    "id": "868468",
+    "name": "Mind a Break! (Otaniemi)",
+    "start": "2026-12-15T12:00:00.000Z",
+    "end": "2026-12-15T12:15:00.000Z",
+    "location": "Yliopistokampukset",
+    "instructor": "Nora Lillandt",
+    "free": 0,
+    "capacity": null,
+    "source": "Take a Break",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2026-12-15"
+  },
+  {
+    "id": "868503",
+    "name": "Take a Break! (Otaniemi)",
+    "start": "2026-12-15T12:30:00.000Z",
+    "end": "2026-12-15T12:45:00.000Z",
+    "location": "Yliopistokampukset",
+    "instructor": "Nora Lillandt",
+    "free": 0,
+    "capacity": null,
+    "source": "Take a Break",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2026-12-15"
   }
 ]

@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
 UID:868395@unisport-calendar
-DTSTAMP:20261201T160012Z
+DTSTAMP:20261202T150532Z
 DTSTART:20261125T151500Z
 DTEND:20261125T160000Z
 SUMMARY:Gentle Hatha Yoga 45 (Teatterikorkeakoulu Sörnäinen\, sali 525)
@@ -34,7 +34,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868326@unisport-calendar
-DTSTAMP:20261201T160012Z
+DTSTAMP:20261202T150532Z
 DTSTART:20261130T153000Z
 DTEND:20261130T161500Z
 SUMMARY:Pilates 45 (Musiikkitalo\, Tanssistudio)
@@ -55,7 +55,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870470@unisport-calendar
-DTSTAMP:20261201T160012Z
+DTSTAMP:20261202T150532Z
 DTSTART:20261201T141500Z
 DTEND:20261201T150000Z
 SUMMARY:Pilates 45 (Kandidaattikeskus\, Top Lounge)
@@ -76,7 +76,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868361@unisport-calendar
-DTSTAMP:20261201T160012Z
+DTSTAMP:20261202T150532Z
 DTSTART:20261201T151500Z
 DTEND:20261201T160000Z
 SUMMARY:Pilates 45 (Teatterikorkeakoulu Sörnäinen\, sali 525)
@@ -97,14 +97,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868396@unisport-calendar
-DTSTAMP:20261201T160012Z
+DTSTAMP:20261202T150532Z
 DTSTART:20261202T151500Z
 DTEND:20261202T160000Z
 SUMMARY:Gentle Hatha Yoga 45 (Teatterikorkeakoulu Sörnäinen\, sali 523)
 LOCATION:Yliopistokampukset
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/13/-/-/-/-/~date=2026-12-02\nInstructor: Kukka-Maaria Vuorikoski\nFre
- e spots when last checked: 18 / 20\nBooking opens 6 days before. Cancel a
+ e spots when last checked: 16 / 20\nBooking opens 6 days before. Cancel a
  t least 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made cal
  endar — not run or endorsed by UniSport. Data may be stale\; always ver
  ify on UniSport before relying on it.
@@ -119,14 +119,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868327@unisport-calendar
-DTSTAMP:20261201T160012Z
+DTSTAMP:20261202T150532Z
 DTSTART:20261207T153000Z
 DTEND:20261207T161500Z
 SUMMARY:Pilates 45 (Musiikkitalo\, Tanssistudio)
 LOCATION:Yliopistokampukset
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/13/-/-/-/-/~date=2026-12-07\nInstructor: Inari Nikkanen\nFree spots w
- hen last checked: 15 / 15\nBooking opens 6 days before. Cancel at least 2
+ hen last checked: 14 / 15\nBooking opens 6 days before. Cancel at least 2
   h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
   not run or endorsed by UniSport. Data may be stale\; always verify on Un
  iSport before relying on it.
@@ -140,7 +140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870471@unisport-calendar
-DTSTAMP:20261201T160012Z
+DTSTAMP:20261202T150532Z
 DTSTART:20261208T141500Z
 DTEND:20261208T150000Z
 SUMMARY:Pilates 45 (Kandidaattikeskus\, Top Lounge)
@@ -161,7 +161,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868362@unisport-calendar
-DTSTAMP:20261201T160012Z
+DTSTAMP:20261202T150532Z
 DTSTART:20261208T151500Z
 DTEND:20261208T160000Z
 SUMMARY:Pilates 45 (Teatterikorkeakoulu Sörnäinen\, sali 523)
@@ -182,7 +182,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868397@unisport-calendar
-DTSTAMP:20261201T160012Z
+DTSTAMP:20261202T150532Z
 DTSTART:20261209T151500Z
 DTEND:20261209T160000Z
 SUMMARY:Gentle Hatha Yoga 45 (Teatterikorkeakoulu Sörnäinen\, sali 523)
@@ -204,7 +204,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868328@unisport-calendar
-DTSTAMP:20261201T160012Z
+DTSTAMP:20261202T150532Z
 DTSTART:20261214T153000Z
 DTEND:20261214T161500Z
 SUMMARY:Pilates 45 (Musiikkitalo\, Tanssistudio)
@@ -225,7 +225,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870472@unisport-calendar
-DTSTAMP:20261201T160012Z
+DTSTAMP:20261202T150532Z
 DTSTART:20261215T141500Z
 DTEND:20261215T150000Z
 SUMMARY:Pilates 45 (Kandidaattikeskus\, Top Lounge)
@@ -246,22 +246,45 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868363@unisport-calendar
-DTSTAMP:20261201T160012Z
+DTSTAMP:20261202T150532Z
 DTSTART:20261215T151500Z
 DTEND:20261215T160000Z
 SUMMARY:Pilates 45 (Teatterikorkeakoulu Sörnäinen\, sali 525)
 LOCATION:Yliopistokampukset
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/13/-/-/-/-/~date=2026-12-15\nInstructor: Hanna Kosonen\nFree spots wh
- en last checked: 20 / 20\nBooking opens 6 days before. Cancel at least 2 
- h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
- not run or endorsed by UniSport. Data may be stale\; always verify on Uni
- Sport before relying on it.
+ s/3/13/-/-/-/-/~date=2026-12-15\nInstructor: Inari Nikkanen\nFree spots w
+ hen last checked: 20 / 20\nBooking opens 6 days before. Cancel at least 2
+  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
+  not run or endorsed by UniSport. Data may be stale\; always verify on Un
+ iSport before relying on it.
 URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/13/-/-/-/-
  /~date=2026-12-15
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Pilates 45 (Teatterikorkeakoulu Sörnäinen\, sali 525)
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:868398@unisport-calendar
+DTSTAMP:20261202T150532Z
+DTSTART:20261216T151500Z
+DTEND:20261216T160000Z
+SUMMARY:Gentle Hatha Yoga 45 in English (Teatterikorkeakoulu Sörnäinen\,
+  sali 523)
+LOCATION:Yliopistokampukset
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/3/13/-/-/-/-/~date=2026-12-16\nInstructor: Stella Dimitrova\nFree spots
+  when last checked: 20 / 20\nBooking opens 6 days before. Cancel at least
+  2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
+ — not run or endorsed by UniSport. Data may be stale\; always verify on
+  UniSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/13/-/-/-/-
+ /~date=2026-12-16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Gentle Hatha Yoga 45 in English (Teatterikorkeakoulu Sörnäin
+ en\, sali 523)
 TRIGGER:-PT60M
 END:VALARM
 END:VEVENT

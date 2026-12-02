@@ -1,41 +1,5 @@
 [
   {
-    "id": "863570",
-    "name": "Kettlebell 45",
-    "start": "2026-11-24T16:00:00.000Z",
-    "end": "2026-11-24T16:45:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Jassi Koskimies",
-    "free": 25,
-    "capacity": 30,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-11-24"
-  },
-  {
-    "id": "863605",
-    "name": "BODYPUMP™ på svenska",
-    "start": "2026-11-24T17:00:00.000Z",
-    "end": "2026-11-24T18:00:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Anette Bäckman",
-    "free": 46,
-    "capacity": 48,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-11-24"
-  },
-  {
-    "id": "863640",
-    "name": "Power Circuit Beginners",
-    "start": "2026-11-24T17:05:00.000Z",
-    "end": "2026-11-24T18:05:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Jassi Koskimies",
-    "free": 1,
-    "capacity": 16,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-11-24"
-  },
-  {
     "id": "863675",
     "name": "Pilates 45",
     "start": "2026-11-25T14:25:00.000Z",
@@ -282,7 +246,7 @@
     "end": "2026-12-02T15:10:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Panu Erästö",
-    "free": 39,
+    "free": 33,
     "capacity": 40,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-02"
@@ -294,7 +258,7 @@
     "end": "2026-12-02T16:20:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Helena Pasanen",
-    "free": 39,
+    "free": 34,
     "capacity": 40,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-02"
@@ -306,7 +270,7 @@
     "end": "2026-12-02T17:30:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Runo Salonen",
-    "free": 39,
+    "free": 40,
     "capacity": 40,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-02"
@@ -330,7 +294,7 @@
     "end": "2026-12-03T16:55:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Eija Karonen",
-    "free": 44,
+    "free": 45,
     "capacity": 48,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-03"
@@ -378,7 +342,7 @@
     "end": "2026-12-04T16:15:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Eija Karonen",
-    "free": 38,
+    "free": 37,
     "capacity": 40,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-04"
@@ -402,7 +366,7 @@
     "end": "2026-12-05T10:40:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Stella Dimitrova",
-    "free": 43,
+    "free": 40,
     "capacity": 48,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-05"
@@ -426,7 +390,7 @@
     "end": "2026-12-07T15:45:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Panu Erästö",
-    "free": 16,
+    "free": 10,
     "capacity": 16,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-07"
@@ -450,7 +414,7 @@
     "end": "2026-12-07T17:35:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Kirsi Ketola",
-    "free": 40,
+    "free": 38,
     "capacity": 40,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-07"
@@ -706,5 +670,41 @@
     "capacity": 40,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-08"
+  },
+  {
+    "id": "863678",
+    "name": "Pilates 45",
+    "start": "2026-12-16T14:25:00.000Z",
+    "end": "2026-12-16T15:10:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Panu Erästö",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-16"
+  },
+  {
+    "id": "863713",
+    "name": "Body",
+    "start": "2026-12-16T15:20:00.000Z",
+    "end": "2026-12-16T16:20:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Helena Pasanen",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-16"
+  },
+  {
+    "id": "863748",
+    "name": "BODYCOMBAT™",
+    "start": "2026-12-16T16:30:00.000Z",
+    "end": "2026-12-16T17:30:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Runo Salonen",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-16"
   }
 ]

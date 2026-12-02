@@ -54,7 +54,7 @@
     "end": "2026-12-02T16:00:00.000Z",
     "location": "Yliopistokampukset",
     "instructor": "Kukka-Maaria Vuorikoski",
-    "free": 18,
+    "free": 16,
     "capacity": 20,
     "source": "Group Exercise Campuses",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/13/-/-/-/-/~date=2026-12-02"
@@ -66,7 +66,7 @@
     "end": "2026-12-07T16:15:00.000Z",
     "location": "Yliopistokampukset",
     "instructor": "Inari Nikkanen",
-    "free": 15,
+    "free": 14,
     "capacity": 15,
     "source": "Group Exercise Campuses",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/13/-/-/-/-/~date=2026-12-07"
@@ -137,10 +137,22 @@
     "start": "2026-12-15T15:15:00.000Z",
     "end": "2026-12-15T16:00:00.000Z",
     "location": "Yliopistokampukset",
-    "instructor": "Hanna Kosonen",
+    "instructor": "Inari Nikkanen",
     "free": 20,
     "capacity": 20,
     "source": "Group Exercise Campuses",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/13/-/-/-/-/~date=2026-12-15"
+  },
+  {
+    "id": "868398",
+    "name": "Gentle Hatha Yoga 45 in English (Teatterikorkeakoulu Sörnäinen, sali 523)",
+    "start": "2026-12-16T15:15:00.000Z",
+    "end": "2026-12-16T16:00:00.000Z",
+    "location": "Yliopistokampukset",
+    "instructor": "Stella Dimitrova",
+    "free": 20,
+    "capacity": 20,
+    "source": "Group Exercise Campuses",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/13/-/-/-/-/~date=2026-12-16"
   }
 ]

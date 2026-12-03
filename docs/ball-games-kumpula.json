@@ -1,53 +1,5 @@
 [
   {
-    "id": "876271",
-    "name": "Lentopallo: pelurivuoro",
-    "start": "2026-11-25T14:00:00.000Z",
-    "end": "2026-11-25T16:00:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "",
-    "free": 0,
-    "capacity": 14,
-    "source": "Ball Games Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-11-25"
-  },
-  {
-    "id": "876287",
-    "name": "Koripallo: rentovuoro",
-    "start": "2026-11-26T14:00:00.000Z",
-    "end": "2026-11-26T16:00:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "",
-    "free": 9,
-    "capacity": 18,
-    "source": "Ball Games Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-11-26"
-  },
-  {
-    "id": "880778",
-    "name": "Lentopallo: ohjattu vuoro",
-    "start": "2026-11-26T14:15:00.000Z",
-    "end": "2026-11-26T15:30:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "Krista Kekkonen",
-    "free": 7,
-    "capacity": 14,
-    "source": "Ball Games Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-11-26"
-  },
-  {
-    "id": "880757",
-    "name": "Lentopallo: rentovuoro",
-    "start": "2026-11-26T15:30:00.000Z",
-    "end": "2026-11-26T17:00:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "",
-    "free": 2,
-    "capacity": 14,
-    "source": "Ball Games Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-11-26"
-  },
-  {
     "id": "876300",
     "name": "Lentopallo: rentovuoro",
     "start": "2026-11-27T13:30:00.000Z",
@@ -162,7 +114,7 @@
     "end": "2026-12-03T16:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "",
-    "free": 18,
+    "free": 7,
     "capacity": 18,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-03"
@@ -174,7 +126,7 @@
     "end": "2026-12-03T15:30:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Krista Kekkonen",
-    "free": 6,
+    "free": 10,
     "capacity": 14,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-03"
@@ -210,7 +162,7 @@
     "end": "2026-12-05T10:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "",
-    "free": 15,
+    "free": 14,
     "capacity": 15,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-05"
@@ -270,7 +222,7 @@
     "end": "2026-12-08T16:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "",
-    "free": 5,
+    "free": 2,
     "capacity": 14,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-08"
@@ -282,7 +234,7 @@
     "end": "2026-12-08T19:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "",
-    "free": 12,
+    "free": 8,
     "capacity": 12,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-08"
@@ -294,7 +246,7 @@
     "end": "2026-12-09T16:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "",
-    "free": 14,
+    "free": 0,
     "capacity": 14,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-09"
@@ -454,5 +406,41 @@
     "capacity": 14,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-16"
+  },
+  {
+    "id": "876290",
+    "name": "Koripallo: rentovuoro",
+    "start": "2026-12-17T14:00:00.000Z",
+    "end": "2026-12-17T16:00:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "",
+    "free": 18,
+    "capacity": 18,
+    "source": "Ball Games Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-17"
+  },
+  {
+    "id": "880781",
+    "name": "Lentopallo: ohjattu vuoro",
+    "start": "2026-12-17T14:15:00.000Z",
+    "end": "2026-12-17T15:30:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Krista Kekkonen",
+    "free": 14,
+    "capacity": 14,
+    "source": "Ball Games Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-17"
+  },
+  {
+    "id": "880760",
+    "name": "Lentopallo: rentovuoro",
+    "start": "2026-12-17T15:30:00.000Z",
+    "end": "2026-12-17T17:00:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "",
+    "free": 14,
+    "capacity": 14,
+    "source": "Ball Games Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-17"
   }
 ]

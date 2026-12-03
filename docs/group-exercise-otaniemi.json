@@ -1,113 +1,5 @@
 [
   {
-    "id": "882961",
-    "name": "Gym workshop: Strength Training from a Movement Control Perspective",
-    "start": "2026-11-25T13:50:00.000Z",
-    "end": "2026-11-25T15:50:00.000Z",
-    "location": "UniSport Otaniemi",
-    "instructor": "Petri Ekqvist",
-    "free": 8,
-    "capacity": 10,
-    "source": "Group Exercise Otaniemi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-11-25"
-  },
-  {
-    "id": "866098",
-    "name": "BODYBALANCE™ in English",
-    "start": "2026-11-25T15:10:00.000Z",
-    "end": "2026-11-25T16:10:00.000Z",
-    "location": "UniSport Otaniemi",
-    "instructor": "Karoliina Hakkarainen",
-    "free": 16,
-    "capacity": 28,
-    "source": "Group Exercise Otaniemi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-11-25"
-  },
-  {
-    "id": "866231",
-    "name": "Power Circuit Beginners in English",
-    "start": "2026-11-25T16:10:00.000Z",
-    "end": "2026-11-25T17:10:00.000Z",
-    "location": "UniSport Otaniemi",
-    "instructor": "Jaakko Kuusisto",
-    "free": 3,
-    "capacity": 12,
-    "source": "Group Exercise Otaniemi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-11-25"
-  },
-  {
-    "id": "866140",
-    "name": "Pilates",
-    "start": "2026-11-25T16:15:00.000Z",
-    "end": "2026-11-25T17:15:00.000Z",
-    "location": "UniSport Otaniemi",
-    "instructor": "Kirsi Ketola",
-    "free": 2,
-    "capacity": 28,
-    "source": "Group Exercise Otaniemi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-11-25"
-  },
-  {
-    "id": "866182",
-    "name": "Kettlebell 45 in English",
-    "start": "2026-11-25T17:20:00.000Z",
-    "end": "2026-11-25T18:05:00.000Z",
-    "location": "UniSport Otaniemi",
-    "instructor": "Jaakko Kuusisto",
-    "free": 13,
-    "capacity": 25,
-    "source": "Group Exercise Otaniemi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-11-25"
-  },
-  {
-    "id": "866300",
-    "name": "Physio Neck & Back 45",
-    "start": "2026-11-26T14:15:00.000Z",
-    "end": "2026-11-26T15:00:00.000Z",
-    "location": "UniSport Otaniemi",
-    "instructor": "Adele Salonen",
-    "free": 22,
-    "capacity": 28,
-    "source": "Group Exercise Otaniemi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-11-26"
-  },
-  {
-    "id": "883043",
-    "name": "Gym workshop: GBD-German body composition",
-    "start": "2026-11-26T15:00:00.000Z",
-    "end": "2026-11-26T17:00:00.000Z",
-    "location": "UniSport Otaniemi",
-    "instructor": "Andres Sanchez Reyes",
-    "free": 9,
-    "capacity": 10,
-    "source": "Group Exercise Otaniemi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-11-26"
-  },
-  {
-    "id": "866341",
-    "name": "TUNTIMUUTOS: Dance Choreo Commercial",
-    "start": "2026-11-26T15:10:00.000Z",
-    "end": "2026-11-26T16:10:00.000Z",
-    "location": "UniSport Otaniemi",
-    "instructor": "Sara Omar",
-    "free": 13,
-    "capacity": 25,
-    "source": "Group Exercise Otaniemi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-11-26"
-  },
-  {
-    "id": "866376",
-    "name": "BODYCOMBAT™ in English",
-    "start": "2026-11-26T16:15:00.000Z",
-    "end": "2026-11-26T17:15:00.000Z",
-    "location": "UniSport Otaniemi",
-    "instructor": "Jassi Koskimies",
-    "free": 15,
-    "capacity": 25,
-    "source": "Group Exercise Otaniemi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-11-26"
-  },
-  {
     "id": "866411",
     "name": "Pilates 45 in English",
     "start": "2026-11-26T17:20:00.000Z",
@@ -354,7 +246,7 @@
     "end": "2026-12-03T15:00:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Adele Salonen",
-    "free": 27,
+    "free": 25,
     "capacity": 28,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-03"
@@ -366,7 +258,7 @@
     "end": "2026-12-03T16:10:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Stella Siira",
-    "free": 21,
+    "free": 16,
     "capacity": 25,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-03"
@@ -378,7 +270,7 @@
     "end": "2026-12-03T17:15:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Hanna Huumonen",
-    "free": 18,
+    "free": 13,
     "capacity": 25,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-03"
@@ -390,7 +282,7 @@
     "end": "2026-12-03T18:05:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Hanna Huumonen",
-    "free": 25,
+    "free": 23,
     "capacity": 28,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-03"
@@ -402,7 +294,7 @@
     "end": "2026-12-04T15:45:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Hanna Autio",
-    "free": 12,
+    "free": 7,
     "capacity": 25,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-04"
@@ -414,7 +306,7 @@
     "end": "2026-12-04T17:00:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Hanna Autio",
-    "free": 26,
+    "free": 25,
     "capacity": 28,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-04"
@@ -438,7 +330,7 @@
     "end": "2026-12-05T11:40:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Adele Salonen",
-    "free": 26,
+    "free": 24,
     "capacity": 28,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-05"
@@ -450,7 +342,7 @@
     "end": "2026-12-06T14:40:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Altinay Kapsiz",
-    "free": 22,
+    "free": 21,
     "capacity": 25,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-06"
@@ -462,7 +354,7 @@
     "end": "2026-12-06T16:30:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Jassi Koskimies",
-    "free": 15,
+    "free": 13,
     "capacity": 25,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-06"
@@ -474,7 +366,7 @@
     "end": "2026-12-07T16:10:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Mirva Kivinen",
-    "free": 25,
+    "free": 24,
     "capacity": 25,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-07"
@@ -486,7 +378,7 @@
     "end": "2026-12-07T17:20:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Mirva Kivinen",
-    "free": 23,
+    "free": 22,
     "capacity": 25,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-07"
@@ -498,7 +390,7 @@
     "end": "2026-12-07T18:25:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Sirpa Rantanen",
-    "free": 25,
+    "free": 24,
     "capacity": 25,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-07"
@@ -510,7 +402,7 @@
     "end": "2026-12-08T10:00:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Hanna Autio",
-    "free": 25,
+    "free": 24,
     "capacity": 25,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-08"
@@ -546,7 +438,7 @@
     "end": "2026-12-08T18:25:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Jessica Suni",
-    "free": 25,
+    "free": 24,
     "capacity": 25,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-08"

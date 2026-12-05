@@ -1,29 +1,5 @@
 [
   {
-    "id": "864078",
-    "name": "BODYPUMP™  in English",
-    "start": "2026-11-28T08:15:00.000Z",
-    "end": "2026-11-28T09:15:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Mirjam Rabi",
-    "free": 36,
-    "capacity": 48,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-11-28"
-  },
-  {
-    "id": "864112",
-    "name": "TUNTIMUUTOS: Ashtanga Yoga 75 in English",
-    "start": "2026-11-28T09:25:00.000Z",
-    "end": "2026-11-28T10:40:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Outi Sirviö",
-    "free": 36,
-    "capacity": 48,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-11-28"
-  },
-  {
     "id": "864146",
     "name": "Power Circuit",
     "start": "2026-11-29T10:00:00.000Z",
@@ -246,7 +222,7 @@
     "end": "2026-12-05T09:15:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Elias Uusi-Rauva",
-    "free": 47,
+    "free": 31,
     "capacity": 48,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-05"
@@ -258,7 +234,7 @@
     "end": "2026-12-05T10:40:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Stella Dimitrova",
-    "free": 39,
+    "free": 33,
     "capacity": 48,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-05"
@@ -294,7 +270,7 @@
     "end": "2026-12-07T16:15:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Elias Uusi-Rauva",
-    "free": 47,
+    "free": 46,
     "capacity": 48,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-07"

@@ -162,7 +162,7 @@
     "end": "2026-12-07T19:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "",
-    "free": 18,
+    "free": 16,
     "capacity": 18,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-07"
@@ -174,7 +174,7 @@
     "end": "2026-12-08T16:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "",
-    "free": 0,
+    "free": 1,
     "capacity": 14,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-08"
@@ -186,7 +186,7 @@
     "end": "2026-12-08T19:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "",
-    "free": 3,
+    "free": 0,
     "capacity": 12,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-08"
@@ -222,7 +222,7 @@
     "end": "2026-12-10T15:30:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Krista Kekkonen",
-    "free": 9,
+    "free": 7,
     "capacity": 14,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-10"

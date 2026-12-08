@@ -11,344 +11,8 @@ X-WR-TIMEZONE:Europe/Helsinki
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
-UID:867537@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T053000Z
-DTEND:20261201T063000Z
-SUMMARY:Flow Yoga
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Outi Sirviö\nFree spots when
-  last checked: 9 / 18\nBooking opens 6 days before. Cancel at least 2 h b
- efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
-  run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
- rt before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Flow Yoga
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:868984@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T090000Z
-DTEND:20261201T100000Z
-SUMMARY:Body
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Milla Valjus\nFree spots when
-  last checked: 29 / 40\nBooking opens 6 days before. Cancel at least 2 h 
- before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
- t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
- ort before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Body
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:869019@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T103000Z
-DTEND:20261201T114500Z
-SUMMARY:Yin Yoga 75
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Peppina Lindfors\nFree spots 
- when last checked: 30 / 40\nBooking opens 6 days before. Cancel at least 
- 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
- — not run or endorsed by UniSport. Data may be stale\; always verify on
-  UniSport before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Yin Yoga 75
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:869054@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T120000Z
-DTEND:20261201T130000Z
-SUMMARY:Pilates
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Susanna Keski-Kohtamäki\nFre
- e spots when last checked: 13 / 40\nBooking opens 6 days before. Cancel a
- t least 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made cal
- endar — not run or endorsed by UniSport. Data may be stale\; always ver
- ify on UniSport before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Pilates
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:882638@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T131000Z
-DTEND:20261201T141000Z
-SUMMARY:Dance Choreo Showjazz
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Stella Siira\nFree spots when
-  last checked: 28 / 40\nBooking opens 6 days before. Cancel at least 2 h 
- before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
- t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
- ort before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Dance Choreo Showjazz
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:869113@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T141500Z
-DTEND:20261201T150000Z
-SUMMARY:BODYCOMBAT™ 45 på svenska
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Pieter Claes\nFree spots when
-  last checked: 16 / 35\nBooking opens 6 days before. Cancel at least 2 h 
- before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
- t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
- ort before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:BODYCOMBAT™ 45 på svenska
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:867572@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T143000Z
-DTEND:20261201T151500Z
-SUMMARY:Physio Neck & Back 45
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Mareike Vogt\nFree spots when
-  last checked: 2 / 16\nBooking opens 6 days before. Cancel at least 2 h b
- efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
-  run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
- rt before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Physio Neck & Back 45
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:870493@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T150500Z
-DTEND:20261201T162000Z
-SUMMARY:Spin Endurance 75
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Iivari Tiusanen\nFree spots w
- hen last checked: 1 / 25\nBooking opens 6 days before. Cancel at least 2 
- h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
- not run or endorsed by UniSport. Data may be stale\; always verify on Uni
- Sport before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Spin Endurance 75
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:869148@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T151000Z
-DTEND:20261201T161000Z
-SUMMARY:BODYPUMP™
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Mari Mäki-Torkko\nFree spots
-  when last checked: 0 / 43\nBooking opens 6 days before. Cancel at least 
- 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
- — not run or endorsed by UniSport. Data may be stale\; always verify on
-  UniSport before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:BODYPUMP™
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:867677@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T153000Z
-DTEND:20261201T161500Z
-SUMMARY:Indoor Cardio
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Katri Djerf\nFree spots when 
- last checked: 11 / 18\nBooking opens 6 days before. Cancel at least 2 h b
- efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
-  run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
- rt before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Indoor Cardio
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:867642@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T162000Z
-DTEND:20261201T172000Z
-SUMMARY:Box Fit
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Marika Niskanen\nFree spots w
- hen last checked: 2 / 16\nBooking opens 6 days before. Cancel at least 2 
- h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
- not run or endorsed by UniSport. Data may be stale\; always verify on Uni
- Sport before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Box Fit
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:869183@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T162000Z
-DTEND:20261201T170500Z
-SUMMARY:Pilates 45
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Inari Nikkanen\nFree spots wh
- en last checked: 22 / 45\nBooking opens 6 days before. Cancel at least 2 
- h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
- not run or endorsed by UniSport. Data may be stale\; always verify on Uni
- Sport before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Pilates 45
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:870528@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T163000Z
-DTEND:20261201T170000Z
-SUMMARY:Spin HIIT 30
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Iivari Tiusanen\nFree spots w
- hen last checked: 16 / 25\nBooking opens 6 days before. Cancel at least 2
-  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
-  not run or endorsed by UniSport. Data may be stale\; always verify on Un
- iSport before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Spin HIIT 30
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:867769@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T171000Z
-DTEND:20261201T172000Z
-SUMMARY:Spin Intro
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Kirsi Ketola\nFree spots when
-  last checked: 0\nBooking opens 6 days before. Cancel at least 2 h before
-  to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not run 
- or endorsed by UniSport. Data may be stale\; always verify on UniSport be
- fore relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Spin Intro
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:869218@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T171500Z
-DTEND:20261201T174500Z
-SUMMARY:Core Training 30
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Katri Djerf\nFree spots when 
- last checked: 15 / 35\nBooking opens 6 days before. Cancel at least 2 h b
- efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
-  run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
- rt before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Core Training 30
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:867804@unisport-calendar
-DTSTAMP:20261208T042137Z
-DTSTART:20261201T172000Z
-DTEND:20261201T180500Z
-SUMMARY:Spin Easy 45
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-01\nInstructor: Kirsi Ketola\nFree spots when
-  last checked: 2 / 25\nBooking opens 6 days before. Cancel at least 2 h b
- efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
-  run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
- rt before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-01
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Spin Easy 45
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:870433@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261201T173000Z
 DTEND:20261201T184500Z
 SUMMARY:Gentle Hatha Yoga  + Mindful Moment75
@@ -369,7 +33,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869253@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261201T180000Z
 DTEND:20261201T190000Z
 SUMMARY:BODYBALANCE™ in English
@@ -390,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:871762@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261202T060000Z
 DTEND:20261202T064500Z
 SUMMARY:Pilates 45
@@ -411,7 +75,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869288@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261202T085000Z
 DTEND:20261202T095000Z
 SUMMARY:BODYPUMP™
@@ -432,7 +96,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869323@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261202T125500Z
 DTEND:20261202T135500Z
 SUMMARY:Pilates
@@ -453,7 +117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869358@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261202T140000Z
 DTEND:20261202T150000Z
 SUMMARY:Dance Choreo
@@ -474,7 +138,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869358@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261202T140000Z
 DTEND:20261202T150000Z
 SUMMARY:Dance Choreo Showjazz (Uusi koreografia)
@@ -495,7 +159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869358@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261202T140000Z
 DTEND:20261202T150000Z
 SUMMARY:Dance Choreo Dancehall
@@ -516,7 +180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867874@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261202T143000Z
 DTEND:20261202T150000Z
 SUMMARY:Spin HIIT 30
@@ -537,7 +201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867909@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261202T151000Z
 DTEND:20261202T161000Z
 SUMMARY:Spin Endurance
@@ -558,7 +222,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869393@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261202T151000Z
 DTEND:20261202T154000Z
 SUMMARY:Core Training 30
@@ -579,7 +243,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867839@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261202T151500Z
 DTEND:20261202T161500Z
 SUMMARY:Flow Yoga in English
@@ -600,7 +264,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869428@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261202T154500Z
 DTEND:20261202T164500Z
 SUMMARY:BODYJAM™
@@ -621,7 +285,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867979@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261202T160000Z
 DTEND:20261202T164500Z
 SUMMARY:Indoor Cardio
@@ -642,7 +306,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867944@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261202T163000Z
 DTEND:20261202T173000Z
 SUMMARY:Spin Intensive
@@ -663,7 +327,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869463@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261202T170000Z
 DTEND:20261202T174500Z
 SUMMARY:Pilates 45
@@ -684,7 +348,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869498@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261202T180000Z
 DTEND:20261202T191500Z
 SUMMARY:Yin Yoga 75
@@ -705,7 +369,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869534@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261203T051500Z
 DTEND:20261203T061500Z
 SUMMARY:BODYPUMP™
@@ -726,7 +390,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869569@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261203T064500Z
 DTEND:20261203T074500Z
 SUMMARY:Pilates
@@ -747,7 +411,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869604@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261203T085000Z
 DTEND:20261203T095000Z
 SUMMARY:BODYCOMBAT™
@@ -768,7 +432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868014@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261203T090000Z
 DTEND:20261203T094500Z
 SUMMARY:Physio Neck & Back 45
@@ -789,7 +453,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870563@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261203T095500Z
 DTEND:20261203T100500Z
 SUMMARY:Spin Intro
@@ -810,7 +474,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870598@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261203T100500Z
 DTEND:20261203T105000Z
 SUMMARY:Spin Easy 45
@@ -831,7 +495,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869639@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261203T125500Z
 DTEND:20261203T135500Z
 SUMMARY:Dance Choreo Hiphop
@@ -852,7 +516,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869674@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261203T141000Z
 DTEND:20261203T151000Z
 SUMMARY:Mobility
@@ -873,7 +537,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868119@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261203T151500Z
 DTEND:20261203T160000Z
 SUMMARY:Indoor Cardio
@@ -894,7 +558,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869709@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261203T151500Z
 DTEND:20261203T160000Z
 SUMMARY:LES MILLS DANCE™
@@ -915,7 +579,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868084@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261203T153000Z
 DTEND:20261203T163000Z
 SUMMARY:Spin Heavy
@@ -936,7 +600,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869744@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261203T160500Z
 DTEND:20261203T170500Z
 SUMMARY:BODYCOMBAT™ in English
@@ -957,7 +621,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868049@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261203T171000Z
 DTEND:20261203T182500Z
 SUMMARY:Ashtanga Yoga 75
@@ -978,7 +642,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869779@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261203T171500Z
 DTEND:20261203T181500Z
 SUMMARY:BODYPUMP™  in English
@@ -999,7 +663,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:880994@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261204T060000Z
 DTEND:20261204T071500Z
 SUMMARY:Gentle Hatha Yoga 75
@@ -1020,7 +684,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869814@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261204T094000Z
 DTEND:20261204T102500Z
 SUMMARY:Mobility 45
@@ -1041,7 +705,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869849@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261204T103000Z
 DTEND:20261204T113000Z
 SUMMARY:Pilates
@@ -1062,7 +726,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868154@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261204T123000Z
 DTEND:20261204T134500Z
 SUMMARY:Ashtanga Yoga 75
@@ -1083,7 +747,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869884@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261204T124500Z
 DTEND:20261204T134500Z
 SUMMARY:BODYCOMBAT™
@@ -1104,7 +768,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869919@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261204T141500Z
 DTEND:20261204T151500Z
 SUMMARY:Zumba™
@@ -1125,7 +789,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868189@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261204T142500Z
 DTEND:20261204T152500Z
 SUMMARY:Easy Training
@@ -1146,7 +810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868224@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261204T145500Z
 DTEND:20261204T162500Z
 SUMMARY:Spin Endurance 90
@@ -1167,7 +831,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869954@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261204T152500Z
 DTEND:20261204T162500Z
 SUMMARY:Pilates
@@ -1188,7 +852,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869989@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261204T164000Z
 DTEND:20261204T174000Z
 SUMMARY:BODYPUMP™
@@ -1209,7 +873,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870025@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261205T073000Z
 DTEND:20261205T084500Z
 SUMMARY:Flow Yoga 75
@@ -1230,7 +894,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868259@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261205T084500Z
 DTEND:20261205T100000Z
 SUMMARY:Spin Intensive 75
@@ -1251,7 +915,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870059@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261205T090000Z
 DTEND:20261205T100000Z
 SUMMARY:BODYPUMP™
@@ -1272,7 +936,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870667@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261205T101500Z
 DTEND:20261205T111500Z
 SUMMARY:BODYCOMBAT™
@@ -1293,7 +957,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870093@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261205T113000Z
 DTEND:20261205T123000Z
 SUMMARY:BODYBALANCE™
@@ -1314,7 +978,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870127@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261205T142000Z
 DTEND:20261205T152000Z
 SUMMARY:TUNTIMUUTOS: Bodyjam
@@ -1335,7 +999,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870161@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261206T080000Z
 DTEND:20261206T091500Z
 SUMMARY:Yin Yoga 75
@@ -1356,7 +1020,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870195@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261206T110000Z
 DTEND:20261206T120000Z
 SUMMARY:BODYPUMP™  in English
@@ -1377,7 +1041,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870229@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261206T121500Z
 DTEND:20261206T131500Z
 SUMMARY:Pilates in English
@@ -1398,7 +1062,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870331@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261206T154000Z
 DTEND:20261206T164000Z
 SUMMARY:Dance Choreo Commercial in English
@@ -1419,7 +1083,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868780@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261207T085000Z
 DTEND:20261207T095000Z
 SUMMARY:BODYBALANCE™
@@ -1440,7 +1104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870701@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261207T110000Z
 DTEND:20261207T120000Z
 SUMMARY:Pilates
@@ -1461,7 +1125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868848@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261207T125000Z
 DTEND:20261207T140500Z
 SUMMARY:Ashtanga Yoga in English 75
@@ -1482,7 +1146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868882@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261207T141500Z
 DTEND:20261207T151500Z
 SUMMARY:BODYJAM™
@@ -1503,7 +1167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868882@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261207T141500Z
 DTEND:20261207T151500Z
 SUMMARY:TUNTIMUUTOS: LES MILLS DANCE™
@@ -1524,7 +1188,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867503@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261207T150000Z
 DTEND:20261207T160000Z
 SUMMARY:Spin Endurance
@@ -1545,7 +1209,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867367@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261207T152500Z
 DTEND:20261207T162500Z
 SUMMARY:BODYBALANCE™
@@ -1566,7 +1230,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868916@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261207T152500Z
 DTEND:20261207T162500Z
 SUMMARY:Interval Step
@@ -1587,7 +1251,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867435@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261207T161500Z
 DTEND:20261207T171500Z
 SUMMARY:Spin Heavy in English
@@ -1608,7 +1272,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868950@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261207T163500Z
 DTEND:20261207T173500Z
 SUMMARY:Circuit Training
@@ -1629,7 +1293,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870769@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261207T164500Z
 DTEND:20261207T174500Z
 SUMMARY:Pilates
@@ -1650,7 +1314,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870399@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261207T174500Z
 DTEND:20261207T184500Z
 SUMMARY:Dance Choreo Commercial in English (New choreography)
@@ -1671,7 +1335,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:882593@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261207T175500Z
 DTEND:20261207T185500Z
 SUMMARY:Flow Yoga in English
@@ -1692,7 +1356,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867538@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T053000Z
 DTEND:20261208T063000Z
 SUMMARY:Flow Yoga
@@ -1713,17 +1377,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867538@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T053000Z
 DTEND:20261208T063000Z
 SUMMARY:Flow Yoga in English
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-08\nInstructor: Stella Dimitrova\nFree spots 
- when last checked: 13 / 18\nBooking opens 6 days before. Cancel at least 
- 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
- — not run or endorsed by UniSport. Data may be stale\; always verify on
-  UniSport before relying on it.
+ when last checked: 9 / 18\nBooking opens 6 days before. Cancel at least 2
+  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
+  not run or endorsed by UniSport. Data may be stale\; always verify on Un
+ iSport before relying on it.
 URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
  ~date=2026-12-08
 BEGIN:VALARM
@@ -1734,7 +1398,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868985@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T090000Z
 DTEND:20261208T100000Z
 SUMMARY:Body
@@ -1753,15 +1417,35 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:868985@unisport-calendar
+DTSTAMP:20261208T181743Z
+DTSTART:20261208T090000Z
+DTEND:20261208T100000Z
+SUMMARY:PERUTTU: Body
+LOCATION:UniSport Kluuvi
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/3/1/-/-/-/-/~date=2026-12-08\nFree spots when last checked: 0\nBooking 
+ opens 6 days before. Cancel at least 2 h before to avoid the 5 EUR fee.\n
+ Unofficial\, student-made calendar — not run or endorsed by UniSport. D
+ ata may be stale\; always verify on UniSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
+ ~date=2026-12-08
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PERUTTU: Body
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:869020@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T103000Z
 DTEND:20261208T114500Z
 SUMMARY:Yin Yoga 75
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-08\nInstructor: Peppina Lindfors\nFree spots 
- when last checked: 31 / 40\nBooking opens 6 days before. Cancel at least 
+ when last checked: 24 / 40\nBooking opens 6 days before. Cancel at least 
  2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
  — not run or endorsed by UniSport. Data may be stale\; always verify on
   UniSport before relying on it.
@@ -1775,14 +1459,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869055@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T120000Z
 DTEND:20261208T130000Z
 SUMMARY:Pilates
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-08\nInstructor: Susanna Keski-Kohtamäki\nFre
- e spots when last checked: 23 / 40\nBooking opens 6 days before. Cancel a
+ e spots when last checked: 20 / 40\nBooking opens 6 days before. Cancel a
  t least 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made cal
  endar — not run or endorsed by UniSport. Data may be stale\; always ver
  ify on UniSport before relying on it.
@@ -1796,14 +1480,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:882639@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T131000Z
 DTEND:20261208T141000Z
 SUMMARY:Dance Choreo Showjazz
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-08\nInstructor: Stella Siira\nFree spots when
-  last checked: 33 / 40\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 30 / 40\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -1817,14 +1501,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869114@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T141500Z
 DTEND:20261208T150000Z
 SUMMARY:BODYCOMBAT™ 45 på svenska
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-08\nInstructor: Pieter Claes\nFree spots when
-  last checked: 27 / 35\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 18 / 35\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -1838,14 +1522,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867573@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T143000Z
 DTEND:20261208T151500Z
 SUMMARY:Physio Neck & Back 45
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-08\nInstructor: Mareike Vogt\nFree spots when
-  last checked: 1 / 16\nBooking opens 6 days before. Cancel at least 2 h b
+  last checked: 2 / 16\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -1859,14 +1543,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870494@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T150500Z
 DTEND:20261208T162000Z
 SUMMARY:Spin Endurance 75
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-08\nInstructor: Iivari Tiusanen\nFree spots w
- hen last checked: 5 / 25\nBooking opens 6 days before. Cancel at least 2 
+ hen last checked: 7 / 25\nBooking opens 6 days before. Cancel at least 2 
  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
  not run or endorsed by UniSport. Data may be stale\; always verify on Uni
  Sport before relying on it.
@@ -1880,7 +1564,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869149@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T151000Z
 DTEND:20261208T161000Z
 SUMMARY:BODYPUMP™
@@ -1901,14 +1585,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867678@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T153000Z
 DTEND:20261208T161500Z
 SUMMARY:Indoor Cardio
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-08\nInstructor: Milla Valjus\nFree spots when
-  last checked: 14 / 18\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 11 / 18\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -1922,7 +1606,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867643@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T162000Z
 DTEND:20261208T172000Z
 SUMMARY:Box Fit
@@ -1943,14 +1627,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869184@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T162000Z
 DTEND:20261208T170500Z
 SUMMARY:Pilates 45
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-08\nInstructor: Kirsi Ketola\nFree spots when
-  last checked: 20 / 45\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 17 / 45\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -1963,15 +1647,36 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:867643@unisport-calendar
+DTSTAMP:20261208T181743Z
+DTSTART:20261208T162000Z
+DTEND:20261208T170500Z
+SUMMARY:TUNTIMUUTOS: HIIT 45
+LOCATION:UniSport Kluuvi
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/3/1/-/-/-/-/~date=2026-12-08\nInstructor: Milla Valjus\nFree spots when
+  last checked: 6 / 16\nBooking opens 6 days before. Cancel at least 2 h b
+ efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
+  run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
+ rt before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
+ ~date=2026-12-08
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TUNTIMUUTOS: HIIT 45
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:870529@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T163000Z
 DTEND:20261208T170000Z
 SUMMARY:Spin HIIT 30
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-08\nInstructor: Iivari Tiusanen\nFree spots w
- hen last checked: 11 / 25\nBooking opens 6 days before. Cancel at least 2
+ hen last checked: 16 / 25\nBooking opens 6 days before. Cancel at least 2
   h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
   not run or endorsed by UniSport. Data may be stale\; always verify on Un
  iSport before relying on it.
@@ -1985,7 +1690,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867770@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T171000Z
 DTEND:20261208T172000Z
 SUMMARY:Spin Intro
@@ -2006,7 +1711,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869219@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T171500Z
 DTEND:20261208T174500Z
 SUMMARY:Core Training 30
@@ -2027,14 +1732,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867805@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T172000Z
 DTEND:20261208T180500Z
 SUMMARY:Spin Easy 45
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-08\nInstructor: Kirsi Ketola\nFree spots when
-  last checked: 3 / 25\nBooking opens 6 days before. Cancel at least 2 h b
+  last checked: 6 / 25\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -2048,14 +1753,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870434@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T173000Z
 DTEND:20261208T184500Z
 SUMMARY:Gentle Hatha Yoga  + Mindful Moment75
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-08\nInstructor: Inari Nikkanen\nFree spots wh
- en last checked: 6 / 18\nBooking opens 6 days before. Cancel at least 2 h
+ en last checked: 5 / 18\nBooking opens 6 days before. Cancel at least 2 h
   before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — n
  ot run or endorsed by UniSport. Data may be stale\; always verify on UniS
  port before relying on it.
@@ -2069,14 +1774,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869254@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261208T180000Z
 DTEND:20261208T190000Z
 SUMMARY:BODYBALANCE™ in English
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-08\nInstructor: Katri Djerf\nFree spots when 
- last checked: 0 / 40\nBooking opens 6 days before. Cancel at least 2 h be
+ last checked: 8 / 40\nBooking opens 6 days before. Cancel at least 2 h be
  fore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not 
  run or endorsed by UniSport. Data may be stale\; always verify on UniSpor
  t before relying on it.
@@ -2090,7 +1795,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:871763@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261209T060000Z
 DTEND:20261209T064500Z
 SUMMARY:Pilates 45
@@ -2111,14 +1816,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869289@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261209T085000Z
 DTEND:20261209T095000Z
 SUMMARY:BODYPUMP™
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-09\nInstructor: Jenni Haukirauma\nFree spots 
- when last checked: 30 / 43\nBooking opens 6 days before. Cancel at least 
+ when last checked: 25 / 43\nBooking opens 6 days before. Cancel at least 
  2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
  — not run or endorsed by UniSport. Data may be stale\; always verify on
   UniSport before relying on it.
@@ -2132,7 +1837,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869324@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261209T125500Z
 DTEND:20261209T135500Z
 SUMMARY:Pilates
@@ -2153,7 +1858,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869359@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261209T140000Z
 DTEND:20261209T150000Z
 SUMMARY:Dance Choreo
@@ -2174,7 +1879,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869359@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261209T140000Z
 DTEND:20261209T150000Z
 SUMMARY:Dance Choreo Showjazz
@@ -2193,8 +1898,29 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:869359@unisport-calendar
+DTSTAMP:20261208T181743Z
+DTSTART:20261209T140000Z
+DTEND:20261209T144500Z
+SUMMARY:TUNTIMUUTOS: LES MILLS DANCE™
+LOCATION:UniSport Kluuvi
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/3/1/-/-/-/-/~date=2026-12-09\nInstructor: Mirjam Rabi\nFree spots when 
+ last checked: 29 / 40\nBooking opens 6 days before. Cancel at least 2 h b
+ efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
+  run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
+ rt before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
+ ~date=2026-12-09
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TUNTIMUUTOS: LES MILLS DANCE™
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:867875@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261209T143000Z
 DTEND:20261209T150000Z
 SUMMARY:Spin HIIT 30
@@ -2215,17 +1941,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867910@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261209T151000Z
 DTEND:20261209T161000Z
 SUMMARY:Spin Endurance
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-09\nInstructor: Iivari Tiusanen\nFree spots w
- hen last checked: 10 / 25\nBooking opens 6 days before. Cancel at least 2
-  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
-  not run or endorsed by UniSport. Data may be stale\; always verify on Un
- iSport before relying on it.
+ hen last checked: 2 / 25\nBooking opens 6 days before. Cancel at least 2 
+ h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
+ not run or endorsed by UniSport. Data may be stale\; always verify on Uni
+ Sport before relying on it.
 URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
  ~date=2026-12-09
 BEGIN:VALARM
@@ -2236,14 +1962,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869394@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261209T151000Z
 DTEND:20261209T154000Z
 SUMMARY:Core Training 30
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-09\nInstructor: Katri Djerf\nFree spots when 
- last checked: 26 / 35\nBooking opens 6 days before. Cancel at least 2 h b
+ last checked: 21 / 35\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -2257,7 +1983,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867840@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261209T151500Z
 DTEND:20261209T161500Z
 SUMMARY:Flow Yoga in English
@@ -2278,14 +2004,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869429@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261209T154500Z
 DTEND:20261209T164500Z
 SUMMARY:BODYJAM™
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-09\nInstructor: Liisa Laaksonen\nFree spots w
- hen last checked: 30 / 40\nBooking opens 6 days before. Cancel at least 2
+ hen last checked: 32 / 40\nBooking opens 6 days before. Cancel at least 2
   h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
   not run or endorsed by UniSport. Data may be stale\; always verify on Un
  iSport before relying on it.
@@ -2299,14 +2025,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867980@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261209T160000Z
 DTEND:20261209T164500Z
 SUMMARY:Indoor Cardio
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-09\nInstructor: Panu Erästö\nFree spots whe
- n last checked: 15 / 18\nBooking opens 6 days before. Cancel at least 2 h
+ n last checked: 14 / 18\nBooking opens 6 days before. Cancel at least 2 h
   before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — n
  ot run or endorsed by UniSport. Data may be stale\; always verify on UniS
  port before relying on it.
@@ -2320,14 +2046,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867945@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261209T163000Z
 DTEND:20261209T173000Z
 SUMMARY:Spin Intensive
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-09\nInstructor: Tero Vauraste\nFree spots whe
- n last checked: 9 / 25\nBooking opens 6 days before. Cancel at least 2 h 
+ n last checked: 3 / 25\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -2341,14 +2067,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869464@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261209T170000Z
 DTEND:20261209T174500Z
 SUMMARY:Pilates 45
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-09\nInstructor: Panu Erästö\nFree spots whe
- n last checked: 9 / 40\nBooking opens 6 days before. Cancel at least 2 h 
+ n last checked: 7 / 40\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -2362,14 +2088,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869499@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261209T180000Z
 DTEND:20261209T191500Z
 SUMMARY:Yin Yoga 75
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-09\nInstructor: Vesa Rouvinen\nFree spots whe
- n last checked: 28 / 40\nBooking opens 6 days before. Cancel at least 2 h
+ n last checked: 26 / 40\nBooking opens 6 days before. Cancel at least 2 h
   before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — n
  ot run or endorsed by UniSport. Data may be stale\; always verify on UniS
  port before relying on it.
@@ -2383,14 +2109,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870026@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261212T073000Z
 DTEND:20261212T084500Z
 SUMMARY:Flow Yoga 75
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-12\nInstructor: Anna Ahtiainen\nFree spots wh
- en last checked: 22 / 40\nBooking opens 6 days before. Cancel at least 2 
+ en last checked: 21 / 40\nBooking opens 6 days before. Cancel at least 2 
  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
  not run or endorsed by UniSport. Data may be stale\; always verify on Uni
  Sport before relying on it.
@@ -2404,14 +2130,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870060@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261212T090000Z
 DTEND:20261212T100000Z
 SUMMARY:BODYPUMP™
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-12\nInstructor: Eija Kolehmainen\nFree spots 
- when last checked: 18 / 38\nBooking opens 6 days before. Cancel at least 
+ when last checked: 16 / 38\nBooking opens 6 days before. Cancel at least 
  2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
  — not run or endorsed by UniSport. Data may be stale\; always verify on
   UniSport before relying on it.
@@ -2425,14 +2151,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870668@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261212T101500Z
 DTEND:20261212T111500Z
 SUMMARY:BODYCOMBAT™
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-12\nInstructor: Eija Karonen\nFree spots when
-  last checked: 33 / 40\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 32 / 40\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -2446,14 +2172,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870094@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261212T113000Z
 DTEND:20261212T123000Z
 SUMMARY:BODYBALANCE™
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-12\nInstructor: Eija Karonen\nFree spots when
-  last checked: 36 / 40\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 35 / 40\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -2467,7 +2193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870128@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261212T142000Z
 DTEND:20261212T152000Z
 SUMMARY:Dance Choreo Jazz
@@ -2488,7 +2214,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870162@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261213T080000Z
 DTEND:20261213T091500Z
 SUMMARY:Yin Yoga 75
@@ -2509,14 +2235,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:882585@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261213T093000Z
 DTEND:20261213T103000Z
 SUMMARY:BODYCOMBAT™
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-13\nInstructor: Kia Gluschkoff\nFree spots wh
- en last checked: 31 / 40\nBooking opens 6 days before. Cancel at least 2 
+ en last checked: 30 / 40\nBooking opens 6 days before. Cancel at least 2 
  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
  not run or endorsed by UniSport. Data may be stale\; always verify on Uni
  Sport before relying on it.
@@ -2530,14 +2256,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870196@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261213T110000Z
 DTEND:20261213T120000Z
 SUMMARY:BODYPUMP™  in English
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-13\nInstructor: Eveliina Sjöblom\nFree spots
-  when last checked: 23 / 38\nBooking opens 6 days before. Cancel at least
+  when last checked: 13 / 38\nBooking opens 6 days before. Cancel at least
   2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
  — not run or endorsed by UniSport. Data may be stale\; always verify on
   UniSport before relying on it.
@@ -2551,17 +2277,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870230@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261213T121500Z
 DTEND:20261213T131500Z
 SUMMARY:Pilates in English
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-13\nInstructor: Marianne Airisniemi\nFree spo
- ts when last checked: 19 / 40\nBooking opens 6 days before. Cancel at lea
- st 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar
-  — not run or endorsed by UniSport. Data may be stale\; always verify o
- n UniSport before relying on it.
+ ts when last checked: 6 / 40\nBooking opens 6 days before. Cancel at leas
+ t 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
+ — not run or endorsed by UniSport. Data may be stale\; always verify on
+  UniSport before relying on it.
 URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
  ~date=2026-12-13
 BEGIN:VALARM
@@ -2572,7 +2298,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:884568@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261213T133000Z
 DTEND:20261213T143000Z
 SUMMARY:Body
@@ -2593,14 +2319,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:884569@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261213T144000Z
 DTEND:20261213T152500Z
 SUMMARY:LES MILLS DANCE™ in English
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-13\nInstructor: Kimi Holm\nFree spots when la
- st checked: 20 / 35\nBooking opens 6 days before. Cancel at least 2 h bef
+ st checked: 12 / 35\nBooking opens 6 days before. Cancel at least 2 h bef
  ore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not r
  un or endorsed by UniSport. Data may be stale\; always verify on UniSport
   before relying on it.
@@ -2614,14 +2340,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870332@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261213T154000Z
 DTEND:20261213T164000Z
 SUMMARY:Dance Choreo Commercial in English
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-13\nInstructor: Jewel Alarcon\nFree spots whe
- n last checked: 18 / 40\nBooking opens 6 days before. Cancel at least 2 h
+ n last checked: 15 / 40\nBooking opens 6 days before. Cancel at least 2 h
   before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — n
  ot run or endorsed by UniSport. Data may be stale\; always verify on UniS
  port before relying on it.
@@ -2635,14 +2361,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868294@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261213T154500Z
 DTEND:20261213T164500Z
 SUMMARY:Spin Intensive
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-13\nInstructor: Katri Djerf\nFree spots when 
- last checked: 22 / 25\nBooking opens 6 days before. Cancel at least 2 h b
+ last checked: 14 / 25\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -2656,14 +2382,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870366@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261213T165000Z
 DTEND:20261213T175000Z
 SUMMARY:BODYBALANCE™
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-13\nInstructor: Katri Djerf\nFree spots when 
- last checked: 38 / 40\nBooking opens 6 days before. Cancel at least 2 h b
+ last checked: 32 / 40\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -2677,7 +2403,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868781@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261214T085000Z
 DTEND:20261214T095000Z
 SUMMARY:BODYBALANCE™
@@ -2698,14 +2424,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870702@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261214T110000Z
 DTEND:20261214T120000Z
 SUMMARY:Pilates
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-14\nInstructor: Katja Lilja\nFree spots when 
- last checked: 40 / 40\nBooking opens 6 days before. Cancel at least 2 h b
+ last checked: 38 / 40\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -2719,14 +2445,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868849@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261214T125000Z
 DTEND:20261214T140500Z
 SUMMARY:Ashtanga Yoga in English 75
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-14\nInstructor: Outi Sirviö\nFree spots when
-  last checked: 40 / 40\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 39 / 40\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -2740,14 +2466,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868883@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261214T141500Z
 DTEND:20261214T151500Z
 SUMMARY:BODYJAM™
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-14\nInstructor: Iina Hakola\nFree spots when 
- last checked: 40 / 40\nBooking opens 6 days before. Cancel at least 2 h b
+ last checked: 39 / 40\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -2761,7 +2487,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867504@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261214T150000Z
 DTEND:20261214T160000Z
 SUMMARY:Spin Endurance
@@ -2782,14 +2508,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867368@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261214T152500Z
 DTEND:20261214T162500Z
 SUMMARY:BODYBALANCE™
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-14\nInstructor: Iina Hakola\nFree spots when 
- last checked: 18 / 18\nBooking opens 6 days before. Cancel at least 2 h b
+ last checked: 17 / 18\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -2803,17 +2529,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868917@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261214T152500Z
 DTEND:20261214T162500Z
 SUMMARY:Interval Step
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-14\nInstructor: Katri Djerf\nFree spots when 
- last checked: 40 / 40\nBooking opens 6 days before. Cancel at least 2 h b
- efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
-  run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
- rt before relying on it.
+ last checked: 4 / 40\nBooking opens 6 days before. Cancel at least 2 h be
+ fore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not 
+ run or endorsed by UniSport. Data may be stale\; always verify on UniSpor
+ t before relying on it.
 URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
  ~date=2026-12-14
 BEGIN:VALARM
@@ -2824,14 +2550,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867436@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261214T161500Z
 DTEND:20261214T171500Z
 SUMMARY:Spin Heavy in English
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-14\nInstructor: Amanda Åkerlund\nFree spots 
- when last checked: 25 / 25\nBooking opens 6 days before. Cancel at least 
+ when last checked: 23 / 25\nBooking opens 6 days before. Cancel at least 
  2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
  — not run or endorsed by UniSport. Data may be stale\; always verify on
   UniSport before relying on it.
@@ -2845,17 +2571,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868951@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261214T163500Z
 DTEND:20261214T173500Z
 SUMMARY:Circuit Training
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-14\nInstructor: Katri Djerf\nFree spots when 
- last checked: 50 / 50\nBooking opens 6 days before. Cancel at least 2 h b
- efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
-  run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
- rt before relying on it.
+ last checked: 9 / 50\nBooking opens 6 days before. Cancel at least 2 h be
+ fore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not 
+ run or endorsed by UniSport. Data may be stale\; always verify on UniSpor
+ t before relying on it.
 URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
  ~date=2026-12-14
 BEGIN:VALARM
@@ -2866,14 +2592,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870770@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261214T164500Z
 DTEND:20261214T174500Z
 SUMMARY:Pilates
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-14\nInstructor: Inari Nikkanen\nFree spots wh
- en last checked: 18 / 18\nBooking opens 6 days before. Cancel at least 2 
+ en last checked: 14 / 18\nBooking opens 6 days before. Cancel at least 2 
  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
  not run or endorsed by UniSport. Data may be stale\; always verify on Uni
  Sport before relying on it.
@@ -2887,14 +2613,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870400@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261214T174500Z
 DTEND:20261214T184500Z
 SUMMARY:Dance Choreo Commercial in English
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-14\nInstructor: Jewel Alarcon\nFree spots whe
- n last checked: 40 / 40\nBooking opens 6 days before. Cancel at least 2 h
+ n last checked: 31 / 40\nBooking opens 6 days before. Cancel at least 2 h
   before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — n
  ot run or endorsed by UniSport. Data may be stale\; always verify on UniS
  port before relying on it.
@@ -2908,7 +2634,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:882594@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261214T175500Z
 DTEND:20261214T185500Z
 SUMMARY:Flow Yoga in English
@@ -2929,7 +2655,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867539@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T053000Z
 DTEND:20261215T063000Z
 SUMMARY:Flow Yoga
@@ -2950,7 +2676,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868986@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T090000Z
 DTEND:20261215T100000Z
 SUMMARY:Body
@@ -2971,7 +2697,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869021@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T103000Z
 DTEND:20261215T114500Z
 SUMMARY:Yin Yoga 75
@@ -2992,7 +2718,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869056@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T120000Z
 DTEND:20261215T130000Z
 SUMMARY:Pilates
@@ -3013,7 +2739,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:882640@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T131000Z
 DTEND:20261215T141000Z
 SUMMARY:Dance Choreo Showjazz
@@ -3034,7 +2760,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869115@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T141500Z
 DTEND:20261215T150000Z
 SUMMARY:BODYCOMBAT™ 45 på svenska
@@ -3055,7 +2781,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867574@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T143000Z
 DTEND:20261215T151500Z
 SUMMARY:Physio Neck & Back 45
@@ -3076,7 +2802,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870495@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T150500Z
 DTEND:20261215T162000Z
 SUMMARY:Spin Endurance 75
@@ -3097,7 +2823,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869150@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T151000Z
 DTEND:20261215T161000Z
 SUMMARY:BODYPUMP™
@@ -3118,7 +2844,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867679@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T153000Z
 DTEND:20261215T161500Z
 SUMMARY:Indoor Cardio
@@ -3139,7 +2865,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867644@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T162000Z
 DTEND:20261215T172000Z
 SUMMARY:Box Fit
@@ -3160,7 +2886,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869185@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T162000Z
 DTEND:20261215T170500Z
 SUMMARY:Pilates 45
@@ -3181,7 +2907,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870530@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T163000Z
 DTEND:20261215T170000Z
 SUMMARY:Spin HIIT 30
@@ -3202,7 +2928,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867771@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T171000Z
 DTEND:20261215T172000Z
 SUMMARY:Spin Intro
@@ -3223,7 +2949,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869220@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T171500Z
 DTEND:20261215T174500Z
 SUMMARY:Core Training 30
@@ -3244,7 +2970,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867806@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T172000Z
 DTEND:20261215T180500Z
 SUMMARY:Spin Easy 45
@@ -3265,7 +2991,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870435@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T173000Z
 DTEND:20261215T184500Z
 SUMMARY:Gentle Hatha Yoga  + Mindful Moment75
@@ -3286,7 +3012,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869255@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261215T180000Z
 DTEND:20261215T190000Z
 SUMMARY:BODYBALANCE™ in English
@@ -3307,7 +3033,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:871764@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261216T060000Z
 DTEND:20261216T064500Z
 SUMMARY:Pilates 45
@@ -3328,7 +3054,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869290@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261216T085000Z
 DTEND:20261216T095000Z
 SUMMARY:BODYPUMP™
@@ -3349,7 +3075,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869325@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261216T125500Z
 DTEND:20261216T135500Z
 SUMMARY:Pilates
@@ -3370,7 +3096,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869360@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261216T140000Z
 DTEND:20261216T150000Z
 SUMMARY:Dance Choreo Showjazz
@@ -3391,7 +3117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867876@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261216T143000Z
 DTEND:20261216T150000Z
 SUMMARY:Spin HIIT 30
@@ -3412,7 +3138,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867911@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261216T151000Z
 DTEND:20261216T161000Z
 SUMMARY:Spin Endurance
@@ -3433,7 +3159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869395@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261216T151000Z
 DTEND:20261216T154000Z
 SUMMARY:Core Training 30
@@ -3454,7 +3180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867841@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261216T151500Z
 DTEND:20261216T161500Z
 SUMMARY:Flow Yoga in English
@@ -3475,7 +3201,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869430@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261216T154500Z
 DTEND:20261216T164500Z
 SUMMARY:BODYJAM™
@@ -3496,7 +3222,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867981@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261216T160000Z
 DTEND:20261216T164500Z
 SUMMARY:Indoor Cardio
@@ -3517,7 +3243,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867946@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261216T163000Z
 DTEND:20261216T173000Z
 SUMMARY:Spin Intensive
@@ -3538,7 +3264,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869465@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261216T170000Z
 DTEND:20261216T174500Z
 SUMMARY:Pilates 45
@@ -3559,7 +3285,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869500@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261216T180000Z
 DTEND:20261216T191500Z
 SUMMARY:Yin Yoga 75
@@ -3580,7 +3306,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869536@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261217T051500Z
 DTEND:20261217T061500Z
 SUMMARY:BODYPUMP™
@@ -3601,7 +3327,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869571@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261217T064500Z
 DTEND:20261217T074500Z
 SUMMARY:Pilates
@@ -3622,7 +3348,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869606@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261217T085000Z
 DTEND:20261217T095000Z
 SUMMARY:BODYCOMBAT™
@@ -3643,7 +3369,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868016@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261217T090000Z
 DTEND:20261217T094500Z
 SUMMARY:Physio Neck & Back 45
@@ -3664,7 +3390,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870565@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261217T095500Z
 DTEND:20261217T100500Z
 SUMMARY:Spin Intro
@@ -3685,7 +3411,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870600@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261217T100500Z
 DTEND:20261217T105000Z
 SUMMARY:Spin Easy 45
@@ -3706,7 +3432,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869641@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261217T125500Z
 DTEND:20261217T135500Z
 SUMMARY:Dance Choreo Hiphop
@@ -3727,7 +3453,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869676@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261217T141000Z
 DTEND:20261217T151000Z
 SUMMARY:Mobility
@@ -3748,7 +3474,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868121@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261217T151500Z
 DTEND:20261217T160000Z
 SUMMARY:Indoor Cardio
@@ -3769,7 +3495,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869711@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261217T151500Z
 DTEND:20261217T160000Z
 SUMMARY:LES MILLS DANCE™
@@ -3790,7 +3516,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868086@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261217T153000Z
 DTEND:20261217T163000Z
 SUMMARY:Spin Heavy
@@ -3811,7 +3537,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869746@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261217T160500Z
 DTEND:20261217T170500Z
 SUMMARY:BODYCOMBAT™
@@ -3832,7 +3558,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868051@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261217T171000Z
 DTEND:20261217T182500Z
 SUMMARY:Ashtanga Yoga 75
@@ -3853,7 +3579,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869781@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261217T171500Z
 DTEND:20261217T181500Z
 SUMMARY:BODYPUMP™  in English
@@ -3874,7 +3600,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:880995@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261218T060000Z
 DTEND:20261218T071500Z
 SUMMARY:Gentle Hatha Yoga 75
@@ -3895,7 +3621,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869816@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261218T094000Z
 DTEND:20261218T102500Z
 SUMMARY:Mobility 45
@@ -3916,7 +3642,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869851@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261218T103000Z
 DTEND:20261218T113000Z
 SUMMARY:Pilates
@@ -3937,7 +3663,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868156@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261218T123000Z
 DTEND:20261218T134500Z
 SUMMARY:Ashtanga Yoga 75
@@ -3958,7 +3684,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869886@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261218T124500Z
 DTEND:20261218T134500Z
 SUMMARY:BODYCOMBAT™
@@ -3979,7 +3705,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869921@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261218T141500Z
 DTEND:20261218T151500Z
 SUMMARY:Zumba™
@@ -4000,7 +3726,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868191@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261218T142500Z
 DTEND:20261218T152500Z
 SUMMARY:Easy Training
@@ -4021,7 +3747,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868226@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261218T145500Z
 DTEND:20261218T162500Z
 SUMMARY:Spin Endurance 90
@@ -4042,7 +3768,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869956@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261218T152500Z
 DTEND:20261218T162500Z
 SUMMARY:Pilates
@@ -4063,7 +3789,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869991@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261218T164000Z
 DTEND:20261218T174000Z
 SUMMARY:BODYPUMP™
@@ -4084,7 +3810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870027@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261219T073000Z
 DTEND:20261219T084500Z
 SUMMARY:Flow Yoga 75
@@ -4105,7 +3831,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868261@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261219T084500Z
 DTEND:20261219T100000Z
 SUMMARY:Spin Intensive 75
@@ -4126,7 +3852,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870061@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261219T090000Z
 DTEND:20261219T100000Z
 SUMMARY:BODYPUMP™
@@ -4147,7 +3873,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870669@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261219T101500Z
 DTEND:20261219T111500Z
 SUMMARY:BODYCOMBAT™
@@ -4168,7 +3894,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870095@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261219T113000Z
 DTEND:20261219T123000Z
 SUMMARY:BODYBALANCE™
@@ -4189,7 +3915,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870129@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261219T142000Z
 DTEND:20261219T152000Z
 SUMMARY:TUNTIMUUTOS: Bodyjam
@@ -4210,7 +3936,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870163@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261220T080000Z
 DTEND:20261220T091500Z
 SUMMARY:Yin Yoga 75
@@ -4231,7 +3957,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:882586@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261220T093000Z
 DTEND:20261220T103000Z
 SUMMARY:BODYCOMBAT™
@@ -4252,7 +3978,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870197@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261220T110000Z
 DTEND:20261220T120000Z
 SUMMARY:BODYPUMP™  in English
@@ -4273,7 +3999,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870231@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261220T121500Z
 DTEND:20261220T131500Z
 SUMMARY:Pilates in English
@@ -4294,7 +4020,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870265@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261220T133000Z
 DTEND:20261220T143000Z
 SUMMARY:Body: JOULUDISCO!
@@ -4315,7 +4041,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870299@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261220T144000Z
 DTEND:20261220T152500Z
 SUMMARY:LES MILLS DANCE™ in English
@@ -4336,7 +4062,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870333@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261220T154000Z
 DTEND:20261220T164000Z
 SUMMARY:Dance Choreo Commercial in English
@@ -4357,7 +4083,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868295@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261220T154500Z
 DTEND:20261220T164500Z
 SUMMARY:Sing Along Christmas Songs: Spin Endurance
@@ -4378,7 +4104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870367@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261220T165000Z
 DTEND:20261220T175000Z
 SUMMARY:BODYBALANCE™
@@ -4399,7 +4125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868782@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261221T085000Z
 DTEND:20261221T095000Z
 SUMMARY:BODYBALANCE™
@@ -4420,7 +4146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870703@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261221T110000Z
 DTEND:20261221T120000Z
 SUMMARY:Pilates
@@ -4441,7 +4167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868850@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261221T125000Z
 DTEND:20261221T140500Z
 SUMMARY:Ashtanga Yoga in English 75
@@ -4462,7 +4188,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867505@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261221T150000Z
 DTEND:20261221T160000Z
 SUMMARY:Spin Endurance
@@ -4483,7 +4209,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867369@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261221T152500Z
 DTEND:20261221T162500Z
 SUMMARY:BODYBALANCE™
@@ -4504,7 +4230,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868918@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261221T152500Z
 DTEND:20261221T162500Z
 SUMMARY:Interval Step
@@ -4525,7 +4251,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867437@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261221T161500Z
 DTEND:20261221T171500Z
 SUMMARY:Spin Heavy in English
@@ -4546,7 +4272,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868952@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261221T163500Z
 DTEND:20261221T173500Z
 SUMMARY:Circuit Training
@@ -4567,7 +4293,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870771@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261221T164500Z
 DTEND:20261221T174500Z
 SUMMARY:Pilates
@@ -4588,7 +4314,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870401@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261221T174500Z
 DTEND:20261221T184500Z
 SUMMARY:Dance Choreo Commercial in English
@@ -4609,7 +4335,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867540@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261222T053000Z
 DTEND:20261222T063000Z
 SUMMARY:Flow Yoga
@@ -4630,7 +4356,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869057@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261222T120000Z
 DTEND:20261222T130000Z
 SUMMARY:Pilates
@@ -4651,7 +4377,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867575@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261222T143000Z
 DTEND:20261222T151500Z
 SUMMARY:TUNTIMUUTOS: Mobility 45
@@ -4672,7 +4398,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870496@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261222T150500Z
 DTEND:20261222T162000Z
 SUMMARY:Spin Endurance 75
@@ -4693,7 +4419,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869151@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261222T151000Z
 DTEND:20261222T161000Z
 SUMMARY:BODYPUMP™
@@ -4714,7 +4440,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869186@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261222T162000Z
 DTEND:20261222T170500Z
 SUMMARY:Pilates 45
@@ -4735,7 +4461,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867772@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261222T171000Z
 DTEND:20261222T172000Z
 SUMMARY:Spin Intro
@@ -4756,7 +4482,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869221@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261222T171500Z
 DTEND:20261222T174500Z
 SUMMARY:Core Training 30
@@ -4777,7 +4503,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867807@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261222T172000Z
 DTEND:20261222T180500Z
 SUMMARY:Spin Easy 45
@@ -4798,7 +4524,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870436@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261222T173000Z
 DTEND:20261222T184500Z
 SUMMARY:Gentle Hatha Yoga  + Mindful Moment75
@@ -4819,7 +4545,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869256@unisport-calendar
-DTSTAMP:20261208T042137Z
+DTSTAMP:20261208T181743Z
 DTSTART:20261222T180000Z
 DTEND:20261222T190000Z
 SUMMARY:BODYBALANCE™ in English

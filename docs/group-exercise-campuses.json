@@ -1,29 +1,5 @@
 [
   {
-    "id": "870470",
-    "name": "Pilates 45 (Kandidaattikeskus, Top Lounge)",
-    "start": "2026-12-01T14:15:00.000Z",
-    "end": "2026-12-01T15:00:00.000Z",
-    "location": "Yliopistokampukset",
-    "instructor": "Hanna Autio",
-    "free": 14,
-    "capacity": 15,
-    "source": "Group Exercise Campuses",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/13/-/-/-/-/~date=2026-12-01"
-  },
-  {
-    "id": "868361",
-    "name": "Pilates 45 (Teatterikorkeakoulu Sörnäinen, sali 525)",
-    "start": "2026-12-01T15:15:00.000Z",
-    "end": "2026-12-01T16:00:00.000Z",
-    "location": "Yliopistokampukset",
-    "instructor": "Hanna Kosonen",
-    "free": 12,
-    "capacity": 20,
-    "source": "Group Exercise Campuses",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/13/-/-/-/-/~date=2026-12-01"
-  },
-  {
     "id": "868396",
     "name": "Gentle Hatha Yoga 45 (Teatterikorkeakoulu Sörnäinen, sali 523)",
     "start": "2026-12-02T15:15:00.000Z",
@@ -78,7 +54,7 @@
     "end": "2026-12-09T16:00:00.000Z",
     "location": "Yliopistokampukset",
     "instructor": "Outi Sirviö",
-    "free": 20,
+    "free": 19,
     "capacity": 20,
     "source": "Group Exercise Campuses",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/13/-/-/-/-/~date=2026-12-09"
@@ -130,5 +106,29 @@
     "capacity": 20,
     "source": "Group Exercise Campuses",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/13/-/-/-/-/~date=2026-12-16"
+  },
+  {
+    "id": "870471",
+    "name": "PERUTTU: Pilates 45 (Kandidaattikeskus, Top Lounge)",
+    "start": "2026-12-08T14:15:00.000Z",
+    "end": "2026-12-08T15:00:00.000Z",
+    "location": "Yliopistokampukset",
+    "instructor": "",
+    "free": 0,
+    "capacity": null,
+    "source": "Group Exercise Campuses",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/13/-/-/-/-/~date=2026-12-08"
+  },
+  {
+    "id": "868362",
+    "name": "PERUTTU:Pilates 45 (Teatterikorkeakoulu Sörnäinen, sali 523)",
+    "start": "2026-12-08T15:15:00.000Z",
+    "end": "2026-12-08T16:00:00.000Z",
+    "location": "Yliopistokampukset",
+    "instructor": "",
+    "free": 0,
+    "capacity": null,
+    "source": "Group Exercise Campuses",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/13/-/-/-/-/~date=2026-12-08"
   }
 ]

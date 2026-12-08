@@ -1,17 +1,5 @@
 [
   {
-    "id": "876238",
-    "name": "Salibandy: pelurivuoro (B-lohko)",
-    "start": "2026-12-01T15:00:00.000Z",
-    "end": "2026-12-01T16:00:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "",
-    "free": 0,
-    "capacity": 14,
-    "source": "Ball Games Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-01"
-  },
-  {
     "id": "876255",
     "name": "Futsal: rentovuoro (B-lohko)",
     "start": "2026-12-01T18:00:00.000Z",
@@ -150,7 +138,7 @@
     "end": "2026-12-08T16:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "",
-    "free": 2,
+    "free": 0,
     "capacity": 14,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-08"
@@ -270,7 +258,7 @@
     "end": "2026-12-14T16:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "",
-    "free": 14,
+    "free": 0,
     "capacity": 14,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-14"
@@ -310,18 +298,6 @@
     "capacity": 12,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-15"
-  },
-  {
-    "id": "876238",
-    "name": "Floorball: Experienced (B-lohko)",
-    "start": "2026-12-01T15:00:00.000Z",
-    "end": "2026-12-01T16:00:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "",
-    "free": 0,
-    "capacity": 14,
-    "source": "Ball Games Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-01"
   },
   {
     "id": "876274",

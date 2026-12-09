@@ -1,53 +1,5 @@
 [
   {
-    "id": "868710",
-    "name": "Online: Take a Break!",
-    "start": "2026-12-02T10:00:00.000Z",
-    "end": "2026-12-02T10:15:00.000Z",
-    "location": "UniSport Kluuvi",
-    "instructor": "Salla Laukkanen",
-    "free": 0,
-    "capacity": null,
-    "source": "Take a Break",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2026-12-02"
-  },
-  {
-    "id": "881867",
-    "name": "Take a Break! (Keskusta)",
-    "start": "2026-12-02T10:00:00.000Z",
-    "end": "2026-12-02T10:15:00.000Z",
-    "location": "Yliopistokampukset",
-    "instructor": "Eija Karonen",
-    "free": 0,
-    "capacity": null,
-    "source": "Take a Break",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2026-12-02"
-  },
-  {
-    "id": "868536",
-    "name": "Take a Break! (Keskusta)",
-    "start": "2026-12-02T10:30:00.000Z",
-    "end": "2026-12-02T10:45:00.000Z",
-    "location": "Yliopistokampukset",
-    "instructor": "Eija Karonen",
-    "free": 0,
-    "capacity": null,
-    "source": "Take a Break",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2026-12-02"
-  },
-  {
-    "id": "868571",
-    "name": "Take a Break! (Töölö)",
-    "start": "2026-12-02T12:30:00.000Z",
-    "end": "2026-12-02T12:45:00.000Z",
-    "location": "Yliopistokampukset",
-    "instructor": "Maija Lanteri",
-    "free": 0,
-    "capacity": null,
-    "source": "Take a Break",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2026-12-02"
-  },
-  {
     "id": "870633",
     "name": "Online: Take a Break!",
     "start": "2026-12-03T10:00:00.000Z",
@@ -370,5 +322,17 @@
     "capacity": null,
     "source": "Take a Break",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2026-12-08"
+  },
+  {
+    "id": "868572",
+    "name": "PERUTTU: Take a Break! (Töölö)",
+    "start": "2026-12-09T12:30:00.000Z",
+    "end": "2026-12-09T12:45:00.000Z",
+    "location": "Yliopistokampukset",
+    "instructor": "",
+    "free": 0,
+    "capacity": null,
+    "source": "Take a Break",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2026-12-09"
   }
 ]

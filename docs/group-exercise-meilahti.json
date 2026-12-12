@@ -1,29 +1,5 @@
 [
   {
-    "id": "864079",
-    "name": "BODYPUMP™  in English",
-    "start": "2026-12-05T08:15:00.000Z",
-    "end": "2026-12-05T09:15:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Elias Uusi-Rauva",
-    "free": 31,
-    "capacity": 48,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-05"
-  },
-  {
-    "id": "864113",
-    "name": "Flow Yoga 75 in English",
-    "start": "2026-12-05T09:25:00.000Z",
-    "end": "2026-12-05T10:40:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Stella Dimitrova",
-    "free": 33,
-    "capacity": 48,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-05"
-  },
-  {
     "id": "864148",
     "name": "Power Circuit",
     "start": "2026-12-06T10:00:00.000Z",
@@ -222,7 +198,7 @@
     "end": "2026-12-12T09:15:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Elias Uusi-Rauva",
-    "free": 40,
+    "free": 35,
     "capacity": 48,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-12"
@@ -234,7 +210,7 @@
     "end": "2026-12-12T10:40:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Stella Dimitrova",
-    "free": 46,
+    "free": 38,
     "capacity": 48,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-12"
@@ -330,7 +306,7 @@
     "end": "2026-12-16T16:20:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Helena Pasanen",
-    "free": 39,
+    "free": 38,
     "capacity": 40,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-16"
@@ -366,7 +342,7 @@
     "end": "2026-12-17T16:55:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Eija Karonen",
-    "free": 48,
+    "free": 47,
     "capacity": 48,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-17"

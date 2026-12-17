@@ -1,17 +1,5 @@
 [
   {
-    "id": "863747",
-    "name": "BODYCOMBAT™",
-    "start": "2026-12-09T16:30:00.000Z",
-    "end": "2026-12-09T17:30:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Runo Salonen",
-    "free": 31,
-    "capacity": 40,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-09"
-  },
-  {
     "id": "863782",
     "name": "Dance Choreo Dancehall",
     "start": "2026-12-10T14:45:00.000Z",
@@ -198,7 +186,7 @@
     "end": "2026-12-17T15:45:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Marjan Aqazada",
-    "free": 38,
+    "free": 37,
     "capacity": 40,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-17"
@@ -210,7 +198,7 @@
     "end": "2026-12-17T16:55:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Eija Karonen",
-    "free": 15,
+    "free": 13,
     "capacity": 23,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-17"
@@ -342,7 +330,7 @@
     "end": "2026-12-22T18:05:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Jassi Koskimies",
-    "free": 7,
+    "free": 4,
     "capacity": 16,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-22"
@@ -442,5 +430,17 @@
     "capacity": 40,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-30"
+  },
+  {
+    "id": "887320",
+    "name": "BODYPUMP™",
+    "start": "2026-12-31T11:00:00.000Z",
+    "end": "2026-12-31T12:00:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Eija Karonen",
+    "free": 23,
+    "capacity": 23,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-31"
   }
 ]

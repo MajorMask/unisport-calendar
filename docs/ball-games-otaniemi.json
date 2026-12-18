@@ -1,17 +1,5 @@
 [
   {
-    "id": "858068",
-    "name": "Lentopallo: rentovuoro",
-    "start": "2026-12-11T18:00:00.000Z",
-    "end": "2026-12-11T19:00:00.000Z",
-    "location": "UniSport Otaniemi",
-    "instructor": "",
-    "free": 10,
-    "capacity": 14,
-    "source": "Ball Games Otaniemi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/-/~date=2026-12-11"
-  },
-  {
     "id": "857943",
     "name": "Salibandy: pelurivuoro",
     "start": "2026-12-14T14:00:00.000Z",
@@ -114,7 +102,7 @@
     "end": "2026-12-21T20:30:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "",
-    "free": 12,
+    "free": 11,
     "capacity": 14,
     "source": "Ball Games Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/-/~date=2026-12-21"

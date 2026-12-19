@@ -382,5 +382,29 @@
     "capacity": 30,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-02"
+  },
+  {
+    "id": "864157",
+    "name": "Power Circuit",
+    "start": "2027-01-03T10:00:00.000Z",
+    "end": "2027-01-03T10:45:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Panu Erästö, Jassi Koskimies",
+    "free": 16,
+    "capacity": 16,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-03"
+  },
+  {
+    "id": "864233",
+    "name": "Pilates",
+    "start": "2027-01-03T16:30:00.000Z",
+    "end": "2027-01-03T17:30:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Maija Lanteri",
+    "free": 30,
+    "capacity": 30,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-03"
   }
 ]

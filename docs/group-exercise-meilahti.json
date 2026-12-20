@@ -1,17 +1,5 @@
 [
   {
-    "id": "864230",
-    "name": "Pilates",
-    "start": "2026-12-13T16:30:00.000Z",
-    "end": "2026-12-13T17:30:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Maija Lanteri",
-    "free": 26,
-    "capacity": 40,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-13"
-  },
-  {
     "id": "863538",
     "name": "Power Circuit",
     "start": "2026-12-14T15:00:00.000Z",
@@ -198,7 +186,7 @@
     "end": "2026-12-21T15:45:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Janne Taivainen",
-    "free": 8,
+    "free": 9,
     "capacity": 16,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-21"

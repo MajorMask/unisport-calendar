@@ -1,65 +1,5 @@
 [
   {
-    "id": "864456",
-    "name": "Easy Training",
-    "start": "2026-12-14T14:15:00.000Z",
-    "end": "2026-12-14T15:15:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "Helena Pasanen",
-    "free": 35,
-    "capacity": 43,
-    "source": "Group Exercise Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-14"
-  },
-  {
-    "id": "864538",
-    "name": "Gentle Hatha Yoga in English",
-    "start": "2026-12-14T15:20:00.000Z",
-    "end": "2026-12-14T16:20:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "Peppina Lindfors",
-    "free": 37,
-    "capacity": 44,
-    "source": "Group Exercise Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-14"
-  },
-  {
-    "id": "864620",
-    "name": "LES MILLS DANCE™",
-    "start": "2026-12-14T16:30:00.000Z",
-    "end": "2026-12-14T17:15:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "Milla Valjus",
-    "free": 35,
-    "capacity": 40,
-    "source": "Group Exercise Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-14"
-  },
-  {
-    "id": "864750",
-    "name": "Core Training 30",
-    "start": "2026-12-14T17:20:00.000Z",
-    "end": "2026-12-14T17:50:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "Milla Valjus",
-    "free": 42,
-    "capacity": 45,
-    "source": "Group Exercise Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-14"
-  },
-  {
-    "id": "864784",
-    "name": "Mobility 45",
-    "start": "2026-12-14T17:55:00.000Z",
-    "end": "2026-12-14T18:40:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "Milla Valjus",
-    "free": 42,
-    "capacity": 43,
-    "source": "Group Exercise Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-14"
-  },
-  {
     "id": "864819",
     "name": "Pilates",
     "start": "2026-12-15T06:00:00.000Z",
@@ -462,7 +402,7 @@
     "end": "2026-12-26T11:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Hanna Huumonen",
-    "free": 40,
+    "free": 41,
     "capacity": 44,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-26"
@@ -486,7 +426,7 @@
     "end": "2026-12-27T09:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Mari Mäki-Torkko",
-    "free": 41,
+    "free": 40,
     "capacity": 43,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-27"
@@ -498,7 +438,7 @@
     "end": "2026-12-27T16:20:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Zuzu Elyousfi",
-    "free": 40,
+    "free": 39,
     "capacity": 40,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-27"
@@ -510,7 +450,7 @@
     "end": "2026-12-27T17:50:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Anna Ahtiainen",
-    "free": 44,
+    "free": 42,
     "capacity": 44,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-27"
@@ -802,5 +742,53 @@
     "capacity": 43,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-04"
+  },
+  {
+    "id": "864822",
+    "name": "Pilates",
+    "start": "2027-01-05T06:00:00.000Z",
+    "end": "2027-01-05T07:00:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Iina Ahola",
+    "free": 44,
+    "capacity": 44,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-05"
+  },
+  {
+    "id": "864892",
+    "name": "Kettlebell 45 in English",
+    "start": "2027-01-05T15:15:00.000Z",
+    "end": "2027-01-05T16:00:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Giulia Saponaro",
+    "free": 25,
+    "capacity": 25,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-05"
+  },
+  {
+    "id": "864927",
+    "name": "Interval Body in English",
+    "start": "2027-01-05T16:10:00.000Z",
+    "end": "2027-01-05T17:10:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Giulia Saponaro",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-05"
+  },
+  {
+    "id": "864962",
+    "name": "BODYPUMP™  in English",
+    "start": "2027-01-05T17:20:00.000Z",
+    "end": "2027-01-05T18:20:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Reka Malinen",
+    "free": 43,
+    "capacity": 43,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-05"
   }
 ]

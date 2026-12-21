@@ -1,41 +1,5 @@
 [
   {
-    "id": "863538",
-    "name": "Power Circuit",
-    "start": "2026-12-14T15:00:00.000Z",
-    "end": "2026-12-14T15:45:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Jassi Koskimies",
-    "free": 0,
-    "capacity": 16,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-14"
-  },
-  {
-    "id": "863470",
-    "name": "BODYPUMP™",
-    "start": "2026-12-14T15:15:00.000Z",
-    "end": "2026-12-14T16:15:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Elias Uusi-Rauva",
-    "free": 38,
-    "capacity": 48,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-14"
-  },
-  {
-    "id": "863504",
-    "name": "Pilates",
-    "start": "2026-12-14T16:35:00.000Z",
-    "end": "2026-12-14T17:35:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Kirsi Ketola",
-    "free": 35,
-    "capacity": 40,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-14"
-  },
-  {
     "id": "863678",
     "name": "Pilates 45",
     "start": "2026-12-16T14:25:00.000Z",
@@ -246,7 +210,7 @@
     "end": "2026-12-26T10:40:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Stella Dimitrova",
-    "free": 28,
+    "free": 27,
     "capacity": 30,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-26"
@@ -418,5 +382,41 @@
     "capacity": 30,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-04"
+  },
+  {
+    "id": "863576",
+    "name": "Kettlebell 45",
+    "start": "2027-01-05T16:00:00.000Z",
+    "end": "2027-01-05T16:45:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Jassi Koskimies",
+    "free": 30,
+    "capacity": 30,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-05"
+  },
+  {
+    "id": "863611",
+    "name": "BODYPUMP™ på svenska",
+    "start": "2027-01-05T17:00:00.000Z",
+    "end": "2027-01-05T18:00:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Anette Bäckman",
+    "free": 23,
+    "capacity": 23,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-05"
+  },
+  {
+    "id": "863646",
+    "name": "Power Circuit Beginners",
+    "start": "2027-01-05T17:05:00.000Z",
+    "end": "2027-01-05T18:05:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Jassi Koskimies",
+    "free": 16,
+    "capacity": 16,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-05"
   }
 ]

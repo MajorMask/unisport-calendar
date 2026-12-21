@@ -450,7 +450,7 @@
     "end": "2026-12-23T17:15:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Kari Short",
-    "free": 20,
+    "free": 19,
     "capacity": 40,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-23"
@@ -742,5 +742,65 @@
     "capacity": 44,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-03"
+  },
+  {
+    "id": "864459",
+    "name": "Easy Training",
+    "start": "2027-01-04T14:15:00.000Z",
+    "end": "2027-01-04T15:15:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Helena Pasanen",
+    "free": 43,
+    "capacity": 43,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-04"
+  },
+  {
+    "id": "864541",
+    "name": "Gentle Hatha Yoga in English",
+    "start": "2027-01-04T15:20:00.000Z",
+    "end": "2027-01-04T16:20:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Stella Dimitrova",
+    "free": 44,
+    "capacity": 44,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-04"
+  },
+  {
+    "id": "864623",
+    "name": "LES MILLS DANCE™",
+    "start": "2027-01-04T16:30:00.000Z",
+    "end": "2027-01-04T17:15:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Milla Valjus",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-04"
+  },
+  {
+    "id": "864753",
+    "name": "Core Training 30",
+    "start": "2027-01-04T17:20:00.000Z",
+    "end": "2027-01-04T17:50:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Milla Valjus",
+    "free": 45,
+    "capacity": 45,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-04"
+  },
+  {
+    "id": "864787",
+    "name": "Mobility 45",
+    "start": "2027-01-04T17:55:00.000Z",
+    "end": "2027-01-04T18:40:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Milla Valjus",
+    "free": 43,
+    "capacity": 43,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-04"
   }
 ]

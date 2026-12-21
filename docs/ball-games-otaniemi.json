@@ -166,5 +166,29 @@
     "capacity": 14,
     "source": "Ball Games Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/-/~date=2026-12-31"
+  },
+  {
+    "id": "883375",
+    "name": "Salibandy: pelurivuoro",
+    "start": "2027-01-04T14:00:00.000Z",
+    "end": "2027-01-04T15:00:00.000Z",
+    "location": "UniSport Otaniemi",
+    "instructor": "",
+    "free": 18,
+    "capacity": 18,
+    "source": "Ball Games Otaniemi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/-/~date=2027-01-04"
+  },
+  {
+    "id": "883397",
+    "name": "Lentopallo: rentovuoro",
+    "start": "2027-01-04T19:00:00.000Z",
+    "end": "2027-01-04T20:30:00.000Z",
+    "location": "UniSport Otaniemi",
+    "instructor": "",
+    "free": 14,
+    "capacity": 14,
+    "source": "Ball Games Otaniemi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/-/~date=2027-01-04"
   }
 ]

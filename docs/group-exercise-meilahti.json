@@ -174,7 +174,7 @@
     "end": "2026-12-22T16:45:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Jassi Koskimies",
-    "free": 30,
+    "free": 27,
     "capacity": 30,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-22"
@@ -222,7 +222,7 @@
     "end": "2026-12-27T10:45:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Jassi Koskimies",
-    "free": 8,
+    "free": 4,
     "capacity": 16,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-27"
@@ -234,7 +234,7 @@
     "end": "2026-12-28T15:45:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Jassi Koskimies",
-    "free": 16,
+    "free": 14,
     "capacity": 16,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-28"
@@ -416,6 +416,18 @@
     "instructor": "Jassi Koskimies",
     "free": 16,
     "capacity": 16,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-05"
+  },
+  {
+    "id": "892125",
+    "name": "Dance Choreo Commercial",
+    "start": "2027-01-05T14:50:00.000Z",
+    "end": "2027-01-05T15:50:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Sara Omar",
+    "free": 40,
+    "capacity": 40,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-05"
   }

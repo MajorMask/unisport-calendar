@@ -1,17 +1,5 @@
 [
   {
-    "id": "876274",
-    "name": "Lentopallo: pelurivuoro",
-    "start": "2026-12-16T14:00:00.000Z",
-    "end": "2026-12-16T16:00:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "",
-    "free": 0,
-    "capacity": 14,
-    "source": "Ball Games Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-16"
-  },
-  {
     "id": "876290",
     "name": "Koripallo: rentovuoro",
     "start": "2026-12-17T14:00:00.000Z",
@@ -318,7 +306,7 @@
     "end": "2026-12-29T16:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "",
-    "free": 14,
+    "free": 11,
     "capacity": 14,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-29"

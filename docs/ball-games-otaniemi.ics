@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
 UID:858009@unisport-calendar
-DTSTAMP:20261223T055700Z
+DTSTAMP:20261223T134317Z
 DTSTART:20261217T190000Z
 DTEND:20261217T203000Z
 SUMMARY:Lentopallo: rentovuoro
@@ -32,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:858029@unisport-calendar
-DTSTAMP:20261223T055700Z
+DTSTAMP:20261223T134317Z
 DTSTART:20261218T130000Z
 DTEND:20261218T140000Z
 SUMMARY:Salibandy: pelurivuoro
@@ -52,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:858049@unisport-calendar
-DTSTAMP:20261223T055700Z
+DTSTAMP:20261223T134317Z
 DTSTART:20261218T160000Z
 DTEND:20261218T170000Z
 SUMMARY:Koripallo: pelurivuoro
@@ -72,7 +72,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:858069@unisport-calendar
-DTSTAMP:20261223T055700Z
+DTSTAMP:20261223T134317Z
 DTSTART:20261218T180000Z
 DTEND:20261218T190000Z
 SUMMARY:Lentopallo: rentovuoro
@@ -92,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:857944@unisport-calendar
-DTSTAMP:20261223T055700Z
+DTSTAMP:20261223T134317Z
 DTSTART:20261221T140000Z
 DTEND:20261221T150000Z
 SUMMARY:Salibandy: pelurivuoro
@@ -112,7 +112,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:857966@unisport-calendar
-DTSTAMP:20261223T055700Z
+DTSTAMP:20261223T134317Z
 DTSTART:20261221T190000Z
 DTEND:20261221T203000Z
 SUMMARY:Lentopallo: rentovuoro
@@ -132,7 +132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:857988@unisport-calendar
-DTSTAMP:20261223T055700Z
+DTSTAMP:20261223T134317Z
 DTSTART:20261222T190000Z
 DTEND:20261222T203000Z
 SUMMARY:Koripallo: rentovuoro
@@ -152,7 +152,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:857945@unisport-calendar
-DTSTAMP:20261223T055700Z
+DTSTAMP:20261223T134317Z
 DTSTART:20261228T140000Z
 DTEND:20261228T150000Z
 SUMMARY:Salibandy: pelurivuoro
@@ -171,8 +171,46 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:857945@unisport-calendar
+DTSTAMP:20261223T134317Z
+DTSTART:20261228T140000Z
+DTEND:20261228T150000Z
+SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
+  hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistävät p
+ elin\, sopivat joukkueet\, päättävät pelin ajallaan ja keräävät v
+ älineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdollista 
+ asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava ennen a
+ siakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pallopeli
+ vuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et pää
+ se paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäyt
+ öllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euro
+ n uudelleenaktivointimaksun.</p>
+LOCATION:UniSport Otaniemi
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/14/5/20/-/-/-/~date=2026-12-28\nFree spots when last checked: 18 / 18\n
+ Booking opens 6 days before. Cancel at least 2 h before to avoid the 5 EU
+ R fee.\nUnofficial\, student-made calendar — not run or endorsed by Uni
+ Sport. Data may be stale\; always verify on UniSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/
+ -/~date=2026-12-28
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvä
+ ssä hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistäv
+ ät pelin\, sopivat joukkueet\, päättävät pelin ajallaan ja kerääv
+ ät välineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdoll
+ ista asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava en
+ nen asiakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pall
+ opelivuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et 
+ pääse paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketus
+ näytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5
+  euron uudelleenaktivointimaksun.</p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:857967@unisport-calendar
-DTSTAMP:20261223T055700Z
+DTSTAMP:20261223T134317Z
 DTSTART:20261228T190000Z
 DTEND:20261228T203000Z
 SUMMARY:Lentopallo: rentovuoro
@@ -191,8 +229,46 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:857967@unisport-calendar
+DTSTAMP:20261223T134317Z
+DTSTART:20261228T190000Z
+DTEND:20261228T203000Z
+SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
+  hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistävät p
+ elin\, sopivat joukkueet\, päättävät pelin ajallaan ja keräävät v
+ älineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdollista 
+ asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava ennen a
+ siakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pallopeli
+ vuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et pää
+ se paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäyt
+ öllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euro
+ n uudelleenaktivointimaksun.</p>
+LOCATION:UniSport Otaniemi
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/14/5/20/-/-/-/~date=2026-12-28\nFree spots when last checked: 13 / 14\n
+ Booking opens 6 days before. Cancel at least 2 h before to avoid the 5 EU
+ R fee.\nUnofficial\, student-made calendar — not run or endorsed by Uni
+ Sport. Data may be stale\; always verify on UniSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/
+ -/~date=2026-12-28
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvä
+ ssä hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistäv
+ ät pelin\, sopivat joukkueet\, päättävät pelin ajallaan ja kerääv
+ ät välineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdoll
+ ista asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava en
+ nen asiakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pall
+ opelivuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et 
+ pääse paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketus
+ näytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5
+  euron uudelleenaktivointimaksun.</p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:857989@unisport-calendar
-DTSTAMP:20261223T055700Z
+DTSTAMP:20261223T134317Z
 DTSTART:20261229T190000Z
 DTEND:20261229T203000Z
 SUMMARY:Koripallo: rentovuoro
@@ -211,8 +287,46 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:857989@unisport-calendar
+DTSTAMP:20261223T134317Z
+DTSTART:20261229T190000Z
+DTEND:20261229T203000Z
+SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
+  hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistävät p
+ elin\, sopivat joukkueet\, päättävät pelin ajallaan ja keräävät v
+ älineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdollista 
+ asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava ennen a
+ siakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pallopeli
+ vuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et pää
+ se paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäyt
+ öllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euro
+ n uudelleenaktivointimaksun. </p>
+LOCATION:UniSport Otaniemi
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/14/5/20/-/-/-/~date=2026-12-29\nFree spots when last checked: 20 / 20\n
+ Booking opens 6 days before. Cancel at least 2 h before to avoid the 5 EU
+ R fee.\nUnofficial\, student-made calendar — not run or endorsed by Uni
+ Sport. Data may be stale\; always verify on UniSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/
+ -/~date=2026-12-29
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvä
+ ssä hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistäv
+ ät pelin\, sopivat joukkueet\, päättävät pelin ajallaan ja kerääv
+ ät välineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdoll
+ ista asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava en
+ nen asiakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pall
+ opelivuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et 
+ pääse paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketus
+ näytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5
+  euron uudelleenaktivointimaksun. </p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:883440@unisport-calendar
-DTSTAMP:20261223T055700Z
+DTSTAMP:20261223T134317Z
 DTSTART:20261231T190000Z
 DTEND:20261231T203000Z
 SUMMARY:Lentopallo: rentovuoro
@@ -231,8 +345,46 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:883440@unisport-calendar
+DTSTAMP:20261223T134317Z
+DTSTART:20261231T190000Z
+DTEND:20261231T203000Z
+SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
+  hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistävät p
+ elin\, sopivat joukkueet\, päättävät pelin ajallaan ja keräävät v
+ älineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdollista 
+ asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava ennen a
+ siakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pallopeli
+ vuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et pää
+ se paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäyt
+ öllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euro
+ n uudelleenaktivointimaksun.</p>
+LOCATION:UniSport Otaniemi
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/14/5/20/-/-/-/~date=2026-12-31\nFree spots when last checked: 14 / 14\n
+ Booking opens 6 days before. Cancel at least 2 h before to avoid the 5 EU
+ R fee.\nUnofficial\, student-made calendar — not run or endorsed by Uni
+ Sport. Data may be stale\; always verify on UniSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/
+ -/~date=2026-12-31
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvä
+ ssä hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistäv
+ ät pelin\, sopivat joukkueet\, päättävät pelin ajallaan ja kerääv
+ ät välineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdoll
+ ista asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava en
+ nen asiakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pall
+ opelivuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et 
+ pääse paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketus
+ näytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5
+  euron uudelleenaktivointimaksun.</p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:883375@unisport-calendar
-DTSTAMP:20261223T055700Z
+DTSTAMP:20261223T134317Z
 DTSTART:20270104T140000Z
 DTEND:20270104T150000Z
 SUMMARY:Salibandy: pelurivuoro
@@ -251,8 +403,46 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:883375@unisport-calendar
+DTSTAMP:20261223T134317Z
+DTSTART:20270104T140000Z
+DTEND:20270104T150000Z
+SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
+  hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistävät p
+ elin\, sopivat joukkueet\, päättävät pelin ajallaan ja keräävät v
+ älineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdollista 
+ asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava ennen a
+ siakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pallopeli
+ vuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et pää
+ se paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäyt
+ öllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euro
+ n uudelleenaktivointimaksun.</p>
+LOCATION:UniSport Otaniemi
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/14/5/20/-/-/-/~date=2027-01-04\nFree spots when last checked: 18 / 18\n
+ Booking opens 6 days before. Cancel at least 2 h before to avoid the 5 EU
+ R fee.\nUnofficial\, student-made calendar — not run or endorsed by Uni
+ Sport. Data may be stale\; always verify on UniSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/
+ -/~date=2027-01-04
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvä
+ ssä hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistäv
+ ät pelin\, sopivat joukkueet\, päättävät pelin ajallaan ja kerääv
+ ät välineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdoll
+ ista asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava en
+ nen asiakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pall
+ opelivuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et 
+ pääse paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketus
+ näytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5
+  euron uudelleenaktivointimaksun.</p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:883397@unisport-calendar
-DTSTAMP:20261223T055700Z
+DTSTAMP:20261223T134317Z
 DTSTART:20270104T190000Z
 DTEND:20270104T203000Z
 SUMMARY:Lentopallo: rentovuoro
@@ -271,8 +461,46 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:883397@unisport-calendar
+DTSTAMP:20261223T134317Z
+DTSTART:20270104T190000Z
+DTEND:20270104T203000Z
+SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
+  hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistävät p
+ elin\, sopivat joukkueet\, päättävät pelin ajallaan ja keräävät v
+ älineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdollista 
+ asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava ennen a
+ siakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pallopeli
+ vuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et pää
+ se paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäyt
+ öllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euro
+ n uudelleenaktivointimaksun.</p>
+LOCATION:UniSport Otaniemi
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/14/5/20/-/-/-/~date=2027-01-04\nFree spots when last checked: 14 / 14\n
+ Booking opens 6 days before. Cancel at least 2 h before to avoid the 5 EU
+ R fee.\nUnofficial\, student-made calendar — not run or endorsed by Uni
+ Sport. Data may be stale\; always verify on UniSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/
+ -/~date=2027-01-04
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvä
+ ssä hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistäv
+ ät pelin\, sopivat joukkueet\, päättävät pelin ajallaan ja kerääv
+ ät välineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdoll
+ ista asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava en
+ nen asiakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pall
+ opelivuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et 
+ pääse paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketus
+ näytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5
+  euron uudelleenaktivointimaksun.</p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:883419@unisport-calendar
-DTSTAMP:20261223T055700Z
+DTSTAMP:20261223T134317Z
 DTSTART:20270105T190000Z
 DTEND:20270105T203000Z
 SUMMARY:Koripallo: rentovuoro
@@ -287,6 +515,44 @@ URL:https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Koripallo: rentovuoro
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:883419@unisport-calendar
+DTSTAMP:20261223T134317Z
+DTSTART:20270105T190000Z
+DTEND:20270105T203000Z
+SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
+  hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistävät p
+ elin\, sopivat joukkueet\, päättävät pelin ajallaan ja keräävät v
+ älineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdollista 
+ asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava ennen a
+ siakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pallopeli
+ vuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et pää
+ se paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäyt
+ öllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euro
+ n uudelleenaktivointimaksun. </p>
+LOCATION:UniSport Otaniemi
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/14/5/20/-/-/-/~date=2027-01-05\nFree spots when last checked: 20 / 20\n
+ Booking opens 6 days before. Cancel at least 2 h before to avoid the 5 EU
+ R fee.\nUnofficial\, student-made calendar — not run or endorsed by Uni
+ Sport. Data may be stale\; always verify on UniSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/
+ -/~date=2027-01-05
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvä
+ ssä hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistäv
+ ät pelin\, sopivat joukkueet\, päättävät pelin ajallaan ja kerääv
+ ät välineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdoll
+ ista asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava en
+ nen asiakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pall
+ opelivuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et 
+ pääse paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketus
+ näytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5
+  euron uudelleenaktivointimaksun. </p>
 TRIGGER:-PT60M
 END:VALARM
 END:VEVENT

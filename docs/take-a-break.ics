@@ -10,25 +10,4 @@ X-WR-CALDESC:Unofficial\, student-made calendar — not run or endorsed by
 X-WR-TIMEZONE:Europe/Helsinki
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
-BEGIN:VEVENT
-UID:868608@unisport-calendar
-DTSTAMP:20261224T101627Z
-DTSTART:20261217T123000Z
-DTEND:20261217T124500Z
-SUMMARY:Take a Break! (Sörnäinen)
-LOCATION:Yliopistokampukset
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/39/-/32/-/-/-/~date=2026-12-17\nInstructor: Hanna Autio\nFree spots whe
- n last checked: 0\nBooking opens 6 days before. Cancel at least 2 h befor
- e to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not run
-  or endorsed by UniSport. Data may be stale\; always verify on UniSport b
- efore relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/
- -/~date=2026-12-17
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Take a Break! (Sörnäinen)
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -1,41 +1,5 @@
 [
   {
-    "id": "863783",
-    "name": "Dance Choreo Dancehall",
-    "start": "2026-12-17T14:45:00.000Z",
-    "end": "2026-12-17T15:45:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Marjan Aqazada",
-    "free": 36,
-    "capacity": 40,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-17"
-  },
-  {
-    "id": "863818",
-    "name": "BODYPUMP™",
-    "start": "2026-12-17T15:55:00.000Z",
-    "end": "2026-12-17T16:55:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Eija Karonen",
-    "free": 0,
-    "capacity": 23,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-17"
-  },
-  {
-    "id": "863853",
-    "name": "Gentle Hatha Yoga",
-    "start": "2026-12-17T17:05:00.000Z",
-    "end": "2026-12-17T18:05:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Eija Karonen",
-    "free": 26,
-    "capacity": 30,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-17"
-  },
-  {
     "id": "864005",
     "name": "Pilates",
     "start": "2026-12-18T12:55:00.000Z",
@@ -474,7 +438,7 @@
     "end": "2026-12-29T16:45:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Jassi Koskimies",
-    "free": 30,
+    "free": 29,
     "capacity": 30,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-29"
@@ -486,7 +450,7 @@
     "end": "2026-12-29T18:05:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Jassi Koskimies",
-    "free": 6,
+    "free": 5,
     "capacity": 16,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-29"

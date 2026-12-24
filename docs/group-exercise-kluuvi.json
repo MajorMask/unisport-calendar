@@ -1,113 +1,5 @@
 [
   {
-    "id": "870600",
-    "name": "Spin Easy 45",
-    "start": "2026-12-17T10:05:00.000Z",
-    "end": "2026-12-17T10:50:00.000Z",
-    "location": "UniSport Kluuvi",
-    "instructor": "Hanna Autio",
-    "free": 17,
-    "capacity": 25,
-    "source": "Group Exercise Kluuvi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-17"
-  },
-  {
-    "id": "869641",
-    "name": "Dance Choreo Hiphop",
-    "start": "2026-12-17T12:55:00.000Z",
-    "end": "2026-12-17T13:55:00.000Z",
-    "location": "UniSport Kluuvi",
-    "instructor": "Anniina Ala-Mattinen",
-    "free": 31,
-    "capacity": 40,
-    "source": "Group Exercise Kluuvi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-17"
-  },
-  {
-    "id": "869676",
-    "name": "Mobility",
-    "start": "2026-12-17T14:10:00.000Z",
-    "end": "2026-12-17T15:10:00.000Z",
-    "location": "UniSport Kluuvi",
-    "instructor": "Marianne Airisniemi",
-    "free": 22,
-    "capacity": 40,
-    "source": "Group Exercise Kluuvi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-17"
-  },
-  {
-    "id": "868121",
-    "name": "Indoor Cardio",
-    "start": "2026-12-17T15:15:00.000Z",
-    "end": "2026-12-17T16:00:00.000Z",
-    "location": "UniSport Kluuvi",
-    "instructor": "Elias Uusi-Rauva",
-    "free": 6,
-    "capacity": 18,
-    "source": "Group Exercise Kluuvi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-17"
-  },
-  {
-    "id": "869711",
-    "name": "LES MILLS DANCE™",
-    "start": "2026-12-17T15:15:00.000Z",
-    "end": "2026-12-17T16:00:00.000Z",
-    "location": "UniSport Kluuvi",
-    "instructor": "",
-    "free": 15,
-    "capacity": 35,
-    "source": "Group Exercise Kluuvi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-17"
-  },
-  {
-    "id": "868086",
-    "name": "Spin Heavy",
-    "start": "2026-12-17T15:30:00.000Z",
-    "end": "2026-12-17T16:30:00.000Z",
-    "location": "UniSport Kluuvi",
-    "instructor": "Mirjam Rabi",
-    "free": 23,
-    "capacity": 25,
-    "source": "Group Exercise Kluuvi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-17"
-  },
-  {
-    "id": "869746",
-    "name": "BODYCOMBAT™",
-    "start": "2026-12-17T16:05:00.000Z",
-    "end": "2026-12-17T17:05:00.000Z",
-    "location": "UniSport Kluuvi",
-    "instructor": "",
-    "free": 0,
-    "capacity": 35,
-    "source": "Group Exercise Kluuvi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-17"
-  },
-  {
-    "id": "868051",
-    "name": "Ashtanga Yoga 75",
-    "start": "2026-12-17T17:10:00.000Z",
-    "end": "2026-12-17T18:25:00.000Z",
-    "location": "UniSport Kluuvi",
-    "instructor": "Outi Sirviö",
-    "free": 5,
-    "capacity": 18,
-    "source": "Group Exercise Kluuvi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-17"
-  },
-  {
-    "id": "869781",
-    "name": "BODYPUMP™  in English",
-    "start": "2026-12-17T17:15:00.000Z",
-    "end": "2026-12-17T18:15:00.000Z",
-    "location": "UniSport Kluuvi",
-    "instructor": "Elias Uusi-Rauva",
-    "free": 11,
-    "capacity": 43,
-    "source": "Group Exercise Kluuvi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-17"
-  },
-  {
     "id": "880995",
     "name": "Gentle Hatha Yoga 75",
     "start": "2026-12-18T06:00:00.000Z",
@@ -1140,30 +1032,6 @@
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-31"
   },
   {
-    "id": "869711",
-    "name": "PERUTTU: LES MILLS DANCE™",
-    "start": "2026-12-17T15:15:00.000Z",
-    "end": "2026-12-17T16:00:00.000Z",
-    "location": "UniSport Kluuvi",
-    "instructor": "",
-    "free": 0,
-    "capacity": null,
-    "source": "Group Exercise Kluuvi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-17"
-  },
-  {
-    "id": "869746",
-    "name": "PERUTTU: BODYCOMBAT™",
-    "start": "2026-12-17T16:05:00.000Z",
-    "end": "2026-12-17T17:05:00.000Z",
-    "location": "UniSport Kluuvi",
-    "instructor": "",
-    "free": 0,
-    "capacity": null,
-    "source": "Group Exercise Kluuvi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-17"
-  },
-  {
     "id": "870029",
     "name": "Flow Yoga 75",
     "start": "2027-01-02T07:30:00.000Z",
@@ -1866,7 +1734,7 @@
     "end": "2026-12-27T09:15:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Kia Gluschkoff",
-    "free": 35,
+    "free": 34,
     "capacity": 40,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-27"
@@ -1878,7 +1746,7 @@
     "end": "2026-12-27T12:00:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Eveliina Sjöblom",
-    "free": 15,
+    "free": 12,
     "capacity": 38,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-27"
@@ -1890,7 +1758,7 @@
     "end": "2026-12-27T13:15:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Marianne Airisniemi",
-    "free": 10,
+    "free": 9,
     "capacity": 40,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-27"
@@ -2058,7 +1926,7 @@
     "end": "2026-12-29T16:10:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Mari Mäki-Torkko",
-    "free": 14,
+    "free": 11,
     "capacity": 43,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-29"
@@ -2094,7 +1962,7 @@
     "end": "2026-12-29T17:45:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Katri Djerf",
-    "free": 34,
+    "free": 33,
     "capacity": 35,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-29"
@@ -2142,7 +2010,7 @@
     "end": "2026-12-30T09:50:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Mirjam Rabi",
-    "free": 43,
+    "free": 42,
     "capacity": 43,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-30"
@@ -2154,7 +2022,7 @@
     "end": "2026-12-30T13:55:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Marianne Airisniemi",
-    "free": 40,
+    "free": 38,
     "capacity": 40,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-30"
@@ -2166,7 +2034,7 @@
     "end": "2026-12-30T15:00:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Marianne Airisniemi",
-    "free": 40,
+    "free": 37,
     "capacity": 40,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-30"

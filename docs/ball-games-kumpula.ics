@@ -11,69 +11,8 @@ X-WR-TIMEZONE:Europe/Helsinki
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
-UID:876290@unisport-calendar
-DTSTAMP:20261224T101627Z
-DTSTART:20261217T140000Z
-DTEND:20261217T160000Z
-SUMMARY:Koripallo: rentovuoro
-LOCATION:UniSport Kumpula
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/14/3/20/-/-/-/~date=2026-12-17\nFree spots when last checked: 12 / 18\n
- Booking opens 6 days before. Cancel at least 2 h before to avoid the 5 EU
- R fee.\nUnofficial\, student-made calendar — not run or endorsed by Uni
- Sport. Data may be stale\; always verify on UniSport before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/
- -/~date=2026-12-17
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Koripallo: rentovuoro
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:880781@unisport-calendar
-DTSTAMP:20261224T101627Z
-DTSTART:20261217T141500Z
-DTEND:20261217T153000Z
-SUMMARY:Lentopallo: ohjattu vuoro
-LOCATION:UniSport Kumpula
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/14/3/20/-/-/-/~date=2026-12-17\nInstructor: Krista Kekkonen\nFree spots
-  when last checked: 8 / 14\nBooking opens 6 days before. Cancel at least 
- 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
- — not run or endorsed by UniSport. Data may be stale\; always verify on
-  UniSport before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/
- -/~date=2026-12-17
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lentopallo: ohjattu vuoro
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:880760@unisport-calendar
-DTSTAMP:20261224T101627Z
-DTSTART:20261217T153000Z
-DTEND:20261217T170000Z
-SUMMARY:Lentopallo: rentovuoro
-LOCATION:UniSport Kumpula
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/14/3/20/-/-/-/~date=2026-12-17\nFree spots when last checked: 1 / 14\nB
- ooking opens 6 days before. Cancel at least 2 h before to avoid the 5 EUR
-  fee.\nUnofficial\, student-made calendar — not run or endorsed by UniS
- port. Data may be stale\; always verify on UniSport before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/
- -/~date=2026-12-17
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lentopallo: rentovuoro
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:876303@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261218T133000Z
 DTEND:20261218T150000Z
 SUMMARY:Lentopallo: rentovuoro
@@ -93,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876316@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261219T080000Z
 DTEND:20261219T100000Z
 SUMMARY:Koripallo: rentovuoro
@@ -113,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:871113@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261219T130000Z
 DTEND:20261219T143000Z
 SUMMARY:Lentopallo: rentovuoro
@@ -133,7 +72,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:871085@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261219T143000Z
 DTEND:20261219T160000Z
 SUMMARY:Lentopallo: pelurivuoro
@@ -153,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876241@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261222T150000Z
 DTEND:20261222T160000Z
 SUMMARY:Salibandy: pelurivuoro (B-lohko)
@@ -173,7 +112,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876258@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261222T180000Z
 DTEND:20261222T190000Z
 SUMMARY:Futsal: rentovuoro (B-lohko)
@@ -193,7 +132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876275@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261223T140000Z
 DTEND:20261223T160000Z
 SUMMARY:Lentopallo: pelurivuoro
@@ -213,7 +152,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876275@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261223T140000Z
 DTEND:20261223T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -251,7 +190,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876209@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261228T140000Z
 DTEND:20261228T160000Z
 SUMMARY:Lentopallo: pelurivuoro
@@ -271,7 +210,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876209@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261228T140000Z
 DTEND:20261228T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -309,7 +248,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876225@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261228T180000Z
 DTEND:20261228T190000Z
 SUMMARY:Koripallo: rentovuoro
@@ -329,7 +268,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876225@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261228T180000Z
 DTEND:20261228T190000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -367,7 +306,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876242@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261229T150000Z
 DTEND:20261229T160000Z
 SUMMARY:Salibandy: pelurivuoro (B-lohko)
@@ -387,7 +326,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876242@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261229T150000Z
 DTEND:20261229T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -425,7 +364,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876259@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261229T180000Z
 DTEND:20261229T190000Z
 SUMMARY:Futsal: rentovuoro (B-lohko)
@@ -445,7 +384,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876259@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261229T180000Z
 DTEND:20261229T190000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti hyvässä h
@@ -460,7 +399,7 @@ SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti hyvässä h
  vointimaksun.</p>
 LOCATION:UniSport Kumpula
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/14/3/20/-/-/-/~date=2026-12-29\nFree spots when last checked: 12 / 12\n
+ s/14/3/20/-/-/-/~date=2026-12-29\nFree spots when last checked: 11 / 12\n
  Booking opens 6 days before. Cancel at least 2 h before to avoid the 5 EU
  R fee.\nUnofficial\, student-made calendar — not run or endorsed by Uni
  Sport. Data may be stale\; always verify on UniSport before relying on it.
@@ -483,7 +422,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876276@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261230T140000Z
 DTEND:20261230T160000Z
 SUMMARY:Lentopallo: pelurivuoro
@@ -503,7 +442,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876276@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20261230T140000Z
 DTEND:20261230T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -518,10 +457,10 @@ SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
  n uudelleenaktivointimaksun.</p>
 LOCATION:UniSport Kumpula
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/14/3/20/-/-/-/~date=2026-12-30\nFree spots when last checked: 14 / 14\n
- Booking opens 6 days before. Cancel at least 2 h before to avoid the 5 EU
- R fee.\nUnofficial\, student-made calendar — not run or endorsed by Uni
- Sport. Data may be stale\; always verify on UniSport before relying on it.
+ s/14/3/20/-/-/-/~date=2026-12-30\nFree spots when last checked: 0 / 14\nB
+ ooking opens 6 days before. Cancel at least 2 h before to avoid the 5 EUR
+  fee.\nUnofficial\, student-made calendar — not run or endorsed by UniS
+ port. Data may be stale\; always verify on UniSport before relying on it.
 URL:https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/
  -/~date=2026-12-30
 BEGIN:VALARM
@@ -541,7 +480,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883751@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270102T080000Z
 DTEND:20270102T100000Z
 SUMMARY:Koripallo: rentovuoro
@@ -561,7 +500,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883751@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270102T080000Z
 DTEND:20270102T100000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -599,7 +538,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883790@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270102T130000Z
 DTEND:20270102T143000Z
 SUMMARY:Lentopallo: rentovuoro
@@ -619,7 +558,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883790@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270102T130000Z
 DTEND:20270102T143000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -657,7 +596,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883810@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270102T143000Z
 DTEND:20270102T160000Z
 SUMMARY:Lentopallo: pelurivuoro
@@ -677,7 +616,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883810@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270102T143000Z
 DTEND:20270102T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -715,7 +654,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883568@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270104T140000Z
 DTEND:20270104T160000Z
 SUMMARY:Lentopallo: pelurivuoro
@@ -735,7 +674,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883568@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270104T140000Z
 DTEND:20270104T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -773,7 +712,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883589@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270104T180000Z
 DTEND:20270104T190000Z
 SUMMARY:Koripallo: rentovuoro
@@ -793,7 +732,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883589@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270104T180000Z
 DTEND:20270104T190000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -831,7 +770,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883610@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270105T150000Z
 DTEND:20270105T160000Z
 SUMMARY:Salibandy: pelurivuoro (B-lohko)
@@ -851,7 +790,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883610@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270105T150000Z
 DTEND:20270105T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -889,7 +828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883631@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270105T180000Z
 DTEND:20270105T190000Z
 SUMMARY:Futsal: rentovuoro (B-lohko)
@@ -909,7 +848,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883631@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270105T180000Z
 DTEND:20270105T190000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti hyvässä h
@@ -947,7 +886,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883672@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270107T140000Z
 DTEND:20270107T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -985,7 +924,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883692@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270107T141500Z
 DTEND:20270107T153000Z
 SUMMARY:Ohjattu vuoro on hyvä tapa aloittaa laji tai terästää tekniikk
@@ -1019,7 +958,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883712@unisport-calendar
-DTSTAMP:20261224T101627Z
+DTSTAMP:20261224T184242Z
 DTSTART:20270107T153000Z
 DTEND:20270107T170000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä

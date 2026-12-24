@@ -250,5 +250,17 @@
     "capacity": 20,
     "source": "Ball Games Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/-/~date=2027-01-05"
+  },
+  {
+    "id": "883441",
+    "name": "Pallopeliryhmissä osallistujat toimivat itsenäisesti, hyvässä hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistävät pelin, sopivat joukkueet, päättävät pelin ajallaan ja keräävät välineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdollista asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava ennen asiakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan, että varattu pallopelivuoro tulee perua viimeistään 2 h ennen vuoron alkua, mikäli et pääse paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun.</p>",
+    "start": "2027-01-07T19:00:00.000Z",
+    "end": "2027-01-07T20:30:00.000Z",
+    "location": "UniSport Otaniemi",
+    "instructor": "",
+    "free": 14,
+    "capacity": 14,
+    "source": "Ball Games Otaniemi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/-/~date=2027-01-07"
   }
 ]

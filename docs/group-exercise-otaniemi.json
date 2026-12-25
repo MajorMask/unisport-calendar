@@ -306,7 +306,7 @@
     "end": "2026-12-27T16:30:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Jassi Koskimies",
-    "free": 17,
+    "free": 16,
     "capacity": 25,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-27"
@@ -622,5 +622,29 @@
     "capacity": 28,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2027-01-07"
+  },
+  {
+    "id": "866452",
+    "name": "<p>BODYPUMP™ on lihaskuntotunti, jossa treenataan koko kroppa läpi tankoja ja levypainoja käyttäen. Tunti kehittää lihaskestävyyttäsi, sillä tunnilla tehdään samalle lihasryhmälle monta toistoa. Les Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYPUMP™-tunnilla aina kolmen kuukauden välein.\n</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-08T14:45:00.000Z",
+    "end": "2027-01-08T15:45:00.000Z",
+    "location": "UniSport Otaniemi",
+    "instructor": "Hanna Autio",
+    "free": 25,
+    "capacity": 25,
+    "source": "Group Exercise Otaniemi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2027-01-08"
+  },
+  {
+    "id": "866495",
+    "name": "<p>BODYBALANCE® on joogan inspiroima, musiikin rytmiin suunniteltu treeni, jossa yhdistyvät Tai Chi ja Pilates. Tunti kehittää sekä liikkuvuutta että keskivartalon voimaa ja rauhoittaa samalla mieltä.\nLes Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYBALANCE®-tunnilla aina kolmen kuukauden välein.\n</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-08T16:00:00.000Z",
+    "end": "2027-01-08T17:00:00.000Z",
+    "location": "UniSport Otaniemi",
+    "instructor": "Hanna Autio",
+    "free": 28,
+    "capacity": 28,
+    "source": "Group Exercise Otaniemi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2027-01-08"
   }
 ]

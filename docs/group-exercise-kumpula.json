@@ -666,7 +666,7 @@
     "end": "2026-12-26T11:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Hanna Huumonen",
-    "free": 36,
+    "free": 35,
     "capacity": 44,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-26"
@@ -1126,5 +1126,53 @@
     "capacity": 40,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-07"
+  },
+  {
+    "id": "865370",
+    "name": "Flow-jooga on virtaavaa joogaa, joka kehittää liikkuvuutta, tasapainoa ja kehonhallintaa. Tunnilla tehtävät harjoitukset lämmittävät ja avaavat kehoa sekä rauhoittavat mieltä. Flow-joogassa hengitys syvenee ja aineenvaihdunta aktivoituu. Asanasta eli joogaliikkeestä toiseen siirrytään ilman taukoa ja hengitys sekä liike virtaavat pysähtymättä. Flow-joogassa yhdistyvät parhaat palat eri joogasuuntauksista ja tarkka sisältö vaihtelee ohjaajaan mukaan. Tunnilla tehdään vahvistavia ja liikkuvuutta edistäviä harjoituksia. Tunnilla voidaan tehdä lyhyitä hengitysharjoituksia.\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-08T08:00:00.000Z",
+    "end": "2027-01-08T09:00:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Peppina Lindfors",
+    "free": 44,
+    "capacity": 44,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-08"
+  },
+  {
+    "id": "865413",
+    "name": "Yin Yoga + Relax on syvärentouttava tunti, joka yhdistää pitkäkestoiset yin‑venytykset ja ohjatut rentoutumisharjoitukset. Tunnilla viivytään rauhallisissa, pääosin lattialla tehtävissä asennoissa, jotka lisäävät liikkuvuutta ja vapauttavat erityisesti lantion ja selkärangan kireyksiä. Harjoituksia täydentävät yksinkertaiset rentoutus- ja läsnäoloharjoitukset, jotka rauhoittavat hermostoa, vähentävät stressiä ja tukevat palautumista. Tunti sopii kaikille, ei vaadi aiempaa kokemusta ja päättyy syvärentoutukseen. Tunnilla voidaan käyttää musiikkia.\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-08T13:30:00.000Z",
+    "end": "2027-01-08T14:45:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Nora Lillandt",
+    "free": 44,
+    "capacity": 44,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-08"
+  },
+  {
+    "id": "865448",
+    "name": "LES MILLS DANCE™ on 45 minuutin intensiivinen tanssitreeni, joka haastaa ja saa kropan liikkeelle. Tunti sisältää kymmenen erillistä kappaletta, joista jokaiseen tehdään erillinen, helpohko koreografia. Tanssilajit vaihtuvat ja pääset treenaamaan niin uusimpien listahittien kuin vanhempien helmien tahtiin.\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä.</b></p>",
+    "start": "2027-01-08T14:55:00.000Z",
+    "end": "2027-01-08T15:40:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Mirjam Rabi",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-08"
+  },
+  {
+    "id": "865490",
+    "name": "<p>BODYPUMP™ on lihaskuntotunti, jossa treenataan koko kroppa läpi tankoja ja levypainoja käyttäen. Tunti kehittää lihaskestävyyttäsi, sillä tunnilla tehdään samalle lihasryhmälle monta toistoa. Les Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYPUMP™-tunnilla aina kolmen kuukauden välein.\n</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-08T15:50:00.000Z",
+    "end": "2027-01-08T16:50:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Mari Mäki-Torkko",
+    "free": 43,
+    "capacity": 43,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-08"
   }
 ]

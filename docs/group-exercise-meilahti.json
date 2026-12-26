@@ -366,7 +366,7 @@
     "end": "2026-12-26T10:40:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Stella Dimitrova",
-    "free": 25,
+    "free": 28,
     "capacity": 30,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-26"
@@ -390,7 +390,7 @@
     "end": "2026-12-28T15:45:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Jassi Koskimies",
-    "free": 10,
+    "free": 9,
     "capacity": 16,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-28"
@@ -426,7 +426,7 @@
     "end": "2026-12-29T18:05:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Jassi Koskimies",
-    "free": 3,
+    "free": 2,
     "capacity": 16,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-29"
@@ -670,5 +670,29 @@
     "capacity": 40,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-08"
+  },
+  {
+    "id": "864084",
+    "name": "<p>BODYPUMP™ on lihaskuntotunti, jossa treenataan koko kroppa läpi tankoja ja levypainoja käyttäen. Tunti kehittää lihaskestävyyttäsi, sillä tunnilla tehdään samalle lihasryhmälle monta toistoa. Les Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYPUMP™-tunnilla aina kolmen kuukauden välein.\n</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-09T08:15:00.000Z",
+    "end": "2027-01-09T09:15:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Elias Uusi-Rauva",
+    "free": 23,
+    "capacity": 23,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-09"
+  },
+  {
+    "id": "864118",
+    "name": "Flow-jooga on virtaavaa joogaa, joka kehittää liikkuvuutta, tasapainoa ja kehonhallintaa. Tunnilla tehtävät harjoitukset lämmittävät ja avaavat kehoa sekä rauhoittavat mieltä. Flow-joogassa hengitys syvenee ja aineenvaihdunta aktivoituu. Asanasta eli joogaliikkeestä toiseen siirrytään ilman taukoa ja hengitys sekä liike virtaavat pysähtymättä. Flow-joogassa yhdistyvät parhaat palat eri joogasuuntauksista ja tarkka sisältö vaihtelee ohjaajaan mukaan. Tunnilla tehdään vahvistavia ja liikkuvuutta edistäviä harjoituksia. Tunnilla voidaan tehdä lyhyitä hengitysharjoituksia.\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-09T09:25:00.000Z",
+    "end": "2027-01-09T10:40:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Stella Dimitrova",
+    "free": 30,
+    "capacity": 30,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-09"
   }
 ]

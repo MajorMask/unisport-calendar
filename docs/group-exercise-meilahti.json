@@ -670,5 +670,29 @@
     "capacity": 30,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-09"
+  },
+  {
+    "id": "864159",
+    "name": "Power Circuit on kuntosalilla tehtävä kiertoharjoittelutreeni, joka kehittää voimakestävyyttä.\n<p> </p><p>\nTunnilla tehdään lihaskuntoliikkeitä salin välineistöstä riippuen: esim. kahvakuulaheilautuksia, kelkantyöntöä, kyykkyä ja maastavetoa. Tunnilla keskitytään voimakestävyyden kehittämiseen, mutta myös syke nousee. Kutakin liikettä tehdään 45 sekunnin ajan.\nTunti sisältää alkulämmittelyn sisältäen liikkeiden opettelun sekä treeniosuuden.\n\n</p><p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-10T10:00:00.000Z",
+    "end": "2027-01-10T10:45:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Panu Erästö, Jassi Koskimies",
+    "free": 16,
+    "capacity": 16,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-10"
+  },
+  {
+    "id": "864234",
+    "name": "<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvistamalla. Pääset kehittämään ryhtiä ja kehonhallintaa, vahvistut ja lisäät kehotietoisuutta. Pilatestunnilla työskennellään keskittyneesti ja hyödynnetään pilatesharjoittelulle ominaista hengitystä. Pilatesharjoitukset tehdään käyttäen kehonpainoa ja välineitä. </p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>\n\n<p>Katso kampuksilla toteutettavien tuntien kulkuohjeet <a href=\"https://www.unisport.fi/fi/muut-sijainnit\">Muut sijainnit</a> -sivulta.</p>",
+    "start": "2027-01-10T16:30:00.000Z",
+    "end": "2027-01-10T17:30:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Maija Lanteri",
+    "free": 30,
+    "capacity": 30,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-10"
   }
 ]

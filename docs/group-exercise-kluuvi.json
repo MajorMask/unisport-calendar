@@ -1542,7 +1542,7 @@
     "end": "2026-12-27T09:15:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Kia Gluschkoff",
-    "free": 28,
+    "free": 33,
     "capacity": 40,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-27"
@@ -1590,7 +1590,7 @@
     "end": "2026-12-28T12:00:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Kirsi Ketola",
-    "free": 25,
+    "free": 24,
     "capacity": 40,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-28"
@@ -1782,7 +1782,7 @@
     "end": "2026-12-29T18:05:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Kirsi Ketola",
-    "free": 20,
+    "free": 19,
     "capacity": 25,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-29"
@@ -1806,7 +1806,7 @@
     "end": "2026-12-29T19:00:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Katri Djerf",
-    "free": 35,
+    "free": 34,
     "capacity": 40,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-29"
@@ -1830,7 +1830,7 @@
     "end": "2026-12-30T13:55:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Marianne Airisniemi",
-    "free": 22,
+    "free": 21,
     "capacity": 40,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-30"
@@ -1854,7 +1854,7 @@
     "end": "2026-12-30T16:15:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Stella Dimitrova",
-    "free": 9,
+    "free": 8,
     "capacity": 18,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-30"
@@ -1890,7 +1890,7 @@
     "end": "2026-12-30T19:15:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Vesa Rouvinen",
-    "free": 39,
+    "free": 37,
     "capacity": 40,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-30"
@@ -1914,7 +1914,7 @@
     "end": "2026-12-31T09:50:00.000Z",
     "location": "UniSport Kluuvi",
     "instructor": "Mirjam Rabi",
-    "free": 28,
+    "free": 27,
     "capacity": 35,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2026-12-31"
@@ -2854,5 +2854,113 @@
     "capacity": 40,
     "source": "Group Exercise Kluuvi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2027-01-09"
+  },
+  {
+    "id": "870166",
+    "name": "<p>Yin-joogatunti koostuu hyvin rauhallisista, lähinnä lattialla tehtävistä liikkeistä, joissa ei juurikaan käytetä lihasvoimaa. Tunnilla venytyksissä viivytään pitkään, jolla pyritään kehittämään kehon liikkuvuutta. Erityistä huomiota kiinnitetään lantion ja selkärangan alueen kireyksien poistamiseen. Yin-jooga on rentouttava tunti, joka poistaa stressiä. Tunti voi sisältää meditaativisia harjoituksia.</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-10T08:00:00.000Z",
+    "end": "2027-01-10T09:15:00.000Z",
+    "location": "UniSport Kluuvi",
+    "instructor": "Kia Gluschkoff",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Kluuvi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2027-01-10"
+  },
+  {
+    "id": "892135",
+    "name": "<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni, joka pohjautuu itsepuolustuslajeihin. Tunti ottaa vaikutteita mm. karatesta, nyrkkeilystä, taekwondosta sekä potkunyrkkeilystä. BODYCOMBATissa kehität koordinaatiotasi ja haastat hapenottokykysi. Les Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYCOMBAT™-tunnilla aina kolmen kuukauden välein.</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-10T09:30:00.000Z",
+    "end": "2027-01-10T10:30:00.000Z",
+    "location": "UniSport Kluuvi",
+    "instructor": "Kia Gluschkoff",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Kluuvi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2027-01-10"
+  },
+  {
+    "id": "870200",
+    "name": "<p>BODYPUMP™ on lihaskuntotunti, jossa treenataan koko kroppa läpi tankoja ja levypainoja käyttäen. Tunti kehittää lihaskestävyyttäsi, sillä tunnilla tehdään samalle lihasryhmälle monta toistoa. Les Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYPUMP™-tunnilla aina kolmen kuukauden välein.\n</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-10T11:00:00.000Z",
+    "end": "2027-01-10T12:00:00.000Z",
+    "location": "UniSport Kluuvi",
+    "instructor": "Eveliina Sjöblom",
+    "free": 38,
+    "capacity": 38,
+    "source": "Group Exercise Kluuvi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2027-01-10"
+  },
+  {
+    "id": "870234",
+    "name": "<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvistamalla. Pääset kehittämään ryhtiä ja kehonhallintaa, vahvistut ja lisäät kehotietoisuutta. Pilatestunnilla työskennellään keskittyneesti ja hyödynnetään pilatesharjoittelulle ominaista hengitystä. Pilatesharjoitukset tehdään käyttäen kehonpainoa ja välineitä. </p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-10T12:15:00.000Z",
+    "end": "2027-01-10T13:15:00.000Z",
+    "location": "UniSport Kluuvi",
+    "instructor": "Marianne Airisniemi",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Kluuvi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2027-01-10"
+  },
+  {
+    "id": "870268",
+    "name": "<p>Body on kaikille sopiva jumppatunti. Helpon ja tehokkaan alkulämmittelyn jälkeen tunnilla tehdään lihaskunto-osuus, jossa käytetään erilaisia välineitä. Tunnilla ei tehdä askelsarjoja. Tunnilla liikutaan mukaansatempaavan musiikin tahtiin.</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-10T13:30:00.000Z",
+    "end": "2027-01-10T14:30:00.000Z",
+    "location": "UniSport Kluuvi",
+    "instructor": "Hanna Huumonen",
+    "free": 35,
+    "capacity": 35,
+    "source": "Group Exercise Kluuvi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2027-01-10"
+  },
+  {
+    "id": "870302",
+    "name": "LES MILLS DANCE™ on 45 minuutin intensiivinen tanssitreeni, joka haastaa ja saa kropan liikkeelle. Tunti sisältää kymmenen erillistä kappaletta, joista jokaiseen tehdään erillinen, helpohko koreografia. Tanssilajit vaihtuvat ja pääset treenaamaan niin uusimpien listahittien kuin vanhempien helmien tahtiin.\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä.</b></p>",
+    "start": "2027-01-10T14:40:00.000Z",
+    "end": "2027-01-10T15:25:00.000Z",
+    "location": "UniSport Kluuvi",
+    "instructor": "Kimi Holm",
+    "free": 35,
+    "capacity": 35,
+    "source": "Group Exercise Kluuvi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2027-01-10"
+  },
+  {
+    "id": "870336",
+    "name": "<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunnilla tehdään yleensä pitkähkö tanssikoreografia. Tunnin tanssilaji valikoituu ohjaajan tanssitaustan mukaan. Lähde rohkeasti mukaan tanssin maailmaan ja innostu!</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-10T15:40:00.000Z",
+    "end": "2027-01-10T16:40:00.000Z",
+    "location": "UniSport Kluuvi",
+    "instructor": "Jere Jääskeläinen",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Kluuvi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2027-01-10"
+  },
+  {
+    "id": "868298",
+    "name": "Keltainen Spin Intensive on reipasvauhtinen sisäpyöräilytunti. Tunnilla ajoasento, nopeus ja vastus vaihtelevat ohjaajan ohjeistuksella. \n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-10T15:45:00.000Z",
+    "end": "2027-01-10T16:45:00.000Z",
+    "location": "UniSport Kluuvi",
+    "instructor": "Sonetta Harjanne",
+    "free": 25,
+    "capacity": 25,
+    "source": "Group Exercise Kluuvi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2027-01-10"
+  },
+  {
+    "id": "870370",
+    "name": "<p>BODYBALANCE® on joogan inspiroima, musiikin rytmiin suunniteltu treeni, jossa yhdistyvät Tai Chi ja Pilates. Tunti kehittää sekä liikkuvuutta että keskivartalon voimaa ja rauhoittaa samalla mieltä.\nLes Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYBALANCE®-tunnilla aina kolmen kuukauden välein.\n</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-10T16:50:00.000Z",
+    "end": "2027-01-10T17:50:00.000Z",
+    "location": "UniSport Kluuvi",
+    "instructor": "Sonetta Harjanne",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Kluuvi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/~date=2027-01-10"
   }
 ]

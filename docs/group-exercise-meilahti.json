@@ -1,29 +1,5 @@
 [
   {
-    "id": "863539",
-    "name": "Power Circuit",
-    "start": "2026-12-21T15:00:00.000Z",
-    "end": "2026-12-21T15:45:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Janne Taivainen",
-    "free": 7,
-    "capacity": 16,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-21"
-  },
-  {
-    "id": "863505",
-    "name": "Pilates",
-    "start": "2026-12-21T16:35:00.000Z",
-    "end": "2026-12-21T17:35:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Kirsi Ketola",
-    "free": 27,
-    "capacity": 30,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-21"
-  },
-  {
     "id": "863574",
     "name": "Kettlebell 45",
     "start": "2026-12-22T16:00:00.000Z",
@@ -402,7 +378,7 @@
     "end": "2026-12-31T12:00:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Eija Karonen",
-    "free": 20,
+    "free": 19,
     "capacity": 23,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-31"
@@ -438,7 +414,7 @@
     "end": "2027-01-03T10:45:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Panu Erästö, Jassi Koskimies",
-    "free": 11,
+    "free": 0,
     "capacity": 16,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-03"
@@ -706,5 +682,53 @@
     "capacity": 30,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-11"
+  },
+  {
+    "id": "892126",
+    "name": "<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunnilla tehdään yleensä pitkähkö tanssikoreografia. Tunnin tanssilaji valikoituu ohjaajan tanssitaustan mukaan. Lähde rohkeasti mukaan tanssin maailmaan ja innostu!</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-12T14:50:00.000Z",
+    "end": "2027-01-12T15:50:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Sara Omar",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-12"
+  },
+  {
+    "id": "863577",
+    "name": "<p>Kettlebell, eli kahvakuulatunti on toiminnallisen harjoittelun tehopaketti, joka haastaa kehosi monipuolisesti. Tunnilla opit kahvakuulaliikkeiden tekniikat ammattitaitoisen ohjaajan opastuksella. Kahvakuulavalikoimastamme voit valita itsellesi aina sopivimman kokoisen kuulan.</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-12T16:00:00.000Z",
+    "end": "2027-01-12T16:45:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Jassi Koskimies",
+    "free": 30,
+    "capacity": 30,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-12"
+  },
+  {
+    "id": "863612",
+    "name": "<p>BODYPUMP™ on lihaskuntotunti, jossa treenataan koko kroppa läpi tankoja ja levypainoja käyttäen. Tunti kehittää lihaskestävyyttäsi, sillä tunnilla tehdään samalle lihasryhmälle monta toistoa. Les Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYPUMP™-tunnilla aina kolmen kuukauden välein.\n</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-12T17:00:00.000Z",
+    "end": "2027-01-12T18:00:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Anette Bäckman",
+    "free": 48,
+    "capacity": 48,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-12"
+  },
+  {
+    "id": "863647",
+    "name": "Power Circuit on kuntosalilla tehtävä kiertoharjoittelutreeni, joka kehittää voimakestävyyttä.\n<p> </p><p>\nTunnilla tehdään lihaskuntoliikkeitä salin välineistöstä riippuen: esim. kahvakuulaheilautuksia, kelkantyöntöä, kyykkyä ja maastavetoa. Tunnilla keskitytään voimakestävyyden kehittämiseen, mutta myös syke nousee. Kutakin liikettä tehdään 45 sekunnin ajan.\nTunti sisältää alkulämmittelyn sisältäen liikkeiden opettelun sekä treeniosuuden.\n\n</p><p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-12T17:05:00.000Z",
+    "end": "2027-01-12T18:05:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Jassi Koskimies",
+    "free": 16,
+    "capacity": 16,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-12"
   }
 ]

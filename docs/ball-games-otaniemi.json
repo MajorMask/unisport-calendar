@@ -1,29 +1,5 @@
 [
   {
-    "id": "857944",
-    "name": "Salibandy: pelurivuoro",
-    "start": "2026-12-21T14:00:00.000Z",
-    "end": "2026-12-21T15:00:00.000Z",
-    "location": "UniSport Otaniemi",
-    "instructor": "",
-    "free": 18,
-    "capacity": 18,
-    "source": "Ball Games Otaniemi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/-/~date=2026-12-21"
-  },
-  {
-    "id": "857966",
-    "name": "Lentopallo: rentovuoro",
-    "start": "2026-12-21T19:00:00.000Z",
-    "end": "2026-12-21T20:30:00.000Z",
-    "location": "UniSport Otaniemi",
-    "instructor": "",
-    "free": 13,
-    "capacity": 14,
-    "source": "Ball Games Otaniemi",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/-/~date=2026-12-21"
-  },
-  {
     "id": "857988",
     "name": "Koripallo: rentovuoro",
     "start": "2026-12-22T19:00:00.000Z",
@@ -150,7 +126,7 @@
     "end": "2026-12-29T20:30:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "",
-    "free": 20,
+    "free": 19,
     "capacity": 20,
     "source": "Ball Games Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/-/~date=2026-12-29"
@@ -162,7 +138,7 @@
     "end": "2026-12-31T20:30:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "",
-    "free": 13,
+    "free": 14,
     "capacity": 14,
     "source": "Ball Games Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/-/~date=2026-12-31"
@@ -274,5 +250,17 @@
     "capacity": 14,
     "source": "Ball Games Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/-/~date=2027-01-11"
+  },
+  {
+    "id": "883420",
+    "name": "Pallopeliryhmissä osallistujat toimivat itsenäisesti, hyvässä hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistävät pelin, sopivat joukkueet, päättävät pelin ajallaan ja keräävät välineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdollista asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava ennen asiakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan, että varattu pallopelivuoro tulee perua viimeistään 2 h ennen vuoron alkua, mikäli et pääse paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. </p>",
+    "start": "2027-01-12T19:00:00.000Z",
+    "end": "2027-01-12T20:30:00.000Z",
+    "location": "UniSport Otaniemi",
+    "instructor": "",
+    "free": 20,
+    "capacity": 20,
+    "source": "Ball Games Otaniemi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/5/20/-/-/-/~date=2027-01-12"
   }
 ]

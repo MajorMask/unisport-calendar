@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
 UID:864890@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261222T151500Z
 DTEND:20261222T160000Z
 SUMMARY:Kettlebell 45 in English
@@ -33,7 +33,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864960@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261222T172000Z
 DTEND:20261222T182000Z
 SUMMARY:BODYPUMP™  in English
@@ -54,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865035@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261223T100000Z
 DTEND:20261223T104500Z
 SUMMARY:Body 45
@@ -75,7 +75,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865035@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261223T100000Z
 DTEND:20261223T104500Z
 SUMMARY:<p>Body on kaikille sopiva jumppatunti. Helpon ja tehokkaan alkul
@@ -112,7 +112,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865070@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261223T151000Z
 DTEND:20261223T161000Z
 SUMMARY:BODYBALANCE™  in English
@@ -133,7 +133,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865070@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261223T151000Z
 DTEND:20261223T161000Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
@@ -172,7 +172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865105@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261223T161500Z
 DTEND:20261223T171500Z
 SUMMARY:Zumba™ in English
@@ -193,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865105@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261223T161500Z
 DTEND:20261223T171500Z
 SUMMARY:Zumba® on helppo\, hauska ja tehokas kuntotanssimuoto\, jossa sek
@@ -232,7 +232,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:884084@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261226T100000Z
 DTEND:20261226T110000Z
 SUMMARY:Pilates
@@ -253,7 +253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:884084@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261226T100000Z
 DTEND:20261226T110000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -296,7 +296,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:884085@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261226T110500Z
 DTEND:20261226T120500Z
 SUMMARY:TUNTIMUUTOS: Bodyjam
@@ -317,7 +317,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:884085@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261226T110500Z
 DTEND:20261226T120500Z
 SUMMARY:BODYJAM™ on koreografinen tanssitunti\, jolla tehdään eri tans
@@ -356,7 +356,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865625@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261227T080000Z
 DTEND:20261227T090000Z
 SUMMARY:BODYPUMP™
@@ -377,7 +377,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865625@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261227T080000Z
 DTEND:20261227T090000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -416,7 +416,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865693@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261227T152000Z
 DTEND:20261227T162000Z
 SUMMARY:BODYCOMBAT™
@@ -437,7 +437,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865693@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261227T152000Z
 DTEND:20261227T162000Z
 SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\, 
@@ -477,7 +477,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865727@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261227T163500Z
 DTEND:20261227T175000Z
 SUMMARY:Flow Yoga 75
@@ -498,7 +498,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865727@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261227T163500Z
 DTEND:20261227T175000Z
 SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
@@ -545,7 +545,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864458@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261228T141500Z
 DTEND:20261228T151500Z
 SUMMARY:Easy Training
@@ -566,7 +566,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864458@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261228T141500Z
 DTEND:20261228T151500Z
 SUMMARY:<p>Easy Training on kaikille sopiva perusjumppatunti\, jolla noste
@@ -605,7 +605,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864540@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261228T152000Z
 DTEND:20261228T162000Z
 SUMMARY:Gentle Hatha Yoga in English
@@ -626,7 +626,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864540@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261228T152000Z
 DTEND:20261228T162000Z
 SUMMARY:<p>Hathajooga on joogan klassisin ja länsimaissa tunnetuin muoto.
@@ -671,7 +671,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864622@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261228T163000Z
 DTEND:20261228T171500Z
 SUMMARY:LES MILLS DANCE™
@@ -692,7 +692,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864622@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261228T163000Z
 DTEND:20261228T171500Z
 SUMMARY:LES MILLS DANCE™ on 45 minuutin intensiivinen tanssitreeni\, jok
@@ -731,7 +731,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864752@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261228T172000Z
 DTEND:20261228T175000Z
 SUMMARY:Core Training 30
@@ -752,7 +752,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864752@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261228T172000Z
 DTEND:20261228T175000Z
 SUMMARY:<p>Kaikki liikunta edellyttää hyvää keskivartalon voimaa. 30-m
@@ -787,7 +787,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864786@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261228T175500Z
 DTEND:20261228T184000Z
 SUMMARY:Mobility 45
@@ -808,7 +808,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864786@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261228T175500Z
 DTEND:20261228T184000Z
 SUMMARY:<p>Mobility -kehonhuoltotunti auttaa sinua palautumaan rasituksest
@@ -847,7 +847,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864891@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261229T151500Z
 DTEND:20261229T160000Z
 SUMMARY:Kettlebell 45 in English
@@ -868,7 +868,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864891@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261229T151500Z
 DTEND:20261229T160000Z
 SUMMARY:<p>Kettlebell -kahvakuulatunti on toiminnallisen harjoittelun teho
@@ -883,7 +883,7 @@ SUMMARY:<p>Kettlebell -kahvakuulatunti on toiminnallisen harjoittelun teho
 LOCATION:UniSport Kumpula
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/3/-/-/-/-/~date=2026-12-29\nInstructor: Giulia Saponaro\nFree spots w
- hen last checked: 18 / 25\nBooking opens 6 days before. Cancel at least 2
+ hen last checked: 17 / 25\nBooking opens 6 days before. Cancel at least 2
   h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
   not run or endorsed by UniSport. Data may be stale\; always verify on Un
  iSport before relying on it.
@@ -905,7 +905,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864961@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261229T172000Z
 DTEND:20261229T182000Z
 SUMMARY:BODYPUMP™  in English
@@ -926,7 +926,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864961@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261229T172000Z
 DTEND:20261229T182000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -942,7 +942,7 @@ SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
 LOCATION:UniSport Kumpula
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/3/-/-/-/-/~date=2026-12-29\nInstructor: Mirjam Rabi\nFree spots when 
- last checked: 31 / 43\nBooking opens 6 days before. Cancel at least 2 h b
+ last checked: 32 / 43\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -965,7 +965,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865036@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261230T100000Z
 DTEND:20261230T104500Z
 SUMMARY:Body 45
@@ -986,7 +986,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865036@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261230T100000Z
 DTEND:20261230T104500Z
 SUMMARY:<p>Body on kaikille sopiva jumppatunti. Helpon ja tehokkaan alkul
@@ -1023,7 +1023,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865071@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261230T151000Z
 DTEND:20261230T161000Z
 SUMMARY:BODYBALANCE™  in English
@@ -1044,7 +1044,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865071@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261230T151000Z
 DTEND:20261230T161000Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
@@ -1060,7 +1060,7 @@ SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
 LOCATION:UniSport Kumpula
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/3/-/-/-/-/~date=2026-12-30\nInstructor: Meeri Piispa\nFree spots when
-  last checked: 42 / 43\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 40 / 43\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -1083,7 +1083,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865106@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261230T161500Z
 DTEND:20261230T171500Z
 SUMMARY:Zumba™ in English
@@ -1104,7 +1104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865106@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261230T161500Z
 DTEND:20261230T171500Z
 SUMMARY:Zumba® on helppo\, hauska ja tehokas kuntotanssimuoto\, jossa sek
@@ -1120,7 +1120,7 @@ SUMMARY:Zumba® on helppo\, hauska ja tehokas kuntotanssimuoto\, jossa sek
 LOCATION:UniSport Kumpula
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/3/-/-/-/-/~date=2026-12-30\nInstructor: Kari Short\nFree spots when l
- ast checked: 25 / 40\nBooking opens 6 days before. Cancel at least 2 h be
+ ast checked: 23 / 40\nBooking opens 6 days before. Cancel at least 2 h be
  fore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not 
  run or endorsed by UniSport. Data may be stale\; always verify on UniSpor
  t before relying on it.
@@ -1143,7 +1143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:884155@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261231T100000Z
 DTEND:20261231T110000Z
 SUMMARY:Zumba™
@@ -1164,7 +1164,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:884155@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261231T100000Z
 DTEND:20261231T110000Z
 SUMMARY:Zumba® on helppo\, hauska ja tehokas kuntotanssimuoto\, jossa sek
@@ -1180,7 +1180,7 @@ SUMMARY:Zumba® on helppo\, hauska ja tehokas kuntotanssimuoto\, jossa sek
 LOCATION:UniSport Kumpula
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/3/-/-/-/-/~date=2026-12-31\nInstructor: Katriina Haikala\nFree spots 
- when last checked: 37 / 40\nBooking opens 6 days before. Cancel at least 
+ when last checked: 35 / 40\nBooking opens 6 days before. Cancel at least 
  2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
  — not run or endorsed by UniSport. Data may be stale\; always verify on
   UniSport before relying on it.
@@ -1203,7 +1203,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865524@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270102T084500Z
 DTEND:20270102T093000Z
 SUMMARY:Kettlebell 45
@@ -1224,7 +1224,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865524@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270102T084500Z
 DTEND:20270102T093000Z
 SUMMARY:<p>Kettlebell\, eli kahvakuulatunti on toiminnallisen harjoittelun
@@ -1239,7 +1239,7 @@ SUMMARY:<p>Kettlebell\, eli kahvakuulatunti on toiminnallisen harjoittelun
 LOCATION:UniSport Kumpula
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/3/-/-/-/-/~date=2027-01-02\nInstructor: Jaakko Kuusisto\nFree spots w
- hen last checked: 23 / 25\nBooking opens 6 days before. Cancel at least 2
+ hen last checked: 21 / 25\nBooking opens 6 days before. Cancel at least 2
   h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
   not run or endorsed by UniSport. Data may be stale\; always verify on Un
  iSport before relying on it.
@@ -1261,7 +1261,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865558@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270102T100000Z
 DTEND:20270102T110000Z
 SUMMARY:Pilates på svenska
@@ -1282,7 +1282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865558@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270102T100000Z
 DTEND:20270102T110000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -1321,7 +1321,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865592@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270102T110500Z
 DTEND:20270102T120500Z
 SUMMARY:Dance Mix
@@ -1342,7 +1342,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865592@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270102T110500Z
 DTEND:20270102T120500Z
 SUMMARY:Dance Mix-tunnilla saat parhaat palat eri tansseista! Tunnilla voi
@@ -1381,7 +1381,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865626@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270103T080000Z
 DTEND:20270103T090000Z
 SUMMARY:BODYPUMP™
@@ -1402,7 +1402,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865626@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270103T080000Z
 DTEND:20270103T090000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -1441,7 +1441,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865660@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270103T141000Z
 DTEND:20270103T151000Z
 SUMMARY:Pilates
@@ -1462,7 +1462,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865660@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270103T141000Z
 DTEND:20270103T151000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -1480,7 +1480,7 @@ SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
 LOCATION:UniSport Kumpula
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/3/-/-/-/-/~date=2027-01-03\nInstructor: Kirsi Ketola\nFree spots when
-  last checked: 44 / 44\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 43 / 44\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -1505,7 +1505,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865694@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270103T152000Z
 DTEND:20270103T162000Z
 SUMMARY:BODYCOMBAT™
@@ -1526,7 +1526,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865694@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270103T152000Z
 DTEND:20270103T162000Z
 SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\, 
@@ -1542,7 +1542,7 @@ SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\,
 LOCATION:UniSport Kumpula
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/3/-/-/-/-/~date=2027-01-03\nInstructor: Zuzu Elyousfi\nFree spots whe
- n last checked: 40 / 40\nBooking opens 6 days before. Cancel at least 2 h
+ n last checked: 39 / 40\nBooking opens 6 days before. Cancel at least 2 h
   before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — n
  ot run or endorsed by UniSport. Data may be stale\; always verify on UniS
  port before relying on it.
@@ -1566,7 +1566,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865728@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270103T163500Z
 DTEND:20270103T175000Z
 SUMMARY:Flow Yoga 75
@@ -1587,7 +1587,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865728@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270103T163500Z
 DTEND:20270103T175000Z
 SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
@@ -1607,7 +1607,7 @@ SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
 LOCATION:UniSport Kumpula
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/3/-/-/-/-/~date=2027-01-03\nInstructor: Outi Pikkuoksa\nFree spots wh
- en last checked: 44 / 44\nBooking opens 6 days before. Cancel at least 2 
+ en last checked: 43 / 44\nBooking opens 6 days before. Cancel at least 2 
  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
  not run or endorsed by UniSport. Data may be stale\; always verify on Uni
  Sport before relying on it.
@@ -1634,7 +1634,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864459@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T141500Z
 DTEND:20270104T151500Z
 SUMMARY:Easy Training
@@ -1655,7 +1655,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864459@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T141500Z
 DTEND:20270104T151500Z
 SUMMARY:<p>Easy Training on kaikille sopiva perusjumppatunti\, jolla noste
@@ -1694,7 +1694,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864541@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T152000Z
 DTEND:20270104T162000Z
 SUMMARY:Gentle Hatha Yoga in English
@@ -1715,7 +1715,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864541@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T152000Z
 DTEND:20270104T162000Z
 SUMMARY:<p>Hathajooga on joogan klassisin ja länsimaissa tunnetuin muoto.
@@ -1760,7 +1760,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864623@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T163000Z
 DTEND:20270104T171500Z
 SUMMARY:LES MILLS DANCE™
@@ -1781,7 +1781,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864623@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T163000Z
 DTEND:20270104T171500Z
 SUMMARY:LES MILLS DANCE™ on 45 minuutin intensiivinen tanssitreeni\, jok
@@ -1820,7 +1820,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864753@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T172000Z
 DTEND:20270104T175000Z
 SUMMARY:Core Training 30
@@ -1841,7 +1841,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864753@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T172000Z
 DTEND:20270104T175000Z
 SUMMARY:<p>Kaikki liikunta edellyttää hyvää keskivartalon voimaa. 30-m
@@ -1876,7 +1876,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864787@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T175500Z
 DTEND:20270104T184000Z
 SUMMARY:Mobility 45
@@ -1897,7 +1897,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864787@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T175500Z
 DTEND:20270104T184000Z
 SUMMARY:<p>Mobility -kehonhuoltotunti auttaa sinua palautumaan rasituksest
@@ -1936,7 +1936,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864822@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T060000Z
 DTEND:20270105T070000Z
 SUMMARY:Pilates
@@ -1957,7 +1957,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864822@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T060000Z
 DTEND:20270105T070000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -2000,7 +2000,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864892@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T151500Z
 DTEND:20270105T160000Z
 SUMMARY:Kettlebell 45 in English
@@ -2021,7 +2021,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864892@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T151500Z
 DTEND:20270105T160000Z
 SUMMARY:<p>Kettlebell -kahvakuulatunti on toiminnallisen harjoittelun teho
@@ -2058,7 +2058,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864927@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T161000Z
 DTEND:20270105T171000Z
 SUMMARY:Interval Body in English
@@ -2079,7 +2079,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864927@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T161000Z
 DTEND:20270105T171000Z
 SUMMARY:<p>Interval Body-tunnilla sykkeen nostaminen ja lihaskunto-osuudet
@@ -2116,7 +2116,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864962@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T172000Z
 DTEND:20270105T182000Z
 SUMMARY:BODYPUMP™  in English
@@ -2137,7 +2137,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864962@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T172000Z
 DTEND:20270105T182000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -2176,7 +2176,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887207@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270106T100000Z
 DTEND:20270106T104500Z
 SUMMARY:Body 45
@@ -2197,7 +2197,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887207@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270106T100000Z
 DTEND:20270106T104500Z
 SUMMARY:<p>Body on kaikille sopiva jumppatunti. Helpon ja tehokkaan alkul
@@ -2234,7 +2234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887209@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270106T172500Z
 DTEND:20270106T181000Z
 SUMMARY:Pilates 45
@@ -2255,7 +2255,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887209@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270106T172500Z
 DTEND:20270106T181000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -2298,7 +2298,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865180@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270107T124500Z
 DTEND:20270107T133000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -2337,7 +2337,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865215@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270107T142500Z
 DTEND:20270107T151000Z
 SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\, 
@@ -2377,7 +2377,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865285@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270107T151500Z
 DTEND:20270107T161500Z
 SUMMARY:Astanga on fyysisesti haastava ja dynaaminen joogamuoto. Tunnilla 
@@ -2420,7 +2420,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865250@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270107T162000Z
 DTEND:20270107T172000Z
 SUMMARY:<p>Interval Step-tunnilla kohotetaan sykettä askeltaen step-lauda
@@ -2457,7 +2457,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865320@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270107T172500Z
 DTEND:20270107T182500Z
 SUMMARY:Zumba® on helppo\, hauska ja tehokas kuntotanssimuoto\, jossa sek
@@ -2496,7 +2496,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865370@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270108T080000Z
 DTEND:20270108T090000Z
 SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
@@ -2543,7 +2543,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865413@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270108T133000Z
 DTEND:20270108T144500Z
 SUMMARY:Yin Yoga + Relax on syvärentouttava tunti\, joka yhdistää pitk
@@ -2588,7 +2588,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865448@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270108T145500Z
 DTEND:20270108T154000Z
 SUMMARY:LES MILLS DANCE™ on 45 minuutin intensiivinen tanssitreeni\, jok
@@ -2627,7 +2627,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865490@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270108T155000Z
 DTEND:20270108T165000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -2666,7 +2666,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865525@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270109T084500Z
 DTEND:20270109T093000Z
 SUMMARY:<p>Kettlebell\, eli kahvakuulatunti on toiminnallisen harjoittelun
@@ -2703,7 +2703,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865559@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270109T100000Z
 DTEND:20270109T110000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -2742,7 +2742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865593@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270109T110500Z
 DTEND:20270109T120500Z
 SUMMARY:Dance Mix-tunnilla saat parhaat palat eri tansseista! Tunnilla voi
@@ -2781,7 +2781,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865627@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270110T080000Z
 DTEND:20270110T090000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -2820,7 +2820,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865661@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270110T141000Z
 DTEND:20270110T151000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -2863,7 +2863,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865695@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270110T152000Z
 DTEND:20270110T162000Z
 SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\, 
@@ -2903,7 +2903,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:865729@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270110T163500Z
 DTEND:20270110T175000Z
 SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
@@ -2950,7 +2950,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864460@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270111T141500Z
 DTEND:20270111T151500Z
 SUMMARY:<p>Easy Training on kaikille sopiva perusjumppatunti\, jolla noste
@@ -2989,7 +2989,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864542@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270111T152000Z
 DTEND:20270111T162000Z
 SUMMARY:<p>Hathajooga on joogan klassisin ja länsimaissa tunnetuin muoto.
@@ -3034,7 +3034,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864624@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270111T163000Z
 DTEND:20270111T171500Z
 SUMMARY:LES MILLS DANCE™ on 45 minuutin intensiivinen tanssitreeni\, jok
@@ -3073,7 +3073,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864754@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270111T172000Z
 DTEND:20270111T175000Z
 SUMMARY:<p>Kaikki liikunta edellyttää hyvää keskivartalon voimaa. 30-m
@@ -3108,7 +3108,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864788@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270111T175500Z
 DTEND:20270111T184000Z
 SUMMARY:<p>Mobility -kehonhuoltotunti auttaa sinua palautumaan rasituksest
@@ -3142,6 +3142,162 @@ DESCRIPTION:<p>Mobility -kehonhuoltotunti auttaa sinua palautumaan rasituk
  ssasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamat
  tomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivoin
  timaksun. Tunnille ei voi saapua myöhässä. </b></p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:864823@unisport-calendar
+DTSTAMP:20261228T222420Z
+DTSTART:20270112T060000Z
+DTEND:20270112T070000Z
+SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
+ stamalla. Pääset kehittämään ryhtiä ja kehonhallintaa\, vahvistut j
+ a lisäät kehotietoisuutta. Pilatestunnilla työskennellään keskittyne
+ esti ja hyödynnetään pilatesharjoittelulle ominaista hengitystä. Pila
+ tesharjoitukset tehdään käyttäen kehonpainoa ja välineitä. </p>\n\n
+ <p><b>Huomioithan\, että varattu ryhmäliikuntatunti tulee perua viimeis
+ tään 2 h ennen tunnin alkua\, mikäli et pääse paikalle. Saapuessasi 
+ leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomist
+ a ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaks
+ un. Tunnille ei voi saapua myöhässä. </b></p>\n\n<p>Katso kampuksilla 
+ toteutettavien tuntien kulkuohjeet <a href="https://www.unisport.fi/fi/mu
+ ut-sijainnit">Muut sijainnit</a> -sivulta.</p>
+LOCATION:UniSport Kumpula
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/3/3/-/-/-/-/~date=2027-01-12\nInstructor: Iina Ahola\nFree spots when l
+ ast checked: 44 / 44\nBooking opens 6 days before. Cancel at least 2 h be
+ fore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not 
+ run or endorsed by UniSport. Data may be stale\; always verify on UniSpor
+ t before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/
+ ~date=2027-01-12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia v
+ ahvistamalla. Pääset kehittämään ryhtiä ja kehonhallintaa\, vahvist
+ ut ja lisäät kehotietoisuutta. Pilatestunnilla työskennellään keskit
+ tyneesti ja hyödynnetään pilatesharjoittelulle ominaista hengitystä. 
+ Pilatesharjoitukset tehdään käyttäen kehonpainoa ja välineitä. </p>
+ \n\n<p><b>Huomioithan\, että varattu ryhmäliikuntatunti tulee perua vii
+ meistään 2 h ennen tunnin alkua\, mikäli et pääse paikalle. Saapuess
+ asi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamatto
+ mista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointi
+ maksun. Tunnille ei voi saapua myöhässä. </b></p>\n\n<p>Katso kampuksi
+ lla toteutettavien tuntien kulkuohjeet <a href="https://www.unisport.fi/f
+ i/muut-sijainnit">Muut sijainnit</a> -sivulta.</p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:864893@unisport-calendar
+DTSTAMP:20261228T222420Z
+DTSTART:20270112T151500Z
+DTEND:20270112T160000Z
+SUMMARY:<p>Kettlebell -kahvakuulatunti on toiminnallisen harjoittelun teho
+ paketti\, joka haastaa kehosi monipuolisesti. Tunnilla opit kahvakuulalii
+ kkeiden tekniikat ammattitaitoisen ohjaajan opastuksella. Kahvakuulavalik
+ oimastamme voit valita itsellesi aina sopivimman kokoisen kuulan.</p>\n\n
+ <p><b>Huomioithan\, että varattu ryhmäliikuntatunti tulee perua viimeis
+ tään 2 h ennen tunnin alkua\, mikäli et pääse paikalle. Saapuessasi 
+ leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomist
+ a ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaks
+ un. Tunnille ei voi saapua myöhässä. </b></p>
+LOCATION:UniSport Kumpula
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/3/3/-/-/-/-/~date=2027-01-12\nInstructor: Giulia Saponaro\nFree spots w
+ hen last checked: 25 / 25\nBooking opens 6 days before. Cancel at least 2
+  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
+  not run or endorsed by UniSport. Data may be stale\; always verify on Un
+ iSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/
+ ~date=2027-01-12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:<p>Kettlebell -kahvakuulatunti on toiminnallisen harjoittelun 
+ tehopaketti\, joka haastaa kehosi monipuolisesti. Tunnilla opit kahvakuul
+ aliikkeiden tekniikat ammattitaitoisen ohjaajan opastuksella. Kahvakuulav
+ alikoimastamme voit valita itsellesi aina sopivimman kokoisen kuulan.</p>
+ \n\n<p><b>Huomioithan\, että varattu ryhmäliikuntatunti tulee perua vii
+ meistään 2 h ennen tunnin alkua\, mikäli et pääse paikalle. Saapuess
+ asi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamatto
+ mista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointi
+ maksun. Tunnille ei voi saapua myöhässä. </b></p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:864928@unisport-calendar
+DTSTAMP:20261228T222420Z
+DTSTART:20270112T161000Z
+DTEND:20270112T171000Z
+SUMMARY:<p>Interval Body-tunnilla sykkeen nostaminen ja lihaskunto-osuudet
+  vuorottelevat mukaansatempaavan musiikin tahtiin ohjaajan kannustaessa. 
+ Tunnilla ei tehdä askelsarjoja\, joten voit keskittyä tehokkaaseen tree
+ niin! Monipuolisissa lihaskunto-osuuksissa voidaan käyttää välineitä
+ .</p>\n\n<p><b>Huomioithan\, että varattu ryhmäliikuntatunti tulee peru
+ a viimeistään 2 h ennen tunnin alkua\, mikäli et pääse paikalle. Saa
+ puessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruutta
+ mattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktiv
+ ointimaksun. Tunnille ei voi saapua myöhässä. </b></p>
+LOCATION:UniSport Kumpula
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/3/3/-/-/-/-/~date=2027-01-12\nInstructor: Giulia Saponaro\nFree spots w
+ hen last checked: 40 / 40\nBooking opens 6 days before. Cancel at least 2
+  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
+  not run or endorsed by UniSport. Data may be stale\; always verify on Un
+ iSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/
+ ~date=2027-01-12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:<p>Interval Body-tunnilla sykkeen nostaminen ja lihaskunto-osu
+ udet vuorottelevat mukaansatempaavan musiikin tahtiin ohjaajan kannustaes
+ sa. Tunnilla ei tehdä askelsarjoja\, joten voit keskittyä tehokkaaseen 
+ treeniin! Monipuolisissa lihaskunto-osuuksissa voidaan käyttää väline
+ itä.</p>\n\n<p><b>Huomioithan\, että varattu ryhmäliikuntatunti tulee 
+ perua viimeistään 2 h ennen tunnin alkua\, mikäli et pääse paikalle.
+  Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peru
+ uttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleena
+ ktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:864963@unisport-calendar
+DTSTAMP:20261228T222420Z
+DTSTART:20270112T172000Z
+DTEND:20270112T182000Z
+SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
+ äpi tankoja ja levypainoja käyttäen. Tunti kehittää lihaskestävyytt
+ äsi\, sillä tunnilla tehdään samalle lihasryhmälle monta toistoa. Le
+ s Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYPUMP™-tunnilla ai
+ na kolmen kuukauden välein.\n</p>\n\n<p><b>Huomioithan\, että varattu r
+ yhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua\, mik
+ äli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen 
+ kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista p
+ erimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhäs
+ sä. </b></p>
+LOCATION:UniSport Kumpula
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/3/3/-/-/-/-/~date=2027-01-12\nInstructor: Reka Malinen\nFree spots when
+  last checked: 43 / 43\nBooking opens 6 days before. Cancel at least 2 h 
+ before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
+ t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
+ ort before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/
+ ~date=2027-01-12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko krop
+ pa läpi tankoja ja levypainoja käyttäen. Tunti kehittää lihaskestäv
+ yyttäsi\, sillä tunnilla tehdään samalle lihasryhmälle monta toistoa
+ . Les Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYPUMP™-tunnill
+ a aina kolmen kuukauden välein.\n</p>\n\n<p><b>Huomioithan\, että varat
+ tu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua\,
+  mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitt
+ een kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksis
+ ta perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myö
+ hässä. </b></p>
 TRIGGER:-PT60M
 END:VALARM
 END:VEVENT

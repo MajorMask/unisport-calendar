@@ -11,50 +11,8 @@ X-WR-TIMEZONE:Europe/Helsinki
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
-UID:863539@unisport-calendar
-DTSTAMP:20261228T112234Z
-DTSTART:20261221T150000Z
-DTEND:20261221T154500Z
-SUMMARY:Power Circuit
-LOCATION:UniSport Meilahti
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/4/-/-/-/-/~date=2026-12-21\nInstructor: Janne Taivainen\nFree spots w
- hen last checked: 7 / 16\nBooking opens 6 days before. Cancel at least 2 
- h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
- not run or endorsed by UniSport. Data may be stale\; always verify on Uni
- Sport before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/
- ~date=2026-12-21
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Power Circuit
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:863505@unisport-calendar
-DTSTAMP:20261228T112234Z
-DTSTART:20261221T163500Z
-DTEND:20261221T173500Z
-SUMMARY:Pilates
-LOCATION:UniSport Meilahti
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/4/-/-/-/-/~date=2026-12-21\nInstructor: Kirsi Ketola\nFree spots when
-  last checked: 27 / 30\nBooking opens 6 days before. Cancel at least 2 h 
- before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
- t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
- ort before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/
- ~date=2026-12-21
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Pilates
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:863574@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261222T160000Z
 DTEND:20261222T164500Z
 SUMMARY:Kettlebell 45
@@ -75,7 +33,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863644@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261222T170500Z
 DTEND:20261222T180500Z
 SUMMARY:XMAS PARTY! Power Circuit Beginners
@@ -96,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863679@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261223T142500Z
 DTEND:20261223T151000Z
 SUMMARY:Pilates 45
@@ -117,7 +75,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863679@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261223T142500Z
 DTEND:20261223T151000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -160,7 +118,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:884077@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261226T092500Z
 DTEND:20261226T104000Z
 SUMMARY:Flow Yoga 75 in English
@@ -181,7 +139,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:884077@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261226T092500Z
 DTEND:20261226T104000Z
 SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
@@ -228,7 +186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864154@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261227T100000Z
 DTEND:20261227T104500Z
 SUMMARY:Power Circuit
@@ -249,7 +207,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864154@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261227T100000Z
 DTEND:20261227T104500Z
 SUMMARY:Power Circuit on kuntosalilla tehtävä kiertoharjoittelutreeni\, 
@@ -292,7 +250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863540@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261228T150000Z
 DTEND:20261228T154500Z
 SUMMARY:Power Circuit
@@ -313,7 +271,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863540@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261228T150000Z
 DTEND:20261228T154500Z
 SUMMARY:Power Circuit on kuntosalilla tehtävä kiertoharjoittelutreeni\, 
@@ -356,7 +314,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863506@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261228T163500Z
 DTEND:20261228T173500Z
 SUMMARY:Pilates
@@ -377,7 +335,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863506@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261228T163500Z
 DTEND:20261228T173500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -420,7 +378,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863575@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261229T160000Z
 DTEND:20261229T164500Z
 SUMMARY:Kettlebell 45
@@ -441,7 +399,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863575@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261229T160000Z
 DTEND:20261229T164500Z
 SUMMARY:<p>Kettlebell\, eli kahvakuulatunti on toiminnallisen harjoittelun
@@ -478,7 +436,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863645@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261229T170500Z
 DTEND:20261229T180500Z
 SUMMARY:Power Circuit Beginners
@@ -499,7 +457,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863645@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261229T170500Z
 DTEND:20261229T180500Z
 SUMMARY:Power Circuit on kuntosalilla tehtävä kiertoharjoittelutreeni\, 
@@ -542,7 +500,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863715@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261230T152000Z
 DTEND:20261230T162000Z
 SUMMARY:Body
@@ -563,7 +521,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863715@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261230T152000Z
 DTEND:20261230T162000Z
 SUMMARY:<p>Body on kaikille sopiva jumppatunti. Helpon ja tehokkaan alkul
@@ -600,7 +558,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887320@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261231T110000Z
 DTEND:20261231T120000Z
 SUMMARY:BODYPUMP™
@@ -621,7 +579,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887320@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20261231T110000Z
 DTEND:20261231T120000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -637,7 +595,7 @@ SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
 LOCATION:UniSport Meilahti
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/4/-/-/-/-/~date=2026-12-31\nInstructor: Eija Karonen\nFree spots when
-  last checked: 20 / 23\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 19 / 23\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -660,7 +618,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864083@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270102T081500Z
 DTEND:20270102T091500Z
 SUMMARY:BODYPUMP™  in English
@@ -681,7 +639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864083@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270102T081500Z
 DTEND:20270102T091500Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -720,7 +678,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864117@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270102T092500Z
 DTEND:20270102T104000Z
 SUMMARY:Flow Yoga 75 in English
@@ -741,7 +699,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864117@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270102T092500Z
 DTEND:20270102T104000Z
 SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
@@ -788,7 +746,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864157@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270103T100000Z
 DTEND:20270103T104500Z
 SUMMARY:Power Circuit
@@ -809,7 +767,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864157@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270103T100000Z
 DTEND:20270103T104500Z
 SUMMARY:Power Circuit on kuntosalilla tehtävä kiertoharjoittelutreeni\, 
@@ -827,10 +785,10 @@ SUMMARY:Power Circuit on kuntosalilla tehtävä kiertoharjoittelutreeni\,
 LOCATION:UniSport Meilahti
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/4/-/-/-/-/~date=2027-01-03\nInstructor: Panu Erästö\, Jassi Koskimi
- es\nFree spots when last checked: 11 / 16\nBooking opens 6 days before. C
- ancel at least 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-m
- ade calendar — not run or endorsed by UniSport. Data may be stale\; alw
- ays verify on UniSport before relying on it.
+ es\nFree spots when last checked: 0 / 16\nBooking opens 6 days before. Ca
+ ncel at least 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-ma
+ de calendar — not run or endorsed by UniSport. Data may be stale\; alwa
+ ys verify on UniSport before relying on it.
 URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/
  ~date=2027-01-03
 BEGIN:VALARM
@@ -852,7 +810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864233@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270103T163000Z
 DTEND:20270103T173000Z
 SUMMARY:Pilates
@@ -873,7 +831,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864233@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270103T163000Z
 DTEND:20270103T173000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -916,7 +874,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863541@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T150000Z
 DTEND:20270104T154500Z
 SUMMARY:Power Circuit
@@ -937,7 +895,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863541@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T150000Z
 DTEND:20270104T154500Z
 SUMMARY:Power Circuit on kuntosalilla tehtävä kiertoharjoittelutreeni\, 
@@ -980,7 +938,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863473@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T151500Z
 DTEND:20270104T161500Z
 SUMMARY:BODYPUMP™
@@ -1001,7 +959,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863473@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T151500Z
 DTEND:20270104T161500Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -1040,7 +998,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863507@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T163500Z
 DTEND:20270104T173500Z
 SUMMARY:Pilates
@@ -1061,7 +1019,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863507@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270104T163500Z
 DTEND:20270104T173500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -1104,7 +1062,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:892125@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T145000Z
 DTEND:20270105T155000Z
 SUMMARY:Dance Choreo Commercial
@@ -1125,7 +1083,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:892125@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T145000Z
 DTEND:20270105T155000Z
 SUMMARY:<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunni
@@ -1162,7 +1120,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863576@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T160000Z
 DTEND:20270105T164500Z
 SUMMARY:Kettlebell 45
@@ -1183,7 +1141,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863576@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T160000Z
 DTEND:20270105T164500Z
 SUMMARY:<p>Kettlebell\, eli kahvakuulatunti on toiminnallisen harjoittelun
@@ -1220,7 +1178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863611@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T170000Z
 DTEND:20270105T180000Z
 SUMMARY:BODYPUMP™ på svenska
@@ -1241,7 +1199,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863611@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T170000Z
 DTEND:20270105T180000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -1280,7 +1238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863646@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T170500Z
 DTEND:20270105T180500Z
 SUMMARY:Power Circuit Beginners
@@ -1301,7 +1259,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863646@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270105T170500Z
 DTEND:20270105T180500Z
 SUMMARY:Power Circuit on kuntosalilla tehtävä kiertoharjoittelutreeni\, 
@@ -1344,7 +1302,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887210@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270106T152000Z
 DTEND:20270106T162000Z
 SUMMARY:Body
@@ -1365,7 +1323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887210@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270106T152000Z
 DTEND:20270106T162000Z
 SUMMARY:<p>Body on kaikille sopiva jumppatunti. Helpon ja tehokkaan alkul
@@ -1402,7 +1360,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863786@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270107T144500Z
 DTEND:20270107T154500Z
 SUMMARY:<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunni
@@ -1439,7 +1397,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863821@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270107T155500Z
 DTEND:20270107T165500Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -1478,7 +1436,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863856@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270107T170500Z
 DTEND:20270107T180500Z
 SUMMARY:<p>Hathajooga on joogan klassisin ja länsimaissa tunnetuin muoto.
@@ -1527,7 +1485,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:882501@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270108T053000Z
 DTEND:20270108T061500Z
 SUMMARY:<p>Kettlebell\, eli kahvakuulatunti on toiminnallisen harjoittelun
@@ -1564,7 +1522,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864008@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270108T125500Z
 DTEND:20270108T135500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -1607,7 +1565,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863932@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270108T151500Z
 DTEND:20270108T161500Z
 SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\, 
@@ -1647,7 +1605,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864084@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270109T081500Z
 DTEND:20270109T091500Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -1686,7 +1644,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864118@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270109T092500Z
 DTEND:20270109T104000Z
 SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
@@ -1733,7 +1691,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864159@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270110T100000Z
 DTEND:20270110T104500Z
 SUMMARY:Power Circuit on kuntosalilla tehtävä kiertoharjoittelutreeni\, 
@@ -1776,7 +1734,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:864234@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270110T163000Z
 DTEND:20270110T173000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -1819,7 +1777,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863542@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270111T150000Z
 DTEND:20270111T154500Z
 SUMMARY:Power Circuit on kuntosalilla tehtävä kiertoharjoittelutreeni\, 
@@ -1862,7 +1820,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863474@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270111T151500Z
 DTEND:20270111T161500Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -1901,7 +1859,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:863508@unisport-calendar
-DTSTAMP:20261228T112234Z
+DTSTAMP:20261228T222420Z
 DTSTART:20270111T163500Z
 DTEND:20270111T173500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -1939,6 +1897,162 @@ DESCRIPTION:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia v
  maksun. Tunnille ei voi saapua myöhässä. </b></p>\n\n<p>Katso kampuksi
  lla toteutettavien tuntien kulkuohjeet <a href="https://www.unisport.fi/f
  i/muut-sijainnit">Muut sijainnit</a> -sivulta.</p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:892126@unisport-calendar
+DTSTAMP:20261228T222420Z
+DTSTART:20270112T145000Z
+DTEND:20270112T155000Z
+SUMMARY:<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunni
+ lla tehdään yleensä pitkähkö tanssikoreografia. Tunnin tanssilaji va
+ likoituu ohjaajan tanssitaustan mukaan. Lähde rohkeasti mukaan tanssin m
+ aailmaan ja innostu!</p>\n\n<p><b>Huomioithan\, että varattu ryhmäliiku
+ ntatunti tulee perua viimeistään 2 h ennen tunnin alkua\, mikäli et p
+ ääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusn
+ äytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 
+ euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b>
+ </p>
+LOCATION:UniSport Meilahti
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/3/4/-/-/-/-/~date=2027-01-12\nInstructor: Sara Omar\nFree spots when la
+ st checked: 40 / 40\nBooking opens 6 days before. Cancel at least 2 h bef
+ ore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not r
+ un or endorsed by UniSport. Data may be stale\; always verify on UniSport
+  before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/
+ ~date=2027-01-12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja t
+ unnilla tehdään yleensä pitkähkö tanssikoreografia. Tunnin tanssilaj
+ i valikoituu ohjaajan tanssitaustan mukaan. Lähde rohkeasti mukaan tanss
+ in maailmaan ja innostu!</p>\n\n<p><b>Huomioithan\, että varattu ryhmäl
+ iikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua\, mikäli e
+ t pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosket
+ usnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme
+  5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. <
+ /b></p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:863577@unisport-calendar
+DTSTAMP:20261228T222420Z
+DTSTART:20270112T160000Z
+DTEND:20270112T164500Z
+SUMMARY:<p>Kettlebell\, eli kahvakuulatunti on toiminnallisen harjoittelun
+  tehopaketti\, joka haastaa kehosi monipuolisesti. Tunnilla opit kahvakuu
+ laliikkeiden tekniikat ammattitaitoisen ohjaajan opastuksella. Kahvakuula
+ valikoimastamme voit valita itsellesi aina sopivimman kokoisen kuulan.</p
+ >\n\n<p><b>Huomioithan\, että varattu ryhmäliikuntatunti tulee perua vi
+ imeistään 2 h ennen tunnin alkua\, mikäli et pääse paikalle. Saapues
+ sasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamatt
+ omista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivoint
+ imaksun. Tunnille ei voi saapua myöhässä. </b></p>
+LOCATION:UniSport Meilahti
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/3/4/-/-/-/-/~date=2027-01-12\nInstructor: Jassi Koskimies\nFree spots w
+ hen last checked: 30 / 30\nBooking opens 6 days before. Cancel at least 2
+  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
+  not run or endorsed by UniSport. Data may be stale\; always verify on Un
+ iSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/
+ ~date=2027-01-12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:<p>Kettlebell\, eli kahvakuulatunti on toiminnallisen harjoitt
+ elun tehopaketti\, joka haastaa kehosi monipuolisesti. Tunnilla opit kahv
+ akuulaliikkeiden tekniikat ammattitaitoisen ohjaajan opastuksella. Kahvak
+ uulavalikoimastamme voit valita itsellesi aina sopivimman kokoisen kuulan
+ .</p>\n\n<p><b>Huomioithan\, että varattu ryhmäliikuntatunti tulee peru
+ a viimeistään 2 h ennen tunnin alkua\, mikäli et pääse paikalle. Saa
+ puessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruutta
+ mattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktiv
+ ointimaksun. Tunnille ei voi saapua myöhässä. </b></p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:863612@unisport-calendar
+DTSTAMP:20261228T222420Z
+DTSTART:20270112T170000Z
+DTEND:20270112T180000Z
+SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
+ äpi tankoja ja levypainoja käyttäen. Tunti kehittää lihaskestävyytt
+ äsi\, sillä tunnilla tehdään samalle lihasryhmälle monta toistoa. Le
+ s Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYPUMP™-tunnilla ai
+ na kolmen kuukauden välein.\n</p>\n\n<p><b>Huomioithan\, että varattu r
+ yhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua\, mik
+ äli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen 
+ kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista p
+ erimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhäs
+ sä. </b></p>
+LOCATION:UniSport Meilahti
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/3/4/-/-/-/-/~date=2027-01-12\nInstructor: Anette Bäckman\nFree spots w
+ hen last checked: 48 / 48\nBooking opens 6 days before. Cancel at least 2
+  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
+  not run or endorsed by UniSport. Data may be stale\; always verify on Un
+ iSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/
+ ~date=2027-01-12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko krop
+ pa läpi tankoja ja levypainoja käyttäen. Tunti kehittää lihaskestäv
+ yyttäsi\, sillä tunnilla tehdään samalle lihasryhmälle monta toistoa
+ . Les Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYPUMP™-tunnill
+ a aina kolmen kuukauden välein.\n</p>\n\n<p><b>Huomioithan\, että varat
+ tu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua\,
+  mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitt
+ een kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksis
+ ta perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myö
+ hässä. </b></p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:863647@unisport-calendar
+DTSTAMP:20261228T222420Z
+DTSTART:20270112T170500Z
+DTEND:20270112T180500Z
+SUMMARY:Power Circuit on kuntosalilla tehtävä kiertoharjoittelutreeni\, 
+ joka kehittää voimakestävyyttä.\n<p> </p><p>\nTunnilla tehdään liha
+ skuntoliikkeitä salin välineistöstä riippuen: esim. kahvakuulaheilaut
+ uksia\, kelkantyöntöä\, kyykkyä ja maastavetoa. Tunnilla keskitytää
+ n voimakestävyyden kehittämiseen\, mutta myös syke nousee. Kutakin lii
+ kettä tehdään 45 sekunnin ajan.\nTunti sisältää alkulämmittelyn si
+ sältäen liikkeiden opettelun sekä treeniosuuden.\n\n</p><p><b>Huomioit
+ han\, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h enn
+ en tunnin alkua\, mikäli et pääse paikalle. Saapuessasi leimaa tunti k
+ ulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamat
+ tomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille e
+ i voi saapua myöhässä. </b></p>
+LOCATION:UniSport Meilahti
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/3/4/-/-/-/-/~date=2027-01-12\nInstructor: Jassi Koskimies\nFree spots w
+ hen last checked: 16 / 16\nBooking opens 6 days before. Cancel at least 2
+  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
+  not run or endorsed by UniSport. Data may be stale\; always verify on Un
+ iSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/
+ ~date=2027-01-12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Power Circuit on kuntosalilla tehtävä kiertoharjoittelutreen
+ i\, joka kehittää voimakestävyyttä.\n<p> </p><p>\nTunnilla tehdään 
+ lihaskuntoliikkeitä salin välineistöstä riippuen: esim. kahvakuulahei
+ lautuksia\, kelkantyöntöä\, kyykkyä ja maastavetoa. Tunnilla keskityt
+ ään voimakestävyyden kehittämiseen\, mutta myös syke nousee. Kutakin
+  liikettä tehdään 45 sekunnin ajan.\nTunti sisältää alkulämmittely
+ n sisältäen liikkeiden opettelun sekä treeniosuuden.\n\n</p><p><b>Huom
+ ioithan\, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h
+  ennen tunnin alkua\, mikäli et pääse paikalle. Saapuessasi leimaa tun
+ ti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leima
+ amattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnil
+ le ei voi saapua myöhässä. </b></p>
 TRIGGER:-PT60M
 END:VALARM
 END:VEVENT

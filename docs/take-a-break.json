@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "868646",
+    "name": "Tervetuloa maksuttomaan Mind a Break! -taukoliikuntahetkeen! Pääset osallistumaan taukojumppaam Technogymin kautta. Katso  <a href=\"https://www.unisport.fi/fi/taukoliikuntapalvelut/take-break\">ohjeet taukoliikuntatuokioihin osallistumiseen täältä.</a>\n15 minuutin virkistävä taukoliikunta sopii kaikille. Voit osallistua arkivaatteissa. \n<p>\n\t\t\t\t\t\t</p><p>\nMikäli sinulla on jäsenyys, 10-kortti tai kertakäynti, voit osallistua tunnille myös Kluuvin liikuntakeskuksessa K4-salissa.\n</p>",
+    "start": "2027-01-11T10:00:00.000Z",
+    "end": "2027-01-11T10:15:00.000Z",
+    "location": "UniSport Kluuvi",
+    "instructor": "Eija Karonen",
+    "free": 0,
+    "capacity": null,
+    "source": "Take a Break",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2027-01-11"
+  }
+]

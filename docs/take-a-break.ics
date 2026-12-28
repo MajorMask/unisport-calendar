@@ -10,4 +10,38 @@ X-WR-CALDESC:Unofficial\, student-made calendar — not run or endorsed by
 X-WR-TIMEZONE:Europe/Helsinki
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
+BEGIN:VEVENT
+UID:868646@unisport-calendar
+DTSTAMP:20261228T010254Z
+DTSTART:20270111T100000Z
+DTEND:20270111T101500Z
+SUMMARY:Tervetuloa maksuttomaan Mind a Break! -taukoliikuntahetkeen! Pää
+ set osallistumaan taukojumppaam Technogymin kautta. Katso  <a href="https
+ ://www.unisport.fi/fi/taukoliikuntapalvelut/take-break">ohjeet taukoliiku
+ ntatuokioihin osallistumiseen täältä.</a>\n15 minuutin virkistävä ta
+ ukoliikunta sopii kaikille. Voit osallistua arkivaatteissa. \n<p>\n						
+ </p><p>\nMikäli sinulla on jäsenyys\, 10-kortti tai kertakäynti\, voit
+  osallistua tunnille myös Kluuvin liikuntakeskuksessa K4-salissa.\n</p>
+LOCATION:UniSport Kluuvi
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/39/-/32/-/-/-/~date=2027-01-11\nInstructor: Eija Karonen\nFree spots wh
+ en last checked: 0\nBooking opens 6 days before. Cancel at least 2 h befo
+ re to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not ru
+ n or endorsed by UniSport. Data may be stale\; always verify on UniSport 
+ before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/
+ -/~date=2027-01-11
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tervetuloa maksuttomaan Mind a Break! -taukoliikuntahetkeen! P
+ ääset osallistumaan taukojumppaam Technogymin kautta. Katso  <a href="h
+ ttps://www.unisport.fi/fi/taukoliikuntapalvelut/take-break">ohjeet taukol
+ iikuntatuokioihin osallistumiseen täältä.</a>\n15 minuutin virkistäv
+ ä taukoliikunta sopii kaikille. Voit osallistua arkivaatteissa. \n<p>\n	
+ 					</p><p>\nMikäli sinulla on jäsenyys\, 10-kortti tai kertakäynti\,
+  voit osallistua tunnille myös Kluuvin liikuntakeskuksessa K4-salissa.\n
+ </p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

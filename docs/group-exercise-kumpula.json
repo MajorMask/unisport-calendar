@@ -570,7 +570,7 @@
     "end": "2026-12-28T15:15:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Helena Pasanen",
-    "free": 40,
+    "free": 39,
     "capacity": 43,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-28"
@@ -642,7 +642,7 @@
     "end": "2026-12-29T18:20:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Mirjam Rabi",
-    "free": 36,
+    "free": 35,
     "capacity": 43,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-29"
@@ -678,7 +678,7 @@
     "end": "2026-12-30T17:15:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Kari Short",
-    "free": 26,
+    "free": 25,
     "capacity": 40,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-30"
@@ -690,7 +690,7 @@
     "end": "2026-12-31T11:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Katriina Haikala",
-    "free": 38,
+    "free": 37,
     "capacity": 40,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-31"
@@ -1102,5 +1102,65 @@
     "capacity": 44,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-10"
+  },
+  {
+    "id": "864460",
+    "name": "<p>Easy Training on kaikille sopiva perusjumppatunti, jolla nostetaan sykettä maltillisesti ja kehitetään lihaskuntoa. Tunnilla tehdään helppo ja hauska askellusosuus, joka ei sisällä hyppyjä. Lihaskunto-osuudessa harjoitetaan monipuolisesti eri lihasryhmiä käyttämällä välineitä tai oman kehon painoa. Tunti päätetään rentouttaviin venyttelyihin.</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-11T14:15:00.000Z",
+    "end": "2027-01-11T15:15:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Helena Pasanen",
+    "free": 43,
+    "capacity": 43,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-11"
+  },
+  {
+    "id": "864542",
+    "name": "<p>Hathajooga on joogan klassisin ja länsimaissa tunnetuin muoto. Se on myös monen nykyaikaisen joogalajin perusta. Lempeä hathajooga koostuu joogan perusliikkeistä eli asanoista. Tunneilla toistuvat usein samat asanat, joten liikkeet ja asennot tulevat sinulle hiljalleen tutuiksi.\n\nLempeässä hathajoogassa hengitystekniikka, kehonhallinta ja mielenrauha kehittyvät. Harjoittelun myötä opit kuuntelemaan omaa kehoasi paremmin. Tunnilla tehdään harjoitteita lempeästi omaan tahtiin. Tunnilla saatetaan tehdä hengitysharjoituksia ja se päättyy loppurentoutukseen.</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä.  </b></p>",
+    "start": "2027-01-11T15:20:00.000Z",
+    "end": "2027-01-11T16:20:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Outi Pikkuoksa",
+    "free": 44,
+    "capacity": 44,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-11"
+  },
+  {
+    "id": "864624",
+    "name": "LES MILLS DANCE™ on 45 minuutin intensiivinen tanssitreeni, joka haastaa ja saa kropan liikkeelle. Tunti sisältää kymmenen erillistä kappaletta, joista jokaiseen tehdään erillinen, helpohko koreografia. Tanssilajit vaihtuvat ja pääset treenaamaan niin uusimpien listahittien kuin vanhempien helmien tahtiin.\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä.</b></p>",
+    "start": "2027-01-11T16:30:00.000Z",
+    "end": "2027-01-11T17:15:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Milla Valjus",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-11"
+  },
+  {
+    "id": "864754",
+    "name": "<p>Kaikki liikunta edellyttää hyvää keskivartalon voimaa. 30-minuuttisella Core Training -keskivartalotreenitunnilla vahvistat monipuolisesti koko keskivartalon aluetta ammattitaitoisen ohjaajan opastuksella.</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-11T17:20:00.000Z",
+    "end": "2027-01-11T17:50:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Milla Valjus",
+    "free": 45,
+    "capacity": 45,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-11"
+  },
+  {
+    "id": "864788",
+    "name": "<p>Mobility -kehonhuoltotunti auttaa sinua palautumaan rasituksesta, lisäämään liikkuvuutta ja vetreyttä sekä parantamaan kehonhallintaa. Tunnilla tehdään mm. erilaisia liikkuvuusharjoituksia kuten dynaamisia ja staattisia venytyksiä sekä aktivoidaan kehon tukilihaksia. Tunneilla voidaan käyttää erilaisia välineitä kehonhuollon apuna.</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-11T17:55:00.000Z",
+    "end": "2027-01-11T18:40:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "Milla Valjus",
+    "free": 43,
+    "capacity": 43,
+    "source": "Group Exercise Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-11"
   }
 ]

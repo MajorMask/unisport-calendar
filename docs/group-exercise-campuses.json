@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "868332",
+    "name": "<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvistamalla. Pääset kehittämään ryhtiä ja kehonhallintaa, vahvistut ja lisäät kehotietoisuutta. Pilatestunnilla työskennellään keskittyneesti ja hyödynnetään pilatesharjoittelulle ominaista hengitystä. Pilatesharjoitukset tehdään käyttäen kehonpainoa ja välineitä. </p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>\n\n<p>Katso kampuksilla toteutettavien tuntien kulkuohjeet <a href=\"https://www.unisport.fi/fi/muut-sijainnit\">Muut sijainnit</a> -sivulta.</p>",
+    "start": "2027-01-11T15:30:00.000Z",
+    "end": "2027-01-11T16:15:00.000Z",
+    "location": "Yliopistokampukset",
+    "instructor": "Inari Nikkanen",
+    "free": 15,
+    "capacity": 15,
+    "source": "Group Exercise Campuses",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/13/-/-/-/-/~date=2027-01-11"
+  }
+]

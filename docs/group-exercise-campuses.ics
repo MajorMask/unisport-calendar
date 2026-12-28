@@ -10,4 +10,47 @@ X-WR-CALDESC:Unofficial\, student-made calendar — not run or endorsed by
 X-WR-TIMEZONE:Europe/Helsinki
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
+BEGIN:VEVENT
+UID:868332@unisport-calendar
+DTSTAMP:20261228T010253Z
+DTSTART:20270111T153000Z
+DTEND:20270111T161500Z
+SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
+ stamalla. Pääset kehittämään ryhtiä ja kehonhallintaa\, vahvistut j
+ a lisäät kehotietoisuutta. Pilatestunnilla työskennellään keskittyne
+ esti ja hyödynnetään pilatesharjoittelulle ominaista hengitystä. Pila
+ tesharjoitukset tehdään käyttäen kehonpainoa ja välineitä. </p>\n\n
+ <p><b>Huomioithan\, että varattu ryhmäliikuntatunti tulee perua viimeis
+ tään 2 h ennen tunnin alkua\, mikäli et pääse paikalle. Saapuessasi 
+ leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomist
+ a ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaks
+ un. Tunnille ei voi saapua myöhässä. </b></p>\n\n<p>Katso kampuksilla 
+ toteutettavien tuntien kulkuohjeet <a href="https://www.unisport.fi/fi/mu
+ ut-sijainnit">Muut sijainnit</a> -sivulta.</p>
+LOCATION:Yliopistokampukset
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/3/13/-/-/-/-/~date=2027-01-11\nInstructor: Inari Nikkanen\nFree spots w
+ hen last checked: 15 / 15\nBooking opens 6 days before. Cancel at least 2
+  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
+  not run or endorsed by UniSport. Data may be stale\; always verify on Un
+ iSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/13/-/-/-/-
+ /~date=2027-01-11
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia v
+ ahvistamalla. Pääset kehittämään ryhtiä ja kehonhallintaa\, vahvist
+ ut ja lisäät kehotietoisuutta. Pilatestunnilla työskennellään keskit
+ tyneesti ja hyödynnetään pilatesharjoittelulle ominaista hengitystä. 
+ Pilatesharjoitukset tehdään käyttäen kehonpainoa ja välineitä. </p>
+ \n\n<p><b>Huomioithan\, että varattu ryhmäliikuntatunti tulee perua vii
+ meistään 2 h ennen tunnin alkua\, mikäli et pääse paikalle. Saapuess
+ asi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamatto
+ mista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointi
+ maksun. Tunnille ei voi saapua myöhässä. </b></p>\n\n<p>Katso kampuksi
+ lla toteutettavien tuntien kulkuohjeet <a href="https://www.unisport.fi/f
+ i/muut-sijainnit">Muut sijainnit</a> -sivulta.</p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
 END:VCALENDAR

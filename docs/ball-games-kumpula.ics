@@ -11,28 +11,8 @@ X-WR-TIMEZONE:Europe/Helsinki
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
-UID:876258@unisport-calendar
-DTSTAMP:20261229T171351Z
-DTSTART:20261222T180000Z
-DTEND:20261222T190000Z
-SUMMARY:Futsal: rentovuoro (B-lohko)
-LOCATION:UniSport Kumpula
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/14/3/20/-/-/-/~date=2026-12-22\nFree spots when last checked: 11 / 12\n
- Booking opens 6 days before. Cancel at least 2 h before to avoid the 5 EU
- R fee.\nUnofficial\, student-made calendar — not run or endorsed by Uni
- Sport. Data may be stale\; always verify on UniSport before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/
- -/~date=2026-12-22
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Futsal: rentovuoro (B-lohko)
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:876275@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20261223T140000Z
 DTEND:20261223T160000Z
 SUMMARY:Lentopallo: pelurivuoro
@@ -52,7 +32,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876275@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20261223T140000Z
 DTEND:20261223T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -90,7 +70,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876209@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20261228T140000Z
 DTEND:20261228T160000Z
 SUMMARY:Lentopallo: pelurivuoro
@@ -110,7 +90,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876209@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20261228T140000Z
 DTEND:20261228T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -148,7 +128,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876225@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20261228T180000Z
 DTEND:20261228T190000Z
 SUMMARY:Koripallo: rentovuoro
@@ -168,7 +148,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876225@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20261228T180000Z
 DTEND:20261228T190000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -206,7 +186,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876242@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20261229T150000Z
 DTEND:20261229T160000Z
 SUMMARY:Salibandy: pelurivuoro (B-lohko)
@@ -226,7 +206,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876242@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20261229T150000Z
 DTEND:20261229T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -264,7 +244,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876259@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20261229T180000Z
 DTEND:20261229T190000Z
 SUMMARY:Futsal: rentovuoro (B-lohko)
@@ -284,7 +264,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876259@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20261229T180000Z
 DTEND:20261229T190000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti hyvässä h
@@ -322,7 +302,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876276@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20261230T140000Z
 DTEND:20261230T160000Z
 SUMMARY:Lentopallo: pelurivuoro
@@ -342,7 +322,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:876276@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20261230T140000Z
 DTEND:20261230T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -380,7 +360,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883751@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270102T080000Z
 DTEND:20270102T100000Z
 SUMMARY:Koripallo: rentovuoro
@@ -400,7 +380,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883751@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270102T080000Z
 DTEND:20270102T100000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -438,7 +418,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883790@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270102T130000Z
 DTEND:20270102T143000Z
 SUMMARY:Lentopallo: rentovuoro
@@ -458,7 +438,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883790@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270102T130000Z
 DTEND:20270102T143000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -496,7 +476,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883810@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270102T143000Z
 DTEND:20270102T160000Z
 SUMMARY:Lentopallo: pelurivuoro
@@ -516,7 +496,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883810@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270102T143000Z
 DTEND:20270102T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -554,7 +534,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883568@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270104T140000Z
 DTEND:20270104T160000Z
 SUMMARY:Lentopallo: pelurivuoro
@@ -574,7 +554,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883568@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270104T140000Z
 DTEND:20270104T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -612,7 +592,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883589@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270104T180000Z
 DTEND:20270104T190000Z
 SUMMARY:Koripallo: rentovuoro
@@ -632,7 +612,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883589@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270104T180000Z
 DTEND:20270104T190000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -670,7 +650,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883610@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270105T150000Z
 DTEND:20270105T160000Z
 SUMMARY:Salibandy: pelurivuoro (B-lohko)
@@ -690,7 +670,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883610@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270105T150000Z
 DTEND:20270105T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -728,7 +708,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883631@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270105T180000Z
 DTEND:20270105T190000Z
 SUMMARY:Futsal: rentovuoro (B-lohko)
@@ -748,7 +728,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883631@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270105T180000Z
 DTEND:20270105T190000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti hyvässä h
@@ -786,7 +766,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883672@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270107T140000Z
 DTEND:20270107T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -824,7 +804,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883692@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270107T141500Z
 DTEND:20270107T153000Z
 SUMMARY:Ohjattu vuoro on hyvä tapa aloittaa laji tai terästää tekniikk
@@ -858,7 +838,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883712@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270107T153000Z
 DTEND:20270107T170000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -896,7 +876,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883732@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270108T140000Z
 DTEND:20270108T150000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -934,7 +914,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883752@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270109T080000Z
 DTEND:20270109T100000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -972,7 +952,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883791@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270109T130000Z
 DTEND:20270109T143000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -1010,7 +990,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883811@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270109T143000Z
 DTEND:20270109T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -1048,7 +1028,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883569@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270111T140000Z
 DTEND:20270111T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -1086,7 +1066,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883590@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270111T180000Z
 DTEND:20270111T190000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -1124,7 +1104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883611@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270112T150000Z
 DTEND:20270112T160000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
@@ -1162,7 +1142,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:883632@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270112T180000Z
 DTEND:20270112T190000Z
 SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti hyvässä h
@@ -1195,6 +1175,44 @@ DESCRIPTION:Pallopeliryhmissä osallistujat toimivat itsenäisesti hyväss
  . Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäytöllä. Per
  uuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleen
  aktivointimaksun.</p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:883652@unisport-calendar
+DTSTAMP:20261229T233324Z
+DTSTART:20270113T140000Z
+DTEND:20270113T160000Z
+SUMMARY:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvässä
+  hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistävät p
+ elin\, sopivat joukkueet\, päättävät pelin ajallaan ja keräävät v
+ älineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdollista 
+ asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava ennen a
+ siakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pallopeli
+ vuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et pää
+ se paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäyt
+ öllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euro
+ n uudelleenaktivointimaksun.</p>
+LOCATION:UniSport Kumpula
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/14/3/20/-/-/-/~date=2027-01-13\nFree spots when last checked: 14 / 14\n
+ Booking opens 6 days before. Cancel at least 2 h before to avoid the 5 EU
+ R fee.\nUnofficial\, student-made calendar — not run or endorsed by Uni
+ Sport. Data may be stale\; always verify on UniSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/
+ -/~date=2027-01-13
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pallopeliryhmissä osallistujat toimivat itsenäisesti\, hyvä
+ ssä hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistäv
+ ät pelin\, sopivat joukkueet\, päättävät pelin ajallaan ja kerääv
+ ät välineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdoll
+ ista asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava en
+ nen asiakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan\, että varattu pall
+ opelivuoro tulee perua viimeistään 2 h ennen vuoron alkua\, mikäli et 
+ pääse paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketus
+ näytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5
+  euron uudelleenaktivointimaksun.</p>
 TRIGGER:-PT60M
 END:VALARM
 END:VEVENT

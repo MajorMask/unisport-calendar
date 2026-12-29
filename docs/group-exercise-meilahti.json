@@ -1,17 +1,5 @@
 [
   {
-    "id": "863644",
-    "name": "XMAS PARTY! Power Circuit Beginners",
-    "start": "2026-12-22T17:05:00.000Z",
-    "end": "2026-12-22T18:05:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Jassi Koskimies",
-    "free": 0,
-    "capacity": 16,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-22"
-  },
-  {
     "id": "863679",
     "name": "Pilates 45",
     "start": "2026-12-23T14:25:00.000Z",
@@ -366,7 +354,7 @@
     "end": "2026-12-31T12:00:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Eija Karonen",
-    "free": 16,
+    "free": 15,
     "capacity": 23,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-31"
@@ -426,7 +414,7 @@
     "end": "2027-01-04T15:45:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Panu Erästö",
-    "free": 12,
+    "free": 8,
     "capacity": 16,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-04"
@@ -718,5 +706,41 @@
     "capacity": 16,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-12"
+  },
+  {
+    "id": "863682",
+    "name": "<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvistamalla. Pääset kehittämään ryhtiä ja kehonhallintaa, vahvistut ja lisäät kehotietoisuutta. Pilatestunnilla työskennellään keskittyneesti ja hyödynnetään pilatesharjoittelulle ominaista hengitystä. Pilatesharjoitukset tehdään käyttäen kehonpainoa ja välineitä. </p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>\n\n<p>Katso kampuksilla toteutettavien tuntien kulkuohjeet <a href=\"https://www.unisport.fi/fi/muut-sijainnit\">Muut sijainnit</a> -sivulta.</p>",
+    "start": "2027-01-13T14:25:00.000Z",
+    "end": "2027-01-13T15:10:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Panu Erästö",
+    "free": 30,
+    "capacity": 30,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-13"
+  },
+  {
+    "id": "863717",
+    "name": "<p>Body on kaikille sopiva jumppatunti. Helpon ja tehokkaan alkulämmittelyn jälkeen tunnilla tehdään lihaskunto-osuus, jossa käytetään erilaisia välineitä. Tunnilla ei tehdä askelsarjoja. Tunnilla liikutaan mukaansatempaavan musiikin tahtiin.</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-13T15:20:00.000Z",
+    "end": "2027-01-13T16:20:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Helena Pasanen",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-13"
+  },
+  {
+    "id": "863752",
+    "name": "<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni, joka pohjautuu itsepuolustuslajeihin. Tunti ottaa vaikutteita mm. karatesta, nyrkkeilystä, taekwondosta sekä potkunyrkkeilystä. BODYCOMBATissa kehität koordinaatiotasi ja haastat hapenottokykysi. Les Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYCOMBAT™-tunnilla aina kolmen kuukauden välein.</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-13T16:30:00.000Z",
+    "end": "2027-01-13T17:30:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Runo Salonen",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-13"
   }
 ]

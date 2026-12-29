@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
 UID:868332@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270111T153000Z
 DTEND:20270111T161500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -55,7 +55,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870473@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270112T141500Z
 DTEND:20270112T150000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -98,7 +98,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868367@unisport-calendar
-DTSTAMP:20261229T171351Z
+DTSTAMP:20261229T233324Z
 DTSTART:20270112T151500Z
 DTEND:20270112T160000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -136,6 +136,55 @@ DESCRIPTION:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia v
  maksun. Tunnille ei voi saapua myöhässä. </b></p>\n\n<p>Katso kampuksi
  lla toteutettavien tuntien kulkuohjeet <a href="https://www.unisport.fi/f
  i/muut-sijainnit">Muut sijainnit</a> -sivulta.</p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:868402@unisport-calendar
+DTSTAMP:20261229T233324Z
+DTSTART:20270113T151500Z
+DTEND:20270113T160000Z
+SUMMARY:<p>Hathajooga on joogan klassisin ja länsimaissa tunnetuin muoto.
+  Se on myös monen nykyaikaisen joogalajin perusta. Lempeä hathajooga ko
+ ostuu joogan perusliikkeistä eli asanoista. Tunneilla toistuvat usein sa
+ mat asanat\, joten liikkeet ja asennot tulevat sinulle hiljalleen tutuiks
+ i.\n\nLempeässä hathajoogassa hengitystekniikka\, kehonhallinta ja miel
+ enrauha kehittyvät. Harjoittelun myötä opit kuuntelemaan omaa kehoasi 
+ paremmin. Tunnilla tehdään harjoitteita lempeästi omaan tahtiin. Tunni
+ lla saatetaan tehdä hengitysharjoituksia ja se päättyy loppurentoutuks
+ een.</p>\n\n<p><b>Huomioithan\, että varattu ryhmäliikuntatunti tulee p
+ erua viimeistään 2 h ennen tunnin alkua\, mikäli et pääse paikalle. 
+ Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruu
+ ttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenak
+ tivointimaksun. Tunnille ei voi saapua myöhässä.  </b></p>\n\n<p>Katso
+  kampuksilla toteutettavien tuntien kulkuohjeet <a href="https://www.unis
+ port.fi/fi/muut-sijainnit">Muut sijainnit</a> -sivulta.</p>
+LOCATION:Yliopistokampukset
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/3/13/-/-/-/-/~date=2027-01-13\nInstructor: Outi Pikkuoksa\nFree spots w
+ hen last checked: 20 / 20\nBooking opens 6 days before. Cancel at least 2
+  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
+  not run or endorsed by UniSport. Data may be stale\; always verify on Un
+ iSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/13/-/-/-/-
+ /~date=2027-01-13
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:<p>Hathajooga on joogan klassisin ja länsimaissa tunnetuin mu
+ oto. Se on myös monen nykyaikaisen joogalajin perusta. Lempeä hathajoog
+ a koostuu joogan perusliikkeistä eli asanoista. Tunneilla toistuvat usei
+ n samat asanat\, joten liikkeet ja asennot tulevat sinulle hiljalleen tut
+ uiksi.\n\nLempeässä hathajoogassa hengitystekniikka\, kehonhallinta ja 
+ mielenrauha kehittyvät. Harjoittelun myötä opit kuuntelemaan omaa keho
+ asi paremmin. Tunnilla tehdään harjoitteita lempeästi omaan tahtiin. T
+ unnilla saatetaan tehdä hengitysharjoituksia ja se päättyy loppurentou
+ tukseen.</p>\n\n<p><b>Huomioithan\, että varattu ryhmäliikuntatunti tul
+ ee perua viimeistään 2 h ennen tunnin alkua\, mikäli et pääse paikal
+ le. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. P
+ eruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelle
+ enaktivointimaksun. Tunnille ei voi saapua myöhässä.  </b></p>\n\n<p>K
+ atso kampuksilla toteutettavien tuntien kulkuohjeet <a href="https://www.
+ unisport.fi/fi/muut-sijainnit">Muut sijainnit</a> -sivulta.</p>
 TRIGGER:-PT60M
 END:VALARM
 END:VEVENT

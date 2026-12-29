@@ -354,7 +354,7 @@
     "end": "2026-12-30T16:10:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Elias Uusi-Rauva",
-    "free": 27,
+    "free": 26,
     "capacity": 28,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2026-12-30"
@@ -450,7 +450,7 @@
     "end": "2027-01-03T14:40:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Jere Jääskeläinen",
-    "free": 13,
+    "free": 9,
     "capacity": 25,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2027-01-03"
@@ -498,7 +498,7 @@
     "end": "2027-01-04T18:25:00.000Z",
     "location": "UniSport Otaniemi",
     "instructor": "Sirpa Rantanen",
-    "free": 25,
+    "free": 24,
     "capacity": 25,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2027-01-04"
@@ -790,5 +790,53 @@
     "capacity": 25,
     "source": "Group Exercise Otaniemi",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2027-01-12"
+  },
+  {
+    "id": "866105",
+    "name": "<p>BODYBALANCE® on joogan inspiroima, musiikin rytmiin suunniteltu treeni, jossa yhdistyvät Tai Chi ja Pilates. Tunti kehittää sekä liikkuvuutta että keskivartalon voimaa ja rauhoittaa samalla mieltä.\nLes Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYBALANCE®-tunnilla aina kolmen kuukauden välein.\n</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-13T15:10:00.000Z",
+    "end": "2027-01-13T16:10:00.000Z",
+    "location": "UniSport Otaniemi",
+    "instructor": "Karoliina Hakkarainen",
+    "free": 28,
+    "capacity": 28,
+    "source": "Group Exercise Otaniemi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2027-01-13"
+  },
+  {
+    "id": "866238",
+    "name": "Power Circuit on kuntosalilla tehtävä kiertoharjoittelutreeni, joka kehittää voimakestävyyttä.\n<p> </p><p>\nTunnilla tehdään lihaskuntoliikkeitä salin välineistöstä riippuen: esim. kahvakuulaheilautuksia, kelkantyöntöä, kyykkyä ja maastavetoa. Tunnilla keskitytään voimakestävyyden kehittämiseen, mutta myös syke nousee. Kutakin liikettä tehdään 45 sekunnin ajan.\nTunti sisältää alkulämmittelyn sisältäen liikkeiden opettelun sekä treeniosuuden.\n\n</p><p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-13T16:10:00.000Z",
+    "end": "2027-01-13T17:10:00.000Z",
+    "location": "UniSport Otaniemi",
+    "instructor": "Jaakko Kuusisto",
+    "free": 12,
+    "capacity": 12,
+    "source": "Group Exercise Otaniemi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2027-01-13"
+  },
+  {
+    "id": "866147",
+    "name": "<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvistamalla. Pääset kehittämään ryhtiä ja kehonhallintaa, vahvistut ja lisäät kehotietoisuutta. Pilatestunnilla työskennellään keskittyneesti ja hyödynnetään pilatesharjoittelulle ominaista hengitystä. Pilatesharjoitukset tehdään käyttäen kehonpainoa ja välineitä. </p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>\n\n<p>Katso kampuksilla toteutettavien tuntien kulkuohjeet <a href=\"https://www.unisport.fi/fi/muut-sijainnit\">Muut sijainnit</a> -sivulta.</p>",
+    "start": "2027-01-13T16:15:00.000Z",
+    "end": "2027-01-13T17:15:00.000Z",
+    "location": "UniSport Otaniemi",
+    "instructor": "Kirsi Ketola",
+    "free": 28,
+    "capacity": 28,
+    "source": "Group Exercise Otaniemi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2027-01-13"
+  },
+  {
+    "id": "866189",
+    "name": "<p>Kettlebell -kahvakuulatunti on toiminnallisen harjoittelun tehopaketti, joka haastaa kehosi monipuolisesti. Tunnilla opit kahvakuulaliikkeiden tekniikat ammattitaitoisen ohjaajan opastuksella. Kahvakuulavalikoimastamme voit valita itsellesi aina sopivimman kokoisen kuulan.</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-13T17:20:00.000Z",
+    "end": "2027-01-13T18:05:00.000Z",
+    "location": "UniSport Otaniemi",
+    "instructor": "Jaakko Kuusisto",
+    "free": 25,
+    "capacity": 25,
+    "source": "Group Exercise Otaniemi",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/5/-/-/-/-/~date=2027-01-13"
   }
 ]

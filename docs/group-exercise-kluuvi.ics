@@ -11,113 +11,8 @@ X-WR-TIMEZONE:Europe/Helsinki
 REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 BEGIN:VEVENT
-UID:869057@unisport-calendar
-DTSTAMP:20261229T070108Z
-DTSTART:20261222T120000Z
-DTEND:20261222T130000Z
-SUMMARY:Pilates
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-22\nInstructor: Susanna Keski-Kohtamäki\nFre
- e spots when last checked: 16 / 40\nBooking opens 6 days before. Cancel a
- t least 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made cal
- endar — not run or endorsed by UniSport. Data may be stale\; always ver
- ify on UniSport before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-22
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Pilates
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:867575@unisport-calendar
-DTSTAMP:20261229T070108Z
-DTSTART:20261222T143000Z
-DTEND:20261222T151500Z
-SUMMARY:TUNTIMUUTOS: Mobility 45
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-22\nInstructor: Hanna Huumonen\nFree spots wh
- en last checked: 7 / 16\nBooking opens 6 days before. Cancel at least 2 h
-  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — n
- ot run or endorsed by UniSport. Data may be stale\; always verify on UniS
- port before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-22
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:TUNTIMUUTOS: Mobility 45
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:870496@unisport-calendar
-DTSTAMP:20261229T070108Z
-DTSTART:20261222T150500Z
-DTEND:20261222T162000Z
-SUMMARY:Spin Endurance 75
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-22\nInstructor: Ukkopekka Hyvönen\nFree spot
- s when last checked: 10 / 25\nBooking opens 6 days before. Cancel at leas
- t 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
- — not run or endorsed by UniSport. Data may be stale\; always verify on
-  UniSport before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-22
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Spin Endurance 75
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:869151@unisport-calendar
-DTSTAMP:20261229T070108Z
-DTSTART:20261222T151000Z
-DTEND:20261222T161000Z
-SUMMARY:BODYPUMP™
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-22\nInstructor: Mari Mäki-Torkko\nFree spots
-  when last checked: 1 / 43\nBooking opens 6 days before. Cancel at least 
- 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
- — not run or endorsed by UniSport. Data may be stale\; always verify on
-  UniSport before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-22
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:BODYPUMP™
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:869186@unisport-calendar
-DTSTAMP:20261229T070108Z
-DTSTART:20261222T162000Z
-DTEND:20261222T170500Z
-SUMMARY:Pilates 45
-LOCATION:UniSport Kluuvi
-DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-22\nInstructor: Kirsi Ketola\nFree spots when
-  last checked: 30 / 45\nBooking opens 6 days before. Cancel at least 2 h 
- before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
- t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
- ort before relying on it.
-URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
- ~date=2026-12-22
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Pilates 45
-TRIGGER:-PT60M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:867772@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261222T171000Z
 DTEND:20261222T172000Z
 SUMMARY:Spin Intro
@@ -138,7 +33,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869221@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261222T171500Z
 DTEND:20261222T174500Z
 SUMMARY:Core Training 30
@@ -159,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867807@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261222T172000Z
 DTEND:20261222T180500Z
 SUMMARY:Spin Easy 45
@@ -180,7 +75,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870436@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261222T173000Z
 DTEND:20261222T184500Z
 SUMMARY:Gentle Hatha Yoga  + Mindful Moment75
@@ -201,7 +96,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869256@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261222T180000Z
 DTEND:20261222T190000Z
 SUMMARY:BODYBALANCE™ in English
@@ -222,7 +117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869291@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T085000Z
 DTEND:20261223T095000Z
 SUMMARY:BODYPUMP™
@@ -243,7 +138,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869291@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T085000Z
 DTEND:20261223T095000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -282,7 +177,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:884079@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T100000Z
 DTEND:20261223T110000Z
 SUMMARY:Spin Endurance
@@ -303,7 +198,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:884079@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T101500Z
 DTEND:20261223T111500Z
 SUMMARY:Spin Endurance
@@ -324,7 +219,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:884079@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T101500Z
 DTEND:20261223T111500Z
 SUMMARY:Vihreällä Spin Endurance -tunnilla hengästyt uupumatta ja kehit
@@ -359,7 +254,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869326@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T125500Z
 DTEND:20261223T135500Z
 SUMMARY:Pilates
@@ -380,7 +275,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869326@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T125500Z
 DTEND:20261223T135500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -423,7 +318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869361@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T140000Z
 DTEND:20261223T150000Z
 SUMMARY:Dance Choreo Showjazz
@@ -444,7 +339,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:886272@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T140000Z
 DTEND:20261223T150000Z
 SUMMARY:Sing Along Christmas Songs: Spin Endurance
@@ -465,7 +360,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869361@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T140000Z
 DTEND:20261223T150000Z
 SUMMARY:TUNTIMUUTOS: Dance Choreo Jazz
@@ -486,7 +381,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869361@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T140000Z
 DTEND:20261223T150000Z
 SUMMARY:<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunni
@@ -523,7 +418,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:886272@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T140000Z
 DTEND:20261223T150000Z
 SUMMARY:Vihreällä Spin Endurance -tunnilla hengästyt uupumatta ja kehit
@@ -558,7 +453,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867842@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T151500Z
 DTEND:20261223T161500Z
 SUMMARY:Flow Yoga in English
@@ -579,7 +474,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867842@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T151500Z
 DTEND:20261223T161500Z
 SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
@@ -626,7 +521,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869431@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T154500Z
 DTEND:20261223T164500Z
 SUMMARY:BODYJAM™
@@ -647,7 +542,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869431@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261223T154500Z
 DTEND:20261223T164500Z
 SUMMARY:BODYJAM™ on koreografinen tanssitunti\, jolla tehdään eri tans
@@ -686,7 +581,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870164@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261227T080000Z
 DTEND:20261227T091500Z
 SUMMARY:Yin Yoga 75
@@ -707,7 +602,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870164@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261227T080000Z
 DTEND:20261227T091500Z
 SUMMARY:<p>Yin-joogatunti koostuu hyvin rauhallisista\, lähinnä lattiall
@@ -748,7 +643,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870198@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261227T110000Z
 DTEND:20261227T120000Z
 SUMMARY:BODYPUMP™  in English
@@ -769,7 +664,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870198@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261227T110000Z
 DTEND:20261227T120000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -808,7 +703,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870232@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261227T121500Z
 DTEND:20261227T131500Z
 SUMMARY:Pilates in English
@@ -829,7 +724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870232@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261227T121500Z
 DTEND:20261227T131500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -868,7 +763,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870368@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261227T165000Z
 DTEND:20261227T175000Z
 SUMMARY:BODYBALANCE™
@@ -889,7 +784,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870368@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261227T165000Z
 DTEND:20261227T175000Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
@@ -928,7 +823,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870704@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T110000Z
 DTEND:20261228T120000Z
 SUMMARY:Pilates
@@ -949,7 +844,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870704@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T110000Z
 DTEND:20261228T120000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -992,7 +887,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868851@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T125000Z
 DTEND:20261228T140500Z
 SUMMARY:Ashtanga Yoga in English 75
@@ -1013,7 +908,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868851@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T125000Z
 DTEND:20261228T140500Z
 SUMMARY:Astanga on fyysisesti haastava ja dynaaminen joogamuoto. Tunnilla 
@@ -1056,7 +951,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867506@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T150000Z
 DTEND:20261228T160000Z
 SUMMARY:Spin Endurance
@@ -1077,7 +972,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867506@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T150000Z
 DTEND:20261228T160000Z
 SUMMARY:Vihreällä Spin Endurance -tunnilla hengästyt uupumatta ja kehit
@@ -1112,7 +1007,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867370@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T152500Z
 DTEND:20261228T162500Z
 SUMMARY:BODYBALANCE™
@@ -1133,7 +1028,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868919@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T152500Z
 DTEND:20261228T162500Z
 SUMMARY:Interval Step
@@ -1154,7 +1049,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867370@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T152500Z
 DTEND:20261228T162500Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
@@ -1193,7 +1088,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868919@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T152500Z
 DTEND:20261228T162500Z
 SUMMARY:<p>Interval Step-tunnilla kohotetaan sykettä askeltaen step-lauda
@@ -1230,7 +1125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867438@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T161500Z
 DTEND:20261228T171500Z
 SUMMARY:Spin Heavy in English
@@ -1251,7 +1146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867438@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T161500Z
 DTEND:20261228T171500Z
 SUMMARY:Punainen Spin Heavy on kovatehoinen tunti\, jossa raskaat kuormitu
@@ -1284,7 +1179,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868953@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T163500Z
 DTEND:20261228T175000Z
 SUMMARY:Circuit Training: 17th workaversary edition!
@@ -1305,7 +1200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868953@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T163500Z
 DTEND:20261228T175000Z
 SUMMARY:<p>Circuit Training on tehokas kiertoharjoittelutunti\, jossa tehd
@@ -1340,7 +1235,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870772@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T164500Z
 DTEND:20261228T174500Z
 SUMMARY:Pilates
@@ -1361,7 +1256,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870772@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261228T164500Z
 DTEND:20261228T174500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -1404,7 +1299,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867541@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T053000Z
 DTEND:20261229T063000Z
 SUMMARY:Flow Yoga
@@ -1425,7 +1320,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867541@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T053000Z
 DTEND:20261229T063000Z
 SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
@@ -1472,7 +1367,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869058@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T120000Z
 DTEND:20261229T130000Z
 SUMMARY:Pilates
@@ -1493,7 +1388,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869058@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T120000Z
 DTEND:20261229T130000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -1511,7 +1406,7 @@ SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-29\nInstructor: Hanna Huumonen\nFree spots wh
- en last checked: 0 / 40\nBooking opens 6 days before. Cancel at least 2 h
+ en last checked: 1 / 40\nBooking opens 6 days before. Cancel at least 2 h
   before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — n
  ot run or endorsed by UniSport. Data may be stale\; always verify on UniS
  port before relying on it.
@@ -1536,7 +1431,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867576@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T143000Z
 DTEND:20261229T151500Z
 SUMMARY:TUNTIMUUTOS: Mobility 45
@@ -1557,7 +1452,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867576@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T143000Z
 DTEND:20261229T151500Z
 SUMMARY:<p>Mobility -kehonhuoltotunti auttaa sinua palautumaan rasituksest
@@ -1573,10 +1468,10 @@ SUMMARY:<p>Mobility -kehonhuoltotunti auttaa sinua palautumaan rasituksest
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-29\nInstructor: Hanna Huumonen\nFree spots wh
- en last checked: 10 / 16\nBooking opens 6 days before. Cancel at least 2 
- h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
- not run or endorsed by UniSport. Data may be stale\; always verify on Uni
- Sport before relying on it.
+ en last checked: 0 / 16\nBooking opens 6 days before. Cancel at least 2 h
+  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — n
+ ot run or endorsed by UniSport. Data may be stale\; always verify on UniS
+ port before relying on it.
 URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
  ~date=2026-12-29
 BEGIN:VALARM
@@ -1596,7 +1491,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870497@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T150500Z
 DTEND:20261229T162000Z
 SUMMARY:Spin Endurance 75
@@ -1617,7 +1512,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870497@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T150500Z
 DTEND:20261229T162000Z
 SUMMARY:Vihreällä Spin Endurance -tunnilla hengästyt uupumatta ja kehit
@@ -1631,7 +1526,7 @@ SUMMARY:Vihreällä Spin Endurance -tunnilla hengästyt uupumatta ja kehit
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-29\nInstructor: Janne Taivainen\nFree spots w
- hen last checked: 16 / 25\nBooking opens 6 days before. Cancel at least 2
+ hen last checked: 15 / 25\nBooking opens 6 days before. Cancel at least 2
   h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar —
   not run or endorsed by UniSport. Data may be stale\; always verify on Un
  iSport before relying on it.
@@ -1652,7 +1547,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869152@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T151000Z
 DTEND:20261229T161000Z
 SUMMARY:BODYPUMP™
@@ -1673,7 +1568,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869152@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T151000Z
 DTEND:20261229T161000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -1689,7 +1584,7 @@ SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-29\nInstructor: Mari Mäki-Torkko\nFree spots
-  when last checked: 0 / 43\nBooking opens 6 days before. Cancel at least 
+  when last checked: 2 / 43\nBooking opens 6 days before. Cancel at least 
  2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
  — not run or endorsed by UniSport. Data may be stale\; always verify on
   UniSport before relying on it.
@@ -1712,7 +1607,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869187@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T162000Z
 DTEND:20261229T170500Z
 SUMMARY:Pilates 45
@@ -1733,7 +1628,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869187@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T162000Z
 DTEND:20261229T170500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -1751,7 +1646,7 @@ SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-29\nInstructor: Kirsi Ketola\nFree spots when
-  last checked: 35 / 45\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 32 / 45\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -1776,7 +1671,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867773@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T171000Z
 DTEND:20261229T172000Z
 SUMMARY:Spin Intro
@@ -1797,7 +1692,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867773@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T171000Z
 DTEND:20261229T172000Z
 SUMMARY:10 minuutin opetustuokio\, jonka aikana ohjaaja opastaa pyörän o
@@ -1834,7 +1729,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869222@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T171500Z
 DTEND:20261229T174500Z
 SUMMARY:Core Training 30
@@ -1855,7 +1750,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869222@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T171500Z
 DTEND:20261229T174500Z
 SUMMARY:<p>Kaikki liikunta edellyttää hyvää keskivartalon voimaa. 30-m
@@ -1869,7 +1764,7 @@ SUMMARY:<p>Kaikki liikunta edellyttää hyvää keskivartalon voimaa. 30-m
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-29\nInstructor: Katri Djerf\nFree spots when 
- last checked: 24 / 35\nBooking opens 6 days before. Cancel at least 2 h b
+ last checked: 21 / 35\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -1890,7 +1785,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867808@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T172000Z
 DTEND:20261229T180500Z
 SUMMARY:Spin Easy 45
@@ -1911,7 +1806,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867808@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T172000Z
 DTEND:20261229T180500Z
 SUMMARY:Sininen Spin Easy on matalatehoinen tunti\, jossa tärkeintä on m
@@ -1928,7 +1823,7 @@ SUMMARY:Sininen Spin Easy on matalatehoinen tunti\, jossa tärkeintä on m
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-29\nInstructor: Kirsi Ketola\nFree spots when
-  last checked: 15 / 25\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 17 / 25\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -1952,7 +1847,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870437@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T173000Z
 DTEND:20261229T184500Z
 SUMMARY:Gentle Hatha Yoga  + Mindful Moment75
@@ -1973,7 +1868,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870437@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T173000Z
 DTEND:20261229T184500Z
 SUMMARY:Gentle Hatha Yoga + Mindful Moment yhdistää yhdistää kehon ja 
@@ -1991,10 +1886,10 @@ SUMMARY:Gentle Hatha Yoga + Mindful Moment yhdistää yhdistää kehon ja
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-29\nInstructor: Anna Ahtiainen\nFree spots wh
- en last checked: 12 / 18\nBooking opens 6 days before. Cancel at least 2 
- h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
- not run or endorsed by UniSport. Data may be stale\; always verify on Uni
- Sport before relying on it.
+ en last checked: 5 / 18\nBooking opens 6 days before. Cancel at least 2 h
+  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — n
+ ot run or endorsed by UniSport. Data may be stale\; always verify on UniS
+ port before relying on it.
 URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
  ~date=2026-12-29
 BEGIN:VALARM
@@ -2016,7 +1911,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869257@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T180000Z
 DTEND:20261229T190000Z
 SUMMARY:BODYBALANCE™ in English
@@ -2037,7 +1932,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869257@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261229T180000Z
 DTEND:20261229T190000Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
@@ -2053,7 +1948,7 @@ SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-29\nInstructor: Katri Djerf\nFree spots when 
- last checked: 34 / 40\nBooking opens 6 days before. Cancel at least 2 h b
+ last checked: 31 / 40\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -2076,7 +1971,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869292@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261230T085000Z
 DTEND:20261230T095000Z
 SUMMARY:BODYPUMP™
@@ -2097,7 +1992,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869292@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261230T085000Z
 DTEND:20261230T095000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -2113,7 +2008,7 @@ SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-30\nInstructor: Mirjam Rabi\nFree spots when 
- last checked: 18 / 43\nBooking opens 6 days before. Cancel at least 2 h b
+ last checked: 13 / 43\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -2136,7 +2031,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869327@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261230T125500Z
 DTEND:20261230T135500Z
 SUMMARY:Pilates
@@ -2157,7 +2052,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869327@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261230T125500Z
 DTEND:20261230T135500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -2174,11 +2069,11 @@ SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
  ut-sijainnit">Muut sijainnit</a> -sivulta.</p>
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
- s/3/1/-/-/-/-/~date=2026-12-30\nInstructor: Marianne Airisniemi\nFree spo
- ts when last checked: 0 / 40\nBooking opens 6 days before. Cancel at leas
- t 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
- — not run or endorsed by UniSport. Data may be stale\; always verify on
-  UniSport before relying on it.
+ s/3/1/-/-/-/-/~date=2026-12-30\nInstructor: Katri Djerf\nFree spots when 
+ last checked: 0 / 40\nBooking opens 6 days before. Cancel at least 2 h be
+ fore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not 
+ run or endorsed by UniSport. Data may be stale\; always verify on UniSpor
+ t before relying on it.
 URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
  ~date=2026-12-30
 BEGIN:VALARM
@@ -2200,7 +2095,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869362@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261230T140000Z
 DTEND:20261230T150000Z
 SUMMARY:Dance Choreo Showjazz
@@ -2221,7 +2116,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869362@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261230T140000Z
 DTEND:20261230T150000Z
 SUMMARY:<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunni
@@ -2257,8 +2152,47 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:869362@unisport-calendar
+DTSTAMP:20261229T171350Z
+DTSTART:20261230T140000Z
+DTEND:20261230T150000Z
+SUMMARY:Zumba® on helppo\, hauska ja tehokas kuntotanssimuoto\, jossa sek
+ oittuvat eri tanssilajit kuten merengue\, cumbia\, reggaeton\, bollywood\
+ , salsa ja hip hop. Luvassa on mukaansatempaava\, kuntoa kohottava tunti\
+ , jossa tanssiliikkeet ja rytmit vaihtelevat vauhdikkaasti. Zumbassa et t
+ arvitse aiempaa tanssitekniikoiden osaamista. Pääosassa on tanssin riem
+ u!\n\n<p><b>Huomioithan\, että varattu ryhmäliikuntatunti tulee perua v
+ iimeistään 2 h ennen tunnin alkua\, mikäli et pääse paikalle. Saapue
+ ssasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamat
+ tomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivoin
+ timaksun. Tunnille ei voi saapua myöhässä. </b></p>
+LOCATION:UniSport Kluuvi
+DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
+ s/3/1/-/-/-/-/~date=2026-12-30\nInstructor: Katriina Haikala\nFree spots 
+ when last checked: 29 / 40\nBooking opens 6 days before. Cancel at least 
+ 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
+ — not run or endorsed by UniSport. Data may be stale\; always verify on
+  UniSport before relying on it.
+URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
+ ~date=2026-12-30
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Zumba® on helppo\, hauska ja tehokas kuntotanssimuoto\, jossa
+  sekoittuvat eri tanssilajit kuten merengue\, cumbia\, reggaeton\, bollyw
+ ood\, salsa ja hip hop. Luvassa on mukaansatempaava\, kuntoa kohottava tu
+ nti\, jossa tanssiliikkeet ja rytmit vaihtelevat vauhdikkaasti. Zumbassa 
+ et tarvitse aiempaa tanssitekniikoiden osaamista. Pääosassa on tanssin 
+ riemu!\n\n<p><b>Huomioithan\, että varattu ryhmäliikuntatunti tulee per
+ ua viimeistään 2 h ennen tunnin alkua\, mikäli et pääse paikalle. Sa
+ apuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruutt
+ amattomista ja leimaamattomista varauksista perimme 5 euron uudelleenakti
+ vointimaksun. Tunnille ei voi saapua myöhässä. </b></p>
+TRIGGER:-PT60M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:867843@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261230T151500Z
 DTEND:20261230T161500Z
 SUMMARY:Flow Yoga in English
@@ -2279,7 +2213,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867843@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261230T151500Z
 DTEND:20261230T161500Z
 SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
@@ -2326,7 +2260,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869432@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261230T154500Z
 DTEND:20261230T164500Z
 SUMMARY:BODYJAM™
@@ -2347,7 +2281,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869432@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261230T154500Z
 DTEND:20261230T164500Z
 SUMMARY:BODYJAM™ on koreografinen tanssitunti\, jolla tehdään eri tans
@@ -2363,7 +2297,7 @@ SUMMARY:BODYJAM™ on koreografinen tanssitunti\, jolla tehdään eri tans
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-30\nInstructor: Kimi Holm\nFree spots when la
- st checked: 25 / 40\nBooking opens 6 days before. Cancel at least 2 h bef
+ st checked: 22 / 40\nBooking opens 6 days before. Cancel at least 2 h bef
  ore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not r
  un or endorsed by UniSport. Data may be stale\; always verify on UniSport
   before relying on it.
@@ -2386,7 +2320,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:884078@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261230T170000Z
 DTEND:20261230T174500Z
 SUMMARY:Pilates 45
@@ -2407,7 +2341,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:884078@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261230T170000Z
 DTEND:20261230T174500Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
@@ -2423,7 +2357,7 @@ SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-30\nInstructor: Eija Karonen\nFree spots when
-  last checked: 33 / 40\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 31 / 40\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -2446,7 +2380,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869502@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261230T180000Z
 DTEND:20261230T191500Z
 SUMMARY:Yin Yoga 75
@@ -2467,7 +2401,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869502@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261230T180000Z
 DTEND:20261230T191500Z
 SUMMARY:<p>Yin-joogatunti koostuu hyvin rauhallisista\, lähinnä lattiall
@@ -2484,7 +2418,7 @@ SUMMARY:<p>Yin-joogatunti koostuu hyvin rauhallisista\, lähinnä lattiall
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-30\nInstructor: Vesa Rouvinen\nFree spots whe
- n last checked: 33 / 40\nBooking opens 6 days before. Cancel at least 2 h
+ n last checked: 30 / 40\nBooking opens 6 days before. Cancel at least 2 h
   before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — n
  ot run or endorsed by UniSport. Data may be stale\; always verify on UniS
  port before relying on it.
@@ -2508,7 +2442,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869573@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261231T064500Z
 DTEND:20261231T074500Z
 SUMMARY:Pilates
@@ -2529,7 +2463,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869573@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261231T064500Z
 DTEND:20261231T074500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -2547,7 +2481,7 @@ SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-31\nInstructor: Hanna Huumonen\nFree spots wh
- en last checked: 38 / 45\nBooking opens 6 days before. Cancel at least 2 
+ en last checked: 36 / 45\nBooking opens 6 days before. Cancel at least 2 
  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
  not run or endorsed by UniSport. Data may be stale\; always verify on Uni
  Sport before relying on it.
@@ -2572,7 +2506,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869608@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261231T085000Z
 DTEND:20261231T095000Z
 SUMMARY:BODYCOMBAT™
@@ -2593,7 +2527,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869608@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20261231T085000Z
 DTEND:20261231T095000Z
 SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\, 
@@ -2609,10 +2543,10 @@ SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\,
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2026-12-31\nInstructor: Mirjam Rabi\nFree spots when 
- last checked: 13 / 35\nBooking opens 6 days before. Cancel at least 2 h b
- efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
-  run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
- rt before relying on it.
+ last checked: 6 / 35\nBooking opens 6 days before. Cancel at least 2 h be
+ fore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not 
+ run or endorsed by UniSport. Data may be stale\; always verify on UniSpor
+ t before relying on it.
 URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
  ~date=2026-12-31
 BEGIN:VALARM
@@ -2633,7 +2567,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870029@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270102T073000Z
 DTEND:20270102T084500Z
 SUMMARY:Flow Yoga 75
@@ -2654,7 +2588,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870029@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270102T073000Z
 DTEND:20270102T084500Z
 SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
@@ -2701,7 +2635,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868263@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270102T084500Z
 DTEND:20270102T100000Z
 SUMMARY:Spin Intensive 75
@@ -2722,7 +2656,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868263@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270102T084500Z
 DTEND:20270102T100000Z
 SUMMARY:Keltainen Spin Intensive on reipasvauhtinen sisäpyöräilytunti. 
@@ -2735,8 +2669,8 @@ SUMMARY:Keltainen Spin Intensive on reipasvauhtinen sisäpyöräilytunti.
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-02\nInstructor: Ukkopekka Hyvönen\nFree spot
- s when last checked: 11 / 25\nBooking opens 6 days before. Cancel at leas
- t 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
+ s when last checked: 8 / 25\nBooking opens 6 days before. Cancel at least
+  2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
  — not run or endorsed by UniSport. Data may be stale\; always verify on
   UniSport before relying on it.
 URL:https://oma.enkora.fi/unisport/reservations2/reservations/3/1/-/-/-/-/
@@ -2755,7 +2689,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870063@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270102T090000Z
 DTEND:20270102T100000Z
 SUMMARY:BODYPUMP™
@@ -2776,7 +2710,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870063@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270102T090000Z
 DTEND:20270102T100000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -2792,7 +2726,7 @@ SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-02\nInstructor: Eija Kolehmainen\nFree spots 
- when last checked: 28 / 38\nBooking opens 6 days before. Cancel at least 
+ when last checked: 24 / 38\nBooking opens 6 days before. Cancel at least 
  2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
  — not run or endorsed by UniSport. Data may be stale\; always verify on
   UniSport before relying on it.
@@ -2815,7 +2749,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870671@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270102T101500Z
 DTEND:20270102T111500Z
 SUMMARY:BODYCOMBAT™
@@ -2836,7 +2770,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870671@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270102T101500Z
 DTEND:20270102T111500Z
 SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\, 
@@ -2852,7 +2786,7 @@ SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\,
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-02\nInstructor: Eija Karonen\nFree spots when
-  last checked: 30 / 40\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 28 / 40\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -2876,7 +2810,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870097@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270102T113000Z
 DTEND:20270102T123000Z
 SUMMARY:BODYBALANCE™
@@ -2897,7 +2831,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870097@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270102T113000Z
 DTEND:20270102T123000Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
@@ -2936,7 +2870,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870131@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270102T142000Z
 DTEND:20270102T152000Z
 SUMMARY:Dance Choreo Jazz
@@ -2957,7 +2891,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870131@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270102T142000Z
 DTEND:20270102T152000Z
 SUMMARY:<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunni
@@ -2972,7 +2906,7 @@ SUMMARY:<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunni
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-02\nInstructor: Mervi Keskinen\nFree spots wh
- en last checked: 33 / 40\nBooking opens 6 days before. Cancel at least 2 
+ en last checked: 32 / 40\nBooking opens 6 days before. Cancel at least 2 
  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
  not run or endorsed by UniSport. Data may be stale\; always verify on Uni
  Sport before relying on it.
@@ -2994,7 +2928,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870165@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T080000Z
 DTEND:20270103T091500Z
 SUMMARY:Yin Yoga 75
@@ -3015,7 +2949,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870165@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T080000Z
 DTEND:20270103T091500Z
 SUMMARY:<p>Yin-joogatunti koostuu hyvin rauhallisista\, lähinnä lattiall
@@ -3032,7 +2966,7 @@ SUMMARY:<p>Yin-joogatunti koostuu hyvin rauhallisista\, lähinnä lattiall
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-03\nInstructor: Outi Sirviö\nFree spots when
-  last checked: 35 / 40\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 32 / 40\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -3056,7 +2990,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870199@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T110000Z
 DTEND:20270103T120000Z
 SUMMARY:BODYPUMP™  in English
@@ -3077,7 +3011,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870199@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T110000Z
 DTEND:20270103T120000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -3093,7 +3027,7 @@ SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-03\nInstructor: Eveliina Sjöblom\nFree spots
-  when last checked: 31 / 38\nBooking opens 6 days before. Cancel at least
+  when last checked: 27 / 38\nBooking opens 6 days before. Cancel at least
   2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
  — not run or endorsed by UniSport. Data may be stale\; always verify on
   UniSport before relying on it.
@@ -3116,7 +3050,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870233@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T121500Z
 DTEND:20270103T131500Z
 SUMMARY:Pilates in English
@@ -3137,7 +3071,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870233@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T121500Z
 DTEND:20270103T131500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -3153,7 +3087,7 @@ SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-03\nInstructor: Marianne Airisniemi\nFree spo
- ts when last checked: 27 / 40\nBooking opens 6 days before. Cancel at lea
+ ts when last checked: 21 / 40\nBooking opens 6 days before. Cancel at lea
  st 2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar
   — not run or endorsed by UniSport. Data may be stale\; always verify o
  n UniSport before relying on it.
@@ -3176,7 +3110,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870267@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T133000Z
 DTEND:20270103T143000Z
 SUMMARY:Body: New Year's 90's Disco!
@@ -3197,7 +3131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870267@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T133000Z
 DTEND:20270103T143000Z
 SUMMARY:<p>Body on kaikille sopiva jumppatunti. Helpon ja tehokkaan alkul
@@ -3212,7 +3146,7 @@ SUMMARY:<p>Body on kaikille sopiva jumppatunti. Helpon ja tehokkaan alkul
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-03\nInstructor: Hanna Huumonen\nFree spots wh
- en last checked: 30 / 35\nBooking opens 6 days before. Cancel at least 2 
+ en last checked: 27 / 35\nBooking opens 6 days before. Cancel at least 2 
  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
  not run or endorsed by UniSport. Data may be stale\; always verify on Uni
  Sport before relying on it.
@@ -3234,7 +3168,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870301@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T144000Z
 DTEND:20270103T152500Z
 SUMMARY:LES MILLS DANCE™ in English
@@ -3255,7 +3189,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870301@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T144000Z
 DTEND:20270103T152500Z
 SUMMARY:LES MILLS DANCE™ on 45 minuutin intensiivinen tanssitreeni\, jok
@@ -3271,7 +3205,7 @@ SUMMARY:LES MILLS DANCE™ on 45 minuutin intensiivinen tanssitreeni\, jok
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-03\nInstructor: Milla Valjus\nFree spots when
-  last checked: 31 / 35\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 27 / 35\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -3294,7 +3228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870335@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T154000Z
 DTEND:20270103T164000Z
 SUMMARY:Dance Choreo Showjazz (Uusi koreografia)
@@ -3315,7 +3249,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870335@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T154000Z
 DTEND:20270103T164000Z
 SUMMARY:<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunni
@@ -3352,7 +3286,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868297@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T154500Z
 DTEND:20270103T164500Z
 SUMMARY:Spin Intensive
@@ -3373,7 +3307,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868297@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T154500Z
 DTEND:20270103T164500Z
 SUMMARY:Keltainen Spin Intensive on reipasvauhtinen sisäpyöräilytunti. 
@@ -3386,7 +3320,7 @@ SUMMARY:Keltainen Spin Intensive on reipasvauhtinen sisäpyöräilytunti.
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-03\nInstructor: Sonetta Harjanne\nFree spots 
- when last checked: 24 / 25\nBooking opens 6 days before. Cancel at least 
+ when last checked: 25 / 25\nBooking opens 6 days before. Cancel at least 
  2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
  — not run or endorsed by UniSport. Data may be stale\; always verify on
   UniSport before relying on it.
@@ -3406,7 +3340,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870369@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T165000Z
 DTEND:20270103T175000Z
 SUMMARY:BODYBALANCE™
@@ -3427,7 +3361,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870369@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270103T165000Z
 DTEND:20270103T175000Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
@@ -3443,7 +3377,7 @@ SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-03\nInstructor: Sonetta Harjanne\nFree spots 
- when last checked: 39 / 40\nBooking opens 6 days before. Cancel at least 
+ when last checked: 36 / 40\nBooking opens 6 days before. Cancel at least 
  2 h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar 
  — not run or endorsed by UniSport. Data may be stale\; always verify on
   UniSport before relying on it.
@@ -3466,7 +3400,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868784@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T085000Z
 DTEND:20270104T095000Z
 SUMMARY:BODYBALANCE™
@@ -3487,7 +3421,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868784@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T085000Z
 DTEND:20270104T095000Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
@@ -3503,7 +3437,7 @@ SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-04\nInstructor: Eija Karonen\nFree spots when
-  last checked: 40 / 40\nBooking opens 6 days before. Cancel at least 2 h 
+  last checked: 38 / 40\nBooking opens 6 days before. Cancel at least 2 h 
  before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — no
  t run or endorsed by UniSport. Data may be stale\; always verify on UniSp
  ort before relying on it.
@@ -3526,7 +3460,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870705@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T110000Z
 DTEND:20270104T120000Z
 SUMMARY:Pilates
@@ -3547,7 +3481,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870705@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T110000Z
 DTEND:20270104T120000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -3565,7 +3499,7 @@ SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-04\nInstructor: Katja Lilja\nFree spots when 
- last checked: 40 / 40\nBooking opens 6 days before. Cancel at least 2 h b
+ last checked: 35 / 40\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -3590,7 +3524,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868852@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T125000Z
 DTEND:20270104T140500Z
 SUMMARY:Ashtanga Yoga in English 75
@@ -3611,7 +3545,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868852@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T125000Z
 DTEND:20270104T140500Z
 SUMMARY:Astanga on fyysisesti haastava ja dynaaminen joogamuoto. Tunnilla 
@@ -3654,7 +3588,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868886@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T141500Z
 DTEND:20270104T151500Z
 SUMMARY:BODYJAM™
@@ -3675,7 +3609,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868886@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T141500Z
 DTEND:20270104T151500Z
 SUMMARY:BODYJAM™ on koreografinen tanssitunti\, jolla tehdään eri tans
@@ -3691,7 +3625,7 @@ SUMMARY:BODYJAM™ on koreografinen tanssitunti\, jolla tehdään eri tans
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-04\nInstructor: Mirjam Rabi\nFree spots when 
- last checked: 40 / 40\nBooking opens 6 days before. Cancel at least 2 h b
+ last checked: 39 / 40\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -3714,7 +3648,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867507@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T150000Z
 DTEND:20270104T160000Z
 SUMMARY:Spin Endurance
@@ -3735,7 +3669,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867507@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T150000Z
 DTEND:20270104T160000Z
 SUMMARY:Vihreällä Spin Endurance -tunnilla hengästyt uupumatta ja kehit
@@ -3749,7 +3683,7 @@ SUMMARY:Vihreällä Spin Endurance -tunnilla hengästyt uupumatta ja kehit
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-04\nInstructor: Elina Kero\nFree spots when l
- ast checked: 25 / 25\nBooking opens 6 days before. Cancel at least 2 h be
+ ast checked: 24 / 25\nBooking opens 6 days before. Cancel at least 2 h be
  fore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not 
  run or endorsed by UniSport. Data may be stale\; always verify on UniSpor
  t before relying on it.
@@ -3770,7 +3704,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867371@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T152500Z
 DTEND:20270104T162500Z
 SUMMARY:BODYBALANCE™
@@ -3791,7 +3725,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868920@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T152500Z
 DTEND:20270104T162500Z
 SUMMARY:Interval Step
@@ -3812,7 +3746,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867371@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T152500Z
 DTEND:20270104T162500Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
@@ -3851,7 +3785,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868920@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T152500Z
 DTEND:20270104T162500Z
 SUMMARY:<p>Interval Step-tunnilla kohotetaan sykettä askeltaen step-lauda
@@ -3866,7 +3800,7 @@ SUMMARY:<p>Interval Step-tunnilla kohotetaan sykettä askeltaen step-lauda
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-04\nInstructor: Katri Djerf\nFree spots when 
- last checked: 40 / 40\nBooking opens 6 days before. Cancel at least 2 h b
+ last checked: 15 / 40\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -3888,7 +3822,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867439@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T161500Z
 DTEND:20270104T171500Z
 SUMMARY:Spin Heavy
@@ -3909,7 +3843,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867439@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T161500Z
 DTEND:20270104T171500Z
 SUMMARY:Punainen Spin Heavy on kovatehoinen tunti\, jossa raskaat kuormitu
@@ -3942,7 +3876,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868954@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T163500Z
 DTEND:20270104T173500Z
 SUMMARY:Circuit Training
@@ -3963,7 +3897,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868954@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T163500Z
 DTEND:20270104T173500Z
 SUMMARY:<p>Circuit Training on tehokas kiertoharjoittelutunti\, jossa tehd
@@ -3977,7 +3911,7 @@ SUMMARY:<p>Circuit Training on tehokas kiertoharjoittelutunti\, jossa tehd
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-04\nInstructor: Katri Djerf\nFree spots when 
- last checked: 50 / 50\nBooking opens 6 days before. Cancel at least 2 h b
+ last checked: 20 / 50\nBooking opens 6 days before. Cancel at least 2 h b
  efore to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — not
   run or endorsed by UniSport. Data may be stale\; always verify on UniSpo
  rt before relying on it.
@@ -3998,7 +3932,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870773@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T164500Z
 DTEND:20270104T174500Z
 SUMMARY:Pilates
@@ -4019,7 +3953,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870773@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T164500Z
 DTEND:20270104T174500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -4037,7 +3971,7 @@ SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-04\nInstructor: Inari Nikkanen\nFree spots wh
- en last checked: 18 / 18\nBooking opens 6 days before. Cancel at least 2 
+ en last checked: 14 / 18\nBooking opens 6 days before. Cancel at least 2 
  h before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — 
  not run or endorsed by UniSport. Data may be stale\; always verify on Uni
  Sport before relying on it.
@@ -4062,7 +3996,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870403@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270104T174500Z
 DTEND:20270104T184500Z
 SUMMARY:Dance Choreo Commercial in English
@@ -4083,7 +4017,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867542@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T053000Z
 DTEND:20270105T063000Z
 SUMMARY:Flow Yoga
@@ -4104,7 +4038,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867542@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T053000Z
 DTEND:20270105T063000Z
 SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
@@ -4151,7 +4085,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868989@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T090000Z
 DTEND:20270105T100000Z
 SUMMARY:Body
@@ -4172,7 +4106,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868989@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T090000Z
 DTEND:20270105T100000Z
 SUMMARY:<p>Body on kaikille sopiva jumppatunti. Helpon ja tehokkaan alkul
@@ -4209,7 +4143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869024@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T103000Z
 DTEND:20270105T114500Z
 SUMMARY:Yin Yoga 75
@@ -4230,7 +4164,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869024@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T103000Z
 DTEND:20270105T114500Z
 SUMMARY:<p>Yin-joogatunti koostuu hyvin rauhallisista\, lähinnä lattiall
@@ -4271,7 +4205,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869059@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T120000Z
 DTEND:20270105T130000Z
 SUMMARY:Pilates
@@ -4292,7 +4226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869059@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T120000Z
 DTEND:20270105T130000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -4335,7 +4269,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869083@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T131000Z
 DTEND:20270105T141000Z
 SUMMARY:Dance Choreo Commercial Jazz (uusi koreografia)
@@ -4356,7 +4290,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869083@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T131000Z
 DTEND:20270105T141000Z
 SUMMARY:<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunni
@@ -4393,7 +4327,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869118@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T141500Z
 DTEND:20270105T150000Z
 SUMMARY:BODYCOMBAT™ 45 på svenska
@@ -4414,7 +4348,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869118@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T141500Z
 DTEND:20270105T150000Z
 SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\, 
@@ -4454,7 +4388,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867577@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T143000Z
 DTEND:20270105T151500Z
 SUMMARY:Physio Neck & Back 45
@@ -4475,7 +4409,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867577@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T143000Z
 DTEND:20270105T151500Z
 SUMMARY:Physio Neck & Back on fysioterapeutin ohjaama ryhmäliikuntatunti\
@@ -4512,7 +4446,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870498@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T150500Z
 DTEND:20270105T162000Z
 SUMMARY:Spin Endurance 75
@@ -4533,7 +4467,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870498@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T150500Z
 DTEND:20270105T162000Z
 SUMMARY:Vihreällä Spin Endurance -tunnilla hengästyt uupumatta ja kehit
@@ -4568,7 +4502,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869153@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T151000Z
 DTEND:20270105T161000Z
 SUMMARY:BODYPUMP™
@@ -4589,7 +4523,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869153@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T151000Z
 DTEND:20270105T161000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -4628,7 +4562,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867682@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T153000Z
 DTEND:20270105T161500Z
 SUMMARY:Indoor Cardio
@@ -4649,7 +4583,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867682@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T153000Z
 DTEND:20270105T161500Z
 SUMMARY:Indoor Cardio on tehokas ja ohjattu intervallitreeni juoksumatolla
@@ -4684,7 +4618,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867647@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T160000Z
 DTEND:20270105T170000Z
 SUMMARY:Box Fit
@@ -4705,7 +4639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867647@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T160000Z
 DTEND:20270105T170000Z
 SUMMARY:Tunti sisältää nyrkkeilyn tekniikkaharjoitteita\, lajinomaisia 
@@ -4746,7 +4680,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869188@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T162000Z
 DTEND:20270105T170500Z
 SUMMARY:Pilates 45
@@ -4767,7 +4701,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869188@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T162000Z
 DTEND:20270105T170500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -4810,7 +4744,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870533@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T163000Z
 DTEND:20270105T170000Z
 SUMMARY:Spin HIIT 30
@@ -4831,7 +4765,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870533@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T163000Z
 DTEND:20270105T170000Z
 SUMMARY:Spin HIIT\, eli high intensity interval training -tunnilla tehdä
@@ -4868,7 +4802,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867774@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T171000Z
 DTEND:20270105T172000Z
 SUMMARY:Spin Intro
@@ -4889,7 +4823,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867774@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T171000Z
 DTEND:20270105T172000Z
 SUMMARY:10 minuutin opetustuokio\, jonka aikana ohjaaja opastaa pyörän o
@@ -4926,7 +4860,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869223@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T171500Z
 DTEND:20270105T174500Z
 SUMMARY:Core Training 30
@@ -4947,7 +4881,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869223@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T171500Z
 DTEND:20270105T174500Z
 SUMMARY:<p>Kaikki liikunta edellyttää hyvää keskivartalon voimaa. 30-m
@@ -4982,7 +4916,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867809@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T172000Z
 DTEND:20270105T180500Z
 SUMMARY:Spin Easy 45
@@ -5003,7 +4937,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867809@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T172000Z
 DTEND:20270105T180500Z
 SUMMARY:Sininen Spin Easy on matalatehoinen tunti\, jossa tärkeintä on m
@@ -5044,7 +4978,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870438@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T173000Z
 DTEND:20270105T184500Z
 SUMMARY:Gentle Hatha Yoga  + Mindful Moment75
@@ -5065,7 +4999,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870438@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T173000Z
 DTEND:20270105T184500Z
 SUMMARY:Gentle Hatha Yoga + Mindful Moment yhdistää yhdistää kehon ja 
@@ -5108,7 +5042,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869258@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T180000Z
 DTEND:20270105T190000Z
 SUMMARY:BODYBALANCE™ in English
@@ -5129,7 +5063,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869258@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270105T180000Z
 DTEND:20270105T190000Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
@@ -5168,7 +5102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887201@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270106T085000Z
 DTEND:20270106T095000Z
 SUMMARY:BODYPUMP™
@@ -5189,7 +5123,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887201@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270106T085000Z
 DTEND:20270106T095000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -5205,7 +5139,7 @@ SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
 LOCATION:UniSport Kluuvi
 DESCRIPTION:Book: https://oma.enkora.fi/unisport/reservations2/reservation
  s/3/1/-/-/-/-/~date=2027-01-06\nInstructor: Zuzu Elyousfi\nFree spots whe
- n last checked: 43 / 43\nBooking opens 6 days before. Cancel at least 2 h
+ n last checked: 42 / 43\nBooking opens 6 days before. Cancel at least 2 h
   before to avoid the 5 EUR fee.\nUnofficial\, student-made calendar — n
  ot run or endorsed by UniSport. Data may be stale\; always verify on UniS
  port before relying on it.
@@ -5228,7 +5162,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887202@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270106T125500Z
 DTEND:20270106T135500Z
 SUMMARY:Pilates
@@ -5249,7 +5183,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887202@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270106T125500Z
 DTEND:20270106T135500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -5292,7 +5226,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887203@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270106T140000Z
 DTEND:20270106T150000Z
 SUMMARY:Dance Choreo Showjazz
@@ -5313,7 +5247,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887203@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270106T140000Z
 DTEND:20270106T150000Z
 SUMMARY:<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunni
@@ -5350,7 +5284,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887204@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270106T151000Z
 DTEND:20270106T161000Z
 SUMMARY:Spin Endurance
@@ -5371,7 +5305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887204@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270106T151000Z
 DTEND:20270106T161000Z
 SUMMARY:Vihreällä Spin Endurance -tunnilla hengästyt uupumatta ja kehit
@@ -5406,7 +5340,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887205@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270106T151500Z
 DTEND:20270106T161500Z
 SUMMARY:Flow Yoga in English
@@ -5427,7 +5361,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887205@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270106T151500Z
 DTEND:20270106T161500Z
 SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
@@ -5474,7 +5408,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887206@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270106T160000Z
 DTEND:20270106T164500Z
 SUMMARY:Indoor Cardio
@@ -5495,7 +5429,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:887206@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270106T160000Z
 DTEND:20270106T164500Z
 SUMMARY:Indoor Cardio on tehokas ja ohjattu intervallitreeni juoksumatolla
@@ -5530,7 +5464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869539@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270107T051500Z
 DTEND:20270107T061500Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -5569,7 +5503,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869574@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270107T064500Z
 DTEND:20270107T074500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -5612,7 +5546,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869609@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270107T085000Z
 DTEND:20270107T095000Z
 SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\, 
@@ -5652,7 +5586,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868019@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270107T090000Z
 DTEND:20270107T094500Z
 SUMMARY:Physio Neck & Back on fysioterapeutin ohjaama ryhmäliikuntatunti\
@@ -5689,7 +5623,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870568@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270107T095500Z
 DTEND:20270107T100500Z
 SUMMARY:10 minuutin opetustuokio\, jonka aikana ohjaaja opastaa pyörän o
@@ -5726,7 +5660,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870603@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270107T100500Z
 DTEND:20270107T105000Z
 SUMMARY:Sininen Spin Easy on matalatehoinen tunti\, jossa tärkeintä on m
@@ -5767,7 +5701,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869644@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270107T125500Z
 DTEND:20270107T135500Z
 SUMMARY:<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunni
@@ -5804,7 +5738,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869679@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270107T141000Z
 DTEND:20270107T151000Z
 SUMMARY:<p>Mobility -kehonhuoltotunti auttaa sinua palautumaan rasituksest
@@ -5843,7 +5777,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868124@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270107T151500Z
 DTEND:20270107T160000Z
 SUMMARY:Indoor Cardio on tehokas ja ohjattu intervallitreeni juoksumatolla
@@ -5878,7 +5812,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869714@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270107T151500Z
 DTEND:20270107T160000Z
 SUMMARY:LES MILLS DANCE™ on 45 minuutin intensiivinen tanssitreeni\, jok
@@ -5917,7 +5851,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868089@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270107T153000Z
 DTEND:20270107T163000Z
 SUMMARY:Punainen Spin Heavy on kovatehoinen tunti\, jossa raskaat kuormitu
@@ -5950,7 +5884,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869749@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270107T160500Z
 DTEND:20270107T170500Z
 SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\, 
@@ -5990,7 +5924,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868054@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270107T171000Z
 DTEND:20270107T182500Z
 SUMMARY:Astanga on fyysisesti haastava ja dynaaminen joogamuoto. Tunnilla 
@@ -6033,7 +5967,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869784@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270107T171500Z
 DTEND:20270107T181500Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -6072,7 +6006,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:880996@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270108T060000Z
 DTEND:20270108T071500Z
 SUMMARY:<p>Hathajooga on joogan klassisin ja länsimaissa tunnetuin muoto.
@@ -6121,7 +6055,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869819@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270108T094000Z
 DTEND:20270108T102500Z
 SUMMARY:<p>Mobility -kehonhuoltotunti auttaa sinua palautumaan rasituksest
@@ -6160,7 +6094,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869854@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270108T103000Z
 DTEND:20270108T113000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -6203,7 +6137,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868159@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270108T123000Z
 DTEND:20270108T134500Z
 SUMMARY:Astanga on fyysisesti haastava ja dynaaminen joogamuoto. Tunnilla 
@@ -6246,7 +6180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869889@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270108T124500Z
 DTEND:20270108T134500Z
 SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\, 
@@ -6286,7 +6220,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869924@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270108T141500Z
 DTEND:20270108T151500Z
 SUMMARY:Zumba® on helppo\, hauska ja tehokas kuntotanssimuoto\, jossa sek
@@ -6325,7 +6259,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868194@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270108T142500Z
 DTEND:20270108T152500Z
 SUMMARY:<p>Easy Training on kaikille sopiva perusjumppatunti\, jolla noste
@@ -6364,7 +6298,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868229@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270108T145500Z
 DTEND:20270108T162500Z
 SUMMARY:Vihreällä Spin Endurance -tunnilla hengästyt uupumatta ja kehit
@@ -6399,7 +6333,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869959@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270108T152500Z
 DTEND:20270108T162500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -6442,7 +6376,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869994@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270108T164000Z
 DTEND:20270108T174000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -6481,7 +6415,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870030@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270109T073000Z
 DTEND:20270109T084500Z
 SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
@@ -6528,7 +6462,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868264@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270109T084500Z
 DTEND:20270109T100000Z
 SUMMARY:Keltainen Spin Intensive on reipasvauhtinen sisäpyöräilytunti. 
@@ -6561,7 +6495,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870064@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270109T090000Z
 DTEND:20270109T100000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -6600,7 +6534,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870672@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270109T101500Z
 DTEND:20270109T111500Z
 SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\, 
@@ -6640,7 +6574,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870098@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270109T113000Z
 DTEND:20270109T123000Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
@@ -6679,7 +6613,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870132@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270109T142000Z
 DTEND:20270109T152000Z
 SUMMARY:<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunni
@@ -6716,7 +6650,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870166@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270110T080000Z
 DTEND:20270110T091500Z
 SUMMARY:<p>Yin-joogatunti koostuu hyvin rauhallisista\, lähinnä lattiall
@@ -6757,7 +6691,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:892135@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270110T093000Z
 DTEND:20270110T103000Z
 SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\, 
@@ -6797,7 +6731,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870200@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270110T110000Z
 DTEND:20270110T120000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -6836,7 +6770,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870234@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270110T121500Z
 DTEND:20270110T131500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -6875,7 +6809,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870268@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270110T133000Z
 DTEND:20270110T143000Z
 SUMMARY:<p>Body on kaikille sopiva jumppatunti. Helpon ja tehokkaan alkul
@@ -6912,7 +6846,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870302@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270110T144000Z
 DTEND:20270110T152500Z
 SUMMARY:LES MILLS DANCE™ on 45 minuutin intensiivinen tanssitreeni\, jok
@@ -6951,7 +6885,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870336@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270110T154000Z
 DTEND:20270110T164000Z
 SUMMARY:<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunni
@@ -6988,7 +6922,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868298@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270110T154500Z
 DTEND:20270110T164500Z
 SUMMARY:Keltainen Spin Intensive on reipasvauhtinen sisäpyöräilytunti. 
@@ -7021,7 +6955,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870370@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270110T165000Z
 DTEND:20270110T175000Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
@@ -7060,7 +6994,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868785@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270111T085000Z
 DTEND:20270111T095000Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
@@ -7099,7 +7033,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870706@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270111T110000Z
 DTEND:20270111T120000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -7142,7 +7076,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868853@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270111T125000Z
 DTEND:20270111T140500Z
 SUMMARY:Astanga on fyysisesti haastava ja dynaaminen joogamuoto. Tunnilla 
@@ -7185,7 +7119,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868887@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270111T141500Z
 DTEND:20270111T151500Z
 SUMMARY:BODYJAM™ on koreografinen tanssitunti\, jolla tehdään eri tans
@@ -7224,7 +7158,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867508@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270111T150000Z
 DTEND:20270111T160000Z
 SUMMARY:Vihreällä Spin Endurance -tunnilla hengästyt uupumatta ja kehit
@@ -7259,7 +7193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867372@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270111T152500Z
 DTEND:20270111T162500Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel
@@ -7298,7 +7232,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868921@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270111T152500Z
 DTEND:20270111T162500Z
 SUMMARY:<p>Interval Step-tunnilla kohotetaan sykettä askeltaen step-lauda
@@ -7335,7 +7269,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867440@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270111T161500Z
 DTEND:20270111T171500Z
 SUMMARY:Punainen Spin Heavy on kovatehoinen tunti\, jossa raskaat kuormitu
@@ -7368,7 +7302,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868955@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270111T163500Z
 DTEND:20270111T173500Z
 SUMMARY:<p>Circuit Training on tehokas kiertoharjoittelutunti\, jossa tehd
@@ -7403,7 +7337,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870774@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270111T164500Z
 DTEND:20270111T174500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -7446,7 +7380,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867543@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T053000Z
 DTEND:20270112T063000Z
 SUMMARY:Flow-jooga on virtaavaa joogaa\, joka kehittää liikkuvuutta\, ta
@@ -7493,7 +7427,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:868990@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T090000Z
 DTEND:20270112T100000Z
 SUMMARY:<p>Body on kaikille sopiva jumppatunti. Helpon ja tehokkaan alkul
@@ -7530,7 +7464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869025@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T103000Z
 DTEND:20270112T114500Z
 SUMMARY:<p>Yin-joogatunti koostuu hyvin rauhallisista\, lähinnä lattiall
@@ -7571,7 +7505,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869060@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T120000Z
 DTEND:20270112T130000Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -7614,7 +7548,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869084@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T131000Z
 DTEND:20270112T141000Z
 SUMMARY:<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunni
@@ -7651,7 +7585,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869119@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T141500Z
 DTEND:20270112T150000Z
 SUMMARY:<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni\, 
@@ -7691,7 +7625,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867578@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T143000Z
 DTEND:20270112T151500Z
 SUMMARY:Physio Neck & Back on fysioterapeutin ohjaama ryhmäliikuntatunti\
@@ -7728,7 +7662,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870499@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T150500Z
 DTEND:20270112T162000Z
 SUMMARY:Vihreällä Spin Endurance -tunnilla hengästyt uupumatta ja kehit
@@ -7763,7 +7697,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869154@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T151000Z
 DTEND:20270112T161000Z
 SUMMARY:<p>BODYPUMP™ on lihaskuntotunti\, jossa treenataan koko kroppa l
@@ -7802,7 +7736,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867683@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T153000Z
 DTEND:20270112T161500Z
 SUMMARY:Indoor Cardio on tehokas ja ohjattu intervallitreeni juoksumatolla
@@ -7837,7 +7771,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867648@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T160000Z
 DTEND:20270112T170000Z
 SUMMARY:Tunti sisältää nyrkkeilyn tekniikkaharjoitteita\, lajinomaisia 
@@ -7878,7 +7812,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869189@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T162000Z
 DTEND:20270112T170500Z
 SUMMARY:<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvi
@@ -7921,7 +7855,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870534@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T163000Z
 DTEND:20270112T170000Z
 SUMMARY:Spin HIIT\, eli high intensity interval training -tunnilla tehdä
@@ -7958,7 +7892,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867775@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T171000Z
 DTEND:20270112T172000Z
 SUMMARY:10 minuutin opetustuokio\, jonka aikana ohjaaja opastaa pyörän o
@@ -7995,7 +7929,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869224@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T171500Z
 DTEND:20270112T174500Z
 SUMMARY:<p>Kaikki liikunta edellyttää hyvää keskivartalon voimaa. 30-m
@@ -8030,7 +7964,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:867810@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T172000Z
 DTEND:20270112T180500Z
 SUMMARY:Sininen Spin Easy on matalatehoinen tunti\, jossa tärkeintä on m
@@ -8071,7 +8005,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:870439@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T173000Z
 DTEND:20270112T184500Z
 SUMMARY:Gentle Hatha Yoga + Mindful Moment yhdistää yhdistää kehon ja 
@@ -8114,7 +8048,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:869259@unisport-calendar
-DTSTAMP:20261229T070108Z
+DTSTAMP:20261229T171350Z
 DTSTART:20270112T180000Z
 DTEND:20270112T190000Z
 SUMMARY:<p>BODYBALANCE® on joogan inspiroima\, musiikin rytmiin suunnitel

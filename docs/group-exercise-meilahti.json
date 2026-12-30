@@ -1,17 +1,5 @@
 [
   {
-    "id": "863679",
-    "name": "Pilates 45",
-    "start": "2026-12-23T14:25:00.000Z",
-    "end": "2026-12-23T15:10:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Noora Nieminen",
-    "free": 29,
-    "capacity": 30,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-23"
-  },
-  {
     "id": "884077",
     "name": "Flow Yoga 75 in English",
     "start": "2026-12-26T09:25:00.000Z",
@@ -252,18 +240,6 @@
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-06"
   },
   {
-    "id": "863679",
-    "name": "<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvistamalla. Pääset kehittämään ryhtiä ja kehonhallintaa, vahvistut ja lisäät kehotietoisuutta. Pilatestunnilla työskennellään keskittyneesti ja hyödynnetään pilatesharjoittelulle ominaista hengitystä. Pilatesharjoitukset tehdään käyttäen kehonpainoa ja välineitä. </p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>\n\n<p>Katso kampuksilla toteutettavien tuntien kulkuohjeet <a href=\"https://www.unisport.fi/fi/muut-sijainnit\">Muut sijainnit</a> -sivulta.</p>",
-    "start": "2026-12-23T14:25:00.000Z",
-    "end": "2026-12-23T15:10:00.000Z",
-    "location": "UniSport Meilahti",
-    "instructor": "Noora Nieminen",
-    "free": 25,
-    "capacity": 30,
-    "source": "Group Exercise Meilahti",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-23"
-  },
-  {
     "id": "884077",
     "name": "Flow-jooga on virtaavaa joogaa, joka kehittää liikkuvuutta, tasapainoa ja kehonhallintaa. Tunnilla tehtävät harjoitukset lämmittävät ja avaavat kehoa sekä rauhoittavat mieltä. Flow-joogassa hengitys syvenee ja aineenvaihdunta aktivoituu. Asanasta eli joogaliikkeestä toiseen siirrytään ilman taukoa ja hengitys sekä liike virtaavat pysähtymättä. Flow-joogassa yhdistyvät parhaat palat eri joogasuuntauksista ja tarkka sisältö vaihtelee ohjaajaan mukaan. Tunnilla tehdään vahvistavia ja liikkuvuutta edistäviä harjoituksia. Tunnilla voidaan tehdä lyhyitä hengitysharjoituksia.\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
     "start": "2026-12-26T09:25:00.000Z",
@@ -342,7 +318,7 @@
     "end": "2026-12-30T16:20:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Helena Pasanen",
-    "free": 37,
+    "free": 28,
     "capacity": 40,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-30"
@@ -354,7 +330,7 @@
     "end": "2026-12-31T12:00:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Eija Karonen",
-    "free": 15,
+    "free": 14,
     "capacity": 23,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-31"
@@ -438,7 +414,7 @@
     "end": "2027-01-04T17:35:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Kirsi Ketola",
-    "free": 30,
+    "free": 28,
     "capacity": 30,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-04"
@@ -450,7 +426,7 @@
     "end": "2027-01-05T15:50:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Sara Omar",
-    "free": 40,
+    "free": 39,
     "capacity": 40,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-05"
@@ -486,7 +462,7 @@
     "end": "2027-01-05T18:05:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Jassi Koskimies",
-    "free": 16,
+    "free": 3,
     "capacity": 16,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-05"

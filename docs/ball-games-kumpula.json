@@ -1,17 +1,5 @@
 [
   {
-    "id": "876275",
-    "name": "Lentopallo: pelurivuoro",
-    "start": "2026-12-23T14:00:00.000Z",
-    "end": "2026-12-23T16:00:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "",
-    "free": 0,
-    "capacity": 14,
-    "source": "Ball Games Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-23"
-  },
-  {
     "id": "876209",
     "name": "Lentopallo: pelurivuoro",
     "start": "2026-12-28T14:00:00.000Z",
@@ -156,18 +144,6 @@
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2027-01-05"
   },
   {
-    "id": "876275",
-    "name": "Pallopeliryhmissä osallistujat toimivat itsenäisesti, hyvässä hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistävät pelin, sopivat joukkueet, päättävät pelin ajallaan ja keräävät välineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdollista asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava ennen asiakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan, että varattu pallopelivuoro tulee perua viimeistään 2 h ennen vuoron alkua, mikäli et pääse paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun.</p>",
-    "start": "2026-12-23T14:00:00.000Z",
-    "end": "2026-12-23T16:00:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "",
-    "free": 0,
-    "capacity": 14,
-    "source": "Ball Games Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2026-12-23"
-  },
-  {
     "id": "876209",
     "name": "Pallopeliryhmissä osallistujat toimivat itsenäisesti, hyvässä hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistävät pelin, sopivat joukkueet, päättävät pelin ajallaan ja keräävät välineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdollista asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava ennen asiakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan, että varattu pallopelivuoro tulee perua viimeistään 2 h ennen vuoron alkua, mikäli et pääse paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun.</p>",
     "start": "2026-12-28T14:00:00.000Z",
@@ -294,7 +270,7 @@
     "end": "2027-01-05T16:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "",
-    "free": 16,
+    "free": 5,
     "capacity": 16,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2027-01-05"

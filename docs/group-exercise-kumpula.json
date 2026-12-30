@@ -1,29 +1,5 @@
 [
   {
-    "id": "865070",
-    "name": "BODYBALANCE™  in English",
-    "start": "2026-12-23T15:10:00.000Z",
-    "end": "2026-12-23T16:10:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "Reka Malinen",
-    "free": 36,
-    "capacity": 43,
-    "source": "Group Exercise Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-23"
-  },
-  {
-    "id": "865105",
-    "name": "Zumba™ in English",
-    "start": "2026-12-23T16:15:00.000Z",
-    "end": "2026-12-23T17:15:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "Kari Short",
-    "free": 19,
-    "capacity": 40,
-    "source": "Group Exercise Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-23"
-  },
-  {
     "id": "884084",
     "name": "Pilates",
     "start": "2026-12-26T10:00:00.000Z",
@@ -432,30 +408,6 @@
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-06"
   },
   {
-    "id": "865070",
-    "name": "<p>BODYBALANCE® on joogan inspiroima, musiikin rytmiin suunniteltu treeni, jossa yhdistyvät Tai Chi ja Pilates. Tunti kehittää sekä liikkuvuutta että keskivartalon voimaa ja rauhoittaa samalla mieltä.\nLes Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYBALANCE®-tunnilla aina kolmen kuukauden välein.\n</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
-    "start": "2026-12-23T15:10:00.000Z",
-    "end": "2026-12-23T16:10:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "Reka Malinen",
-    "free": 30,
-    "capacity": 43,
-    "source": "Group Exercise Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-23"
-  },
-  {
-    "id": "865105",
-    "name": "Zumba® on helppo, hauska ja tehokas kuntotanssimuoto, jossa sekoittuvat eri tanssilajit kuten merengue, cumbia, reggaeton, bollywood, salsa ja hip hop. Luvassa on mukaansatempaava, kuntoa kohottava tunti, jossa tanssiliikkeet ja rytmit vaihtelevat vauhdikkaasti. Zumbassa et tarvitse aiempaa tanssitekniikoiden osaamista. Pääosassa on tanssin riemu!\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
-    "start": "2026-12-23T16:15:00.000Z",
-    "end": "2026-12-23T17:15:00.000Z",
-    "location": "UniSport Kumpula",
-    "instructor": "Kari Short",
-    "free": 21,
-    "capacity": 40,
-    "source": "Group Exercise Kumpula",
-    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-23"
-  },
-  {
     "id": "884084",
     "name": "<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvistamalla. Pääset kehittämään ryhtiä ja kehonhallintaa, vahvistut ja lisäät kehotietoisuutta. Pilatestunnilla työskennellään keskittyneesti ja hyödynnetään pilatesharjoittelulle ominaista hengitystä. Pilatesharjoitukset tehdään käyttäen kehonpainoa ja välineitä. </p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>\n\n<p>Katso kampuksilla toteutettavien tuntien kulkuohjeet <a href=\"https://www.unisport.fi/fi/muut-sijainnit\">Muut sijainnit</a> -sivulta.</p>",
     "start": "2026-12-26T10:00:00.000Z",
@@ -618,7 +570,7 @@
     "end": "2026-12-30T16:10:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Meeri Piispa",
-    "free": 39,
+    "free": 35,
     "capacity": 43,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-30"
@@ -630,7 +582,7 @@
     "end": "2026-12-30T17:15:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Kari Short",
-    "free": 25,
+    "free": 21,
     "capacity": 40,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-30"
@@ -642,7 +594,7 @@
     "end": "2026-12-31T11:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Katriina Haikala",
-    "free": 33,
+    "free": 31,
     "capacity": 40,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2026-12-31"
@@ -654,7 +606,7 @@
     "end": "2027-01-02T09:30:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Jaakko Kuusisto",
-    "free": 19,
+    "free": 18,
     "capacity": 25,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-02"
@@ -666,7 +618,7 @@
     "end": "2027-01-02T11:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Marianne Airisniemi",
-    "free": 39,
+    "free": 35,
     "capacity": 44,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-02"
@@ -690,7 +642,7 @@
     "end": "2027-01-03T09:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Mari Mäki-Torkko",
-    "free": 41,
+    "free": 40,
     "capacity": 43,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-03"
@@ -726,7 +678,7 @@
     "end": "2027-01-03T17:50:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Anna Ahtiainen",
-    "free": 40,
+    "free": 39,
     "capacity": 44,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-03"
@@ -810,7 +762,7 @@
     "end": "2027-01-05T16:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "Giulia Saponaro",
-    "free": 25,
+    "free": 24,
     "capacity": 25,
     "source": "Group Exercise Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/3/-/-/-/-/~date=2027-01-05"

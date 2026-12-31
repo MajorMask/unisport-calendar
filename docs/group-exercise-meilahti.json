@@ -330,7 +330,7 @@
     "end": "2026-12-31T12:00:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Eija Karonen",
-    "free": 14,
+    "free": 15,
     "capacity": 23,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2026-12-31"
@@ -426,7 +426,7 @@
     "end": "2027-01-05T15:50:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Sara Omar",
-    "free": 39,
+    "free": 38,
     "capacity": 40,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-05"
@@ -462,7 +462,7 @@
     "end": "2027-01-05T18:05:00.000Z",
     "location": "UniSport Meilahti",
     "instructor": "Jassi Koskimies",
-    "free": 3,
+    "free": 2,
     "capacity": 16,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-05"
@@ -718,5 +718,41 @@
     "capacity": 40,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-13"
+  },
+  {
+    "id": "863787",
+    "name": "<p>Dance Choreo-tunnilla harjoitellaan tanssin tekniikkaa ja tunnilla tehdään yleensä pitkähkö tanssikoreografia. Tunnin tanssilaji valikoituu ohjaajan tanssitaustan mukaan. Lähde rohkeasti mukaan tanssin maailmaan ja innostu!</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-14T14:45:00.000Z",
+    "end": "2027-01-14T15:45:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Marjan Aqazada",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-14"
+  },
+  {
+    "id": "863822",
+    "name": "<p>BODYPUMP™ on lihaskuntotunti, jossa treenataan koko kroppa läpi tankoja ja levypainoja käyttäen. Tunti kehittää lihaskestävyyttäsi, sillä tunnilla tehdään samalle lihasryhmälle monta toistoa. Les Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYPUMP™-tunnilla aina kolmen kuukauden välein.\n</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-14T15:55:00.000Z",
+    "end": "2027-01-14T16:55:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Eija Karonen",
+    "free": 23,
+    "capacity": 23,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-14"
+  },
+  {
+    "id": "863857",
+    "name": "<p>Hathajooga on joogan klassisin ja länsimaissa tunnetuin muoto. Se on myös monen nykyaikaisen joogalajin perusta. Lempeä hathajooga koostuu joogan perusliikkeistä eli asanoista. Tunneilla toistuvat usein samat asanat, joten liikkeet ja asennot tulevat sinulle hiljalleen tutuiksi.\n\nLempeässä hathajoogassa hengitystekniikka, kehonhallinta ja mielenrauha kehittyvät. Harjoittelun myötä opit kuuntelemaan omaa kehoasi paremmin. Tunnilla tehdään harjoitteita lempeästi omaan tahtiin. Tunnilla saatetaan tehdä hengitysharjoituksia ja se päättyy loppurentoutukseen.</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä.  </b></p>\n\n<p>Katso kampuksilla toteutettavien tuntien kulkuohjeet <a href=\"https://www.unisport.fi/fi/muut-sijainnit\">Muut sijainnit</a> -sivulta.</p>",
+    "start": "2027-01-14T17:05:00.000Z",
+    "end": "2027-01-14T18:05:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Eija Karonen",
+    "free": 30,
+    "capacity": 30,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-14"
   }
 ]

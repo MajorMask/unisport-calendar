@@ -106,5 +106,29 @@
     "capacity": null,
     "source": "Take a Break",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2027-01-13"
+  },
+  {
+    "id": "870636",
+    "name": "Tervetuloa maksuttomaan Take a Break! -taukoliikuntahetkeen! Pääset osallistumaan taukojumppaam Technogymin kautta. Katso  <a href=\"https://www.unisport.fi/fi/taukoliikuntapalvelut/take-break\">ohjeet taukoliikuntatuokioihin osallistumiseen täältä.</a>\n15 minuutin virkistävä taukoliikunta sopii kaikille. Voit osallistua arkivaatteissa. \n<p>\n\t\t\t\t\t\t</p><p>\nMikäli sinulla on jäsenyys, 10-kortti tai kertakäynti, voit osallistua tunnille myös Kluuvin liikuntakeskuksessa K4-salissa.\n</p>",
+    "start": "2027-01-14T10:00:00.000Z",
+    "end": "2027-01-14T10:15:00.000Z",
+    "location": "UniSport Kluuvi",
+    "instructor": "Leena Turkki",
+    "free": 0,
+    "capacity": null,
+    "source": "Take a Break",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2027-01-14"
+  },
+  {
+    "id": "868612",
+    "name": "Tervetuloa kampuksilla järjestettäviin maksuttomiin Take a Break! -taukoliikunta- ja rentoutushetkiin. Take a Break! on virkistävä 15 minuutin ohjattu jumppa, jossa availlaan jumiutuneita lihaksia ja keskitytään erityisesti selän ja hartioiden seutuun.\n\t\t\t\t\t\t<p>\n\t\t\t\t\t\t</p><p>\n\t\t\t\t\t\t Sinun ei tarvitse varata paikkaa tähän taukojumppaan, etkä tarvitse liikuntavarusteita.</p>\n\t\t\t\t\t\tTaukojumppa järjestetään kampuksella, tarkasta sijainti <a href=\"https://www.unisport.fi/fi/taukoliikuntapalvelut/huolettomat-hartiat-taukoliikuntatuokiot\">täältä</a>!",
+    "start": "2027-01-14T12:30:00.000Z",
+    "end": "2027-01-14T12:45:00.000Z",
+    "location": "Yliopistokampukset",
+    "instructor": "Hanna Autio",
+    "free": 0,
+    "capacity": null,
+    "source": "Take a Break",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/39/-/32/-/-/-/~date=2027-01-14"
   }
 ]

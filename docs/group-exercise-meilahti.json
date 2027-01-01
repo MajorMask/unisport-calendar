@@ -754,5 +754,41 @@
     "capacity": 30,
     "source": "Group Exercise Meilahti",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-14"
+  },
+  {
+    "id": "882502",
+    "name": "<p>Kettlebell, eli kahvakuulatunti on toiminnallisen harjoittelun tehopaketti, joka haastaa kehosi monipuolisesti. Tunnilla opit kahvakuulaliikkeiden tekniikat ammattitaitoisen ohjaajan opastuksella. Kahvakuulavalikoimastamme voit valita itsellesi aina sopivimman kokoisen kuulan.</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-15T05:30:00.000Z",
+    "end": "2027-01-15T06:15:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Eija Karonen",
+    "free": 30,
+    "capacity": 30,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-15"
+  },
+  {
+    "id": "864009",
+    "name": "<p>Pilateksessa huolletaan kehoa erityisesti syviä lihaksia vahvistamalla. Pääset kehittämään ryhtiä ja kehonhallintaa, vahvistut ja lisäät kehotietoisuutta. Pilatestunnilla työskennellään keskittyneesti ja hyödynnetään pilatesharjoittelulle ominaista hengitystä. Pilatesharjoitukset tehdään käyttäen kehonpainoa ja välineitä. </p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>\n\n<p>Katso kampuksilla toteutettavien tuntien kulkuohjeet <a href=\"https://www.unisport.fi/fi/muut-sijainnit\">Muut sijainnit</a> -sivulta.</p>",
+    "start": "2027-01-15T12:55:00.000Z",
+    "end": "2027-01-15T13:55:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Maija Lanteri",
+    "free": 30,
+    "capacity": 30,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-15"
+  },
+  {
+    "id": "863933",
+    "name": "<p>BODYCOMBAT™ on kannustavan musiikin vauhdittama tehotreeni, joka pohjautuu itsepuolustuslajeihin. Tunti ottaa vaikutteita mm. karatesta, nyrkkeilystä, taekwondosta sekä potkunyrkkeilystä. BODYCOMBATissa kehität koordinaatiotasi ja haastat hapenottokykysi. Les Mills-konseptin mukaisesti uusi ohjelma vaihtuu BODYCOMBAT™-tunnilla aina kolmen kuukauden välein.</p>\n\n<p><b>Huomioithan, että varattu ryhmäliikuntatunti tulee perua viimeistään 2 h ennen tunnin alkua, mikäli et pääse paikalle. Saapuessasi leimaa tunti kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. Tunnille ei voi saapua myöhässä. </b></p>",
+    "start": "2027-01-15T15:15:00.000Z",
+    "end": "2027-01-15T16:15:00.000Z",
+    "location": "UniSport Meilahti",
+    "instructor": "Eija Karonen",
+    "free": 40,
+    "capacity": 40,
+    "source": "Group Exercise Meilahti",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/3/4/-/-/-/-/~date=2027-01-15"
   }
 ]

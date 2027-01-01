@@ -306,7 +306,7 @@
     "end": "2027-01-07T15:30:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "",
-    "free": 14,
+    "free": 12,
     "capacity": 14,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2027-01-07"
@@ -318,7 +318,7 @@
     "end": "2027-01-07T17:00:00.000Z",
     "location": "UniSport Kumpula",
     "instructor": "",
-    "free": 14,
+    "free": 12,
     "capacity": 14,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2027-01-07"
@@ -478,5 +478,41 @@
     "capacity": 14,
     "source": "Ball Games Kumpula",
     "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2027-01-15"
+  },
+  {
+    "id": "883753",
+    "name": "Pallopeliryhmissä osallistujat toimivat itsenäisesti, hyvässä hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistävät pelin, sopivat joukkueet, päättävät pelin ajallaan ja keräävät välineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdollista asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava ennen asiakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan, että varattu pallopelivuoro tulee perua viimeistään 2 h ennen vuoron alkua, mikäli et pääse paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun. </p>",
+    "start": "2027-01-16T08:00:00.000Z",
+    "end": "2027-01-16T10:00:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "",
+    "free": 15,
+    "capacity": 15,
+    "source": "Ball Games Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2027-01-16"
+  },
+  {
+    "id": "883792",
+    "name": "Pallopeliryhmissä osallistujat toimivat itsenäisesti, hyvässä hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistävät pelin, sopivat joukkueet, päättävät pelin ajallaan ja keräävät välineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdollista asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava ennen asiakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan, että varattu pallopelivuoro tulee perua viimeistään 2 h ennen vuoron alkua, mikäli et pääse paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun.</p>",
+    "start": "2027-01-16T13:00:00.000Z",
+    "end": "2027-01-16T14:30:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "",
+    "free": 14,
+    "capacity": 14,
+    "source": "Ball Games Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2027-01-16"
+  },
+  {
+    "id": "883812",
+    "name": "Pallopeliryhmissä osallistujat toimivat itsenäisesti, hyvässä hengessä ja kanssapelaajia kunnioittaen. Osallistujat käynnistävät pelin, sopivat joukkueet, päättävät pelin ajallaan ja keräävät välineet vuoron päätyttyä paikoilleen. Välinevuokraus on mahdollista asiakaspalvelun aukioloaikoina ja vuokravälineet on palautettava ennen asiakaspalvelun sulkemisaikaa.\n\n<p>Huomioithan, että varattu pallopelivuoro tulee perua viimeistään 2 h ennen vuoron alkua, mikäli et pääse paikalle. Saapuessasi leimaa vuoro kulunvalvontalaitteen kosketusnäytöllä. Peruuttamattomista ja leimaamattomista varauksista perimme 5 euron uudelleenaktivointimaksun.</p>",
+    "start": "2027-01-16T14:30:00.000Z",
+    "end": "2027-01-16T16:00:00.000Z",
+    "location": "UniSport Kumpula",
+    "instructor": "",
+    "free": 14,
+    "capacity": 14,
+    "source": "Ball Games Kumpula",
+    "bookUrl": "https://oma.enkora.fi/unisport/reservations2/reservations/14/3/20/-/-/-/~date=2027-01-16"
   }
 ]
